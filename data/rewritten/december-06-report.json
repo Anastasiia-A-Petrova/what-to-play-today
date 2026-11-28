@@ -1,0 +1,205 @@
+{
+  "date": "december-06",
+  "status": "partial",
+  "totalRecords": 47,
+  "selectedRecords": 47,
+  "completedCount": 42,
+  "skippedCount": 5,
+  "completed": [
+    {
+      "id": "22026",
+      "artist": "Taylor Swift"
+    },
+    {
+      "id": "22025",
+      "artist": "Sean Diddy Combs"
+    },
+    {
+      "id": "21710",
+      "artist": "Jet Black"
+    },
+    {
+      "id": "20730",
+      "artist": "Robbie Williams"
+    },
+    {
+      "id": "20334",
+      "artist": "Pete Shelley"
+    },
+    {
+      "id": "19287",
+      "artist": "Vinyl Albums"
+    },
+    {
+      "id": "19239",
+      "artist": "Dobie Gray"
+    },
+    {
+      "id": "16746",
+      "artist": "Beyonce"
+    },
+    {
+      "id": "13387",
+      "artist": "Robbie Williams"
+    },
+    {
+      "id": "5138",
+      "artist": "Elvis Costello"
+    },
+    {
+      "id": "4594",
+      "artist": "Roy Orbison"
+    },
+    {
+      "id": "9218",
+      "artist": "Europe"
+    },
+    {
+      "id": "8054",
+      "artist": "Sid Vicious"
+    },
+    {
+      "id": "7495",
+      "artist": "Elton John"
+    },
+    {
+      "id": "7494",
+      "artist": "Paul Simon"
+    },
+    {
+      "id": "6563",
+      "artist": "The Rolling Stones"
+    },
+    {
+      "id": "6562",
+      "artist": "Steam"
+    },
+    {
+      "id": "6561",
+      "artist": "Led Zeppelin"
+    },
+    {
+      "id": "18749",
+      "artist": "The Rolling Stones"
+    },
+    {
+      "id": "15368",
+      "artist": "The Beatles"
+    },
+    {
+      "id": "15367",
+      "artist": "The Rolling Stones"
+    },
+    {
+      "id": "5782",
+      "artist": "Cilla Black"
+    },
+    {
+      "id": "16482",
+      "artist": "Bob Dylan"
+    },
+    {
+      "id": "21235",
+      "artist": "Leadbelly "
+    },
+    {
+      "id": "23230",
+      "artist": "A Boogie"
+    },
+    {
+      "id": "3823",
+      "artist": "Ulf Ekberg"
+    },
+    {
+      "id": "3742",
+      "artist": "Mark Gardener"
+    },
+    {
+      "id": "3105",
+      "artist": "Ben Watt"
+    },
+    {
+      "id": "3017",
+      "artist": "David Lovering"
+    },
+    {
+      "id": "2533",
+      "artist": "Peter Buck"
+    },
+    {
+      "id": "20852",
+      "artist": "Randy Rhoads"
+    },
+    {
+      "id": "2452",
+      "artist": "Edward Tudor-Pole"
+    },
+    {
+      "id": "2453",
+      "artist": "Rick Buckler"
+    },
+    {
+      "id": "21563",
+      "artist": "Linda Creed"
+    },
+    {
+      "id": "1500",
+      "artist": "Fritz Fryer"
+    },
+    {
+      "id": "1499",
+      "artist": "Miroslav Vitous"
+    },
+    {
+      "id": "1015",
+      "artist": "Jonathan King"
+    },
+    {
+      "id": "870",
+      "artist": "Keith West"
+    },
+    {
+      "id": "21545",
+      "artist": "Robb Royer"
+    },
+    {
+      "id": "21504",
+      "artist": "George Williams"
+    },
+    {
+      "id": "85",
+      "artist": "Dave Brubeck"
+    },
+    {
+      "id": "64",
+      "artist": "Hugo Peretti"
+    }
+  ],
+  "skipped": [
+    {
+      "id": "19238",
+      "artist": "Bob Dylan",
+      "reason": "Не пройдена проверка фактов: The rewritten description adds the word 'inadvertently' to describe how Dylan left the guitar on the private plane, which introduces a new factual characterization not present in the original text."
+    },
+    {
+      "id": "17220",
+      "artist": "The Beatles",
+      "reason": "Не пройдена проверка фактов: The rewritten description changed 'Pop Go The Beatles' to 'Pop Go', removing part of the original title.; The rewritten description added the claim that the LP went straight to 'No. 1' on the UK chart, whereas the original only stated it would 'rise straight to the top'."
+    },
+    {
+      "id": "17216",
+      "artist": "Keith Richards",
+      "reason": "Описание не изменилось: Gemini вернул исходный текст."
+    },
+    {
+      "id": "14599",
+      "artist": "The Beatles",
+      "reason": "Не удалось восстановить маркер [[LINK_0]]"
+    },
+    {
+      "id": "22748",
+      "artist": "Dean Parks",
+      "reason": "Не пройдена проверка фактов: The rewritten description introduces the birth year '1946', which is not present in the original description."
+    }
+  ]
+}

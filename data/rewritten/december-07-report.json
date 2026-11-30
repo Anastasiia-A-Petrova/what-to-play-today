@@ -1,0 +1,194 @@
+{
+  "date": "december-07",
+  "status": "partial",
+  "totalRecords": 45,
+  "selectedRecords": 45,
+  "completedCount": 43,
+  "skippedCount": 2,
+  "completed": [
+    {
+      "id": "22667",
+      "artist": "Adrian Morgan"
+    },
+    {
+      "id": "21355",
+      "artist": "Steve Bronski "
+    },
+    {
+      "id": "20727",
+      "artist": "Randy Rhoads"
+    },
+    {
+      "id": "19286",
+      "artist": "Viola Beach"
+    },
+    {
+      "id": "19282",
+      "artist": "Greg Lake"
+    },
+    {
+      "id": "19263",
+      "artist": "David Bowie"
+    },
+    {
+      "id": "19240",
+      "artist": "Pink Floyd"
+    },
+    {
+      "id": "15382",
+      "artist": "Leona Lewis"
+    },
+    {
+      "id": "13328",
+      "artist": "John Lennon"
+    },
+    {
+      "id": "12599",
+      "artist": "Britney Spears"
+    },
+    {
+      "id": "10361",
+      "artist": "Phillip Hall"
+    },
+    {
+      "id": "10214",
+      "artist": "Mariah Carey"
+    },
+    {
+      "id": "10035",
+      "artist": "U2"
+    },
+    {
+      "id": "10032",
+      "artist": "George Michael"
+    },
+    {
+      "id": "8228",
+      "artist": "The Police"
+    },
+    {
+      "id": "4449",
+      "artist": "Peter Carl Goldmark"
+    },
+    {
+      "id": "20762",
+      "artist": "Eagles"
+    },
+    {
+      "id": "7317",
+      "artist": "Carl Douglas"
+    },
+    {
+      "id": "7316",
+      "artist": "Barry White"
+    },
+    {
+      "id": "6409",
+      "artist": "The Beatles"
+    },
+    {
+      "id": "6247",
+      "artist": "The Beatles"
+    },
+    {
+      "id": "4955",
+      "artist": "Brian Wilson"
+    },
+    {
+      "id": "5658",
+      "artist": "Jeanine Deckers"
+    },
+    {
+      "id": "5657",
+      "artist": "The Beatles"
+    },
+    {
+      "id": "4277",
+      "artist": "Aaron Carter"
+    },
+    {
+      "id": "23231",
+      "artist": "Nita Strauss"
+    },
+    {
+      "id": "17035",
+      "artist": "Jonathan \"JB\" Benjamin Gill"
+    },
+    {
+      "id": "20432",
+      "artist": "Sara Bareilles"
+    },
+    {
+      "id": "23232",
+      "artist": "Dominic Howard"
+    },
+    {
+      "id": "4024",
+      "artist": "Nicole Appleton"
+    },
+    {
+      "id": "13167",
+      "artist": "Damien Rice"
+    },
+    {
+      "id": "23233",
+      "artist": "Louise Post"
+    },
+    {
+      "id": "3400",
+      "artist": "Brian Futter"
+    },
+    {
+      "id": "3232",
+      "artist": "Barbara Weathers"
+    },
+    {
+      "id": "12849",
+      "artist": "Huw Chadbourne"
+    },
+    {
+      "id": "3018",
+      "artist": "Robert Downes"
+    },
+    {
+      "id": "23234",
+      "artist": "Craig Scanlon"
+    },
+    {
+      "id": "2717",
+      "artist": "Tim Butler"
+    },
+    {
+      "id": "2370",
+      "artist": "Mike Nolan"
+    },
+    {
+      "id": "1833",
+      "artist": "Tom Waits"
+    },
+    {
+      "id": "22828",
+      "artist": "Andre Lewis"
+    },
+    {
+      "id": "739",
+      "artist": "Harry Chapin"
+    },
+    {
+      "id": "21888",
+      "artist": "Bobby Osborne"
+    }
+  ],
+  "skipped": [
+    {
+      "id": "9084",
+      "artist": "Mr Mister",
+      "reason": "Не пройдена проверка фактов: The rewritten description changes the temporal sequence and meaning of the original fact. The original states that 'Broken Wings' started a two-week run at No. 1 on the US singles chart, and that it 'is' or 'was' a UK No.4 hit (presenting the UK chart position as a separate fact). The rewritten version states that it began its US run 'after previously reaching No. 4 in the UK', which introduces a chronological relationship between the two events that was not present in the original text."
+    },
+    {
+      "id": "6246",
+      "artist": "Otis Redding",
+      "reason": "Не пройдена проверка фактов: The rewritten description changes the timing of Redding's death relative to the release of the record: it states he died 'three days before the record was released', whereas the original states he was killed 'three days later' [after recording/the song being created, but specifically that he 'didn't see its release', not that he died three days before release]."
+    }
+  ]
+}

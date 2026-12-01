@@ -1,0 +1,229 @@
+{
+  "date": "december-08",
+  "status": "partial",
+  "totalRecords": 53,
+  "selectedRecords": 53,
+  "completedCount": 48,
+  "skippedCount": 5,
+  "completed": [
+    {
+      "id": "22699",
+      "artist": "Taylor Swift"
+    },
+    {
+      "id": "21358",
+      "artist": "Ralph Tavares"
+    },
+    {
+      "id": "21357",
+      "artist": "Robbie Shakespeare"
+    },
+    {
+      "id": "21356",
+      "artist": "Gil Bridges"
+    },
+    {
+      "id": "20702",
+      "artist": "Juice Wrld"
+    },
+    {
+      "id": "19285",
+      "artist": "Mick Jagger"
+    },
+    {
+      "id": "18173",
+      "artist": "Metallica"
+    },
+    {
+      "id": "12842",
+      "artist": "Darrell Abbott"
+    },
+    {
+      "id": "12094",
+      "artist": "Darkness"
+    },
+    {
+      "id": "11415",
+      "artist": "John Lennon"
+    },
+    {
+      "id": "11208",
+      "artist": "Heinz"
+    },
+    {
+      "id": "10618",
+      "artist": "Courtney Love"
+    },
+    {
+      "id": "8966",
+      "artist": "Vince Neil"
+    },
+    {
+      "id": "8962",
+      "artist": "Frankie Goes To Hollywood"
+    },
+    {
+      "id": "4513",
+      "artist": "Marty Robbins"
+    },
+    {
+      "id": "4481",
+      "artist": "John Lennon"
+    },
+    {
+      "id": "8230",
+      "artist": "Styx"
+    },
+    {
+      "id": "13422",
+      "artist": "Blondie"
+    },
+    {
+      "id": "20781",
+      "artist": "The Eagles"
+    },
+    {
+      "id": "7154",
+      "artist": "Roxy Music"
+    },
+    {
+      "id": "6566",
+      "artist": "Jimi Hendrix"
+    },
+    {
+      "id": "14600",
+      "artist": "The Beatles"
+    },
+    {
+      "id": "5659",
+      "artist": "Frank Sinatra"
+    },
+    {
+      "id": "5488",
+      "artist": "The Beach Boys"
+    },
+    {
+      "id": "20963",
+      "artist": "Nicki Minaj"
+    },
+    {
+      "id": "16789",
+      "artist": "Chrisette Michele"
+    },
+    {
+      "id": "13585",
+      "artist": "Nick Zinner"
+    },
+    {
+      "id": "12335",
+      "artist": "Corey Taylor"
+    },
+    {
+      "id": "12324",
+      "artist": "Judith Pronk"
+    },
+    {
+      "id": "3485",
+      "artist": "Sinead O\\'Connor"
+    },
+    {
+      "id": "2812",
+      "artist": "Paul Rutherford"
+    },
+    {
+      "id": "2602",
+      "artist": "Phil Collen"
+    },
+    {
+      "id": "15457",
+      "artist": "Warren Cuccurullo"
+    },
+    {
+      "id": "21522",
+      "artist": "Kasim Sulton,"
+    },
+    {
+      "id": "20103",
+      "artist": "Nathan East"
+    },
+    {
+      "id": "2289",
+      "artist": "Colin Gibb"
+    },
+    {
+      "id": "2165",
+      "artist": "Dan Hartman"
+    },
+    {
+      "id": "20119",
+      "artist": "Wah Wah Watson"
+    },
+    {
+      "id": "1834",
+      "artist": "Ray Shulman"
+    },
+    {
+      "id": "1502",
+      "artist": "Geoff Daking"
+    },
+    {
+      "id": "1501",
+      "artist": "Gregg Allman"
+    },
+    {
+      "id": "1317",
+      "artist": "Graham Knight"
+    },
+    {
+      "id": "1016",
+      "artist": "Mike Botts"
+    },
+    {
+      "id": "740",
+      "artist": "Bobby Elliott"
+    },
+    {
+      "id": "20866",
+      "artist": "Toots Hibbert"
+    },
+    {
+      "id": "450",
+      "artist": "Jerry Butler"
+    },
+    {
+      "id": "449",
+      "artist": "James Galway"
+    },
+    {
+      "id": "121",
+      "artist": "Sammy Davis Jr"
+    }
+  ],
+  "skipped": [
+    {
+      "id": "23242",
+      "artist": "Raul Malo",
+      "reason": "Ошибка проверки Gemini 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+    },
+    {
+      "id": "22017",
+      "artist": "Taylor Swift",
+      "reason": "Ошибка проверки Gemini 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+    },
+    {
+      "id": "6410",
+      "artist": "Graham Nash",
+      "reason": "Не пройдена проверка фактов: The rewritten description introduces the year 1968, which is not present in the original description."
+    },
+    {
+      "id": "3106",
+      "artist": "Marty Friedman",
+      "reason": "Не пройдена проверка фактов: The rewritten description incorrectly attributes the 1990 UK No.13 single 'No More Mr Nice Guy' directly to Marty Friedman ('He achieved the 1990 UK No.13 single'), whereas the original description states that Megadeth (the band) had the single."
+    },
+    {
+      "id": "871",
+      "artist": "Jim Morrison",
+      "reason": "Не удалось восстановить маркер [[LINK_1]]"
+    }
+  ]
+}

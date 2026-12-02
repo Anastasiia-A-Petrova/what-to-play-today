@@ -1,0 +1,227 @@
+{
+  "date": "december-09",
+  "status": "partial",
+  "totalRecords": 52,
+  "selectedRecords": 52,
+  "completedCount": 45,
+  "skippedCount": 7,
+  "completed": [
+    {
+      "id": "21362",
+      "artist": "Garth Dennis"
+    },
+    {
+      "id": "21360",
+      "artist": "David Lasley "
+    },
+    {
+      "id": "21003",
+      "artist": "Jason Slater"
+    },
+    {
+      "id": "20726",
+      "artist": "Chris Cornell "
+    },
+    {
+      "id": "20703",
+      "artist": "Marie Fredriksson"
+    },
+    {
+      "id": "19284",
+      "artist": "The Rolling Stones"
+    },
+    {
+      "id": "18207",
+      "artist": "Center for the Performing Arts"
+    },
+    {
+      "id": "17022",
+      "artist": "Eric Clapton"
+    },
+    {
+      "id": "17218",
+      "artist": "Elvis Presley"
+    },
+    {
+      "id": "12095",
+      "artist": "Ozzy Osbourne"
+    },
+    {
+      "id": "11698",
+      "artist": "Britney Spears"
+    },
+    {
+      "id": "11696",
+      "artist": "Madonna"
+    },
+    {
+      "id": "14631",
+      "artist": "U2"
+    },
+    {
+      "id": "11417",
+      "artist": "Sharon Corr"
+    },
+    {
+      "id": "10619",
+      "artist": "Michael Jackson"
+    },
+    {
+      "id": "17219",
+      "artist": "George Harrison"
+    },
+    {
+      "id": "15799",
+      "artist": "Guns N\\' Roses"
+    },
+    {
+      "id": "9685",
+      "artist": "Billy Joel"
+    },
+    {
+      "id": "9521",
+      "artist": "Neil Diamond"
+    },
+    {
+      "id": "8055",
+      "artist": "Boney M"
+    },
+    {
+      "id": "18730",
+      "artist": "Sex Pistols"
+    },
+    {
+      "id": "8056",
+      "artist": "Chic"
+    },
+    {
+      "id": "17239",
+      "artist": "Cream"
+    },
+    {
+      "id": "18431",
+      "artist": "The Beatles"
+    },
+    {
+      "id": "22833",
+      "artist": "Imogen Heap"
+    },
+    {
+      "id": "3960",
+      "artist": "Frank Wright"
+    },
+    {
+      "id": "3891",
+      "artist": "Geoff Barrow"
+    },
+    {
+      "id": "23239",
+      "artist": "Kara DioGuardi  "
+    },
+    {
+      "id": "3824",
+      "artist": "Zak Foley"
+    },
+    {
+      "id": "3743",
+      "artist": "Jakob Dylan"
+    },
+    {
+      "id": "16882",
+      "artist": "Paul H. Landers"
+    },
+    {
+      "id": "2603",
+      "artist": "Donny Osmond"
+    },
+    {
+      "id": "23193",
+      "artist": "Thommy Price"
+    },
+    {
+      "id": "16845",
+      "artist": "Jack Sonni"
+    },
+    {
+      "id": "20304",
+      "artist": "Sara Allen"
+    },
+    {
+      "id": "1965",
+      "artist": "Joan Armatrading"
+    },
+    {
+      "id": "22609",
+      "artist": "Screamin' Scott Simon"
+    },
+    {
+      "id": "1490",
+      "artist": "Walter Orange"
+    },
+    {
+      "id": "18671",
+      "artist": "Dennis Dunaway"
+    },
+    {
+      "id": "1017",
+      "artist": "Neil Innes"
+    },
+    {
+      "id": "873",
+      "artist": "John Traynor"
+    },
+    {
+      "id": "18944",
+      "artist": "Dan Hicks"
+    },
+    {
+      "id": "608",
+      "artist": "Sam Strain"
+    },
+    {
+      "id": "22622",
+      "artist": "Billy Edd Wheeler"
+    },
+    {
+      "id": "215",
+      "artist": "Junior Wells"
+    }
+  ],
+  "skipped": [
+    {
+      "id": "14908",
+      "artist": "Mariah Carey",
+      "reason": "Описание не изменилось: Gemini вернул исходный текст."
+    },
+    {
+      "id": "13212",
+      "artist": "Joss Stone",
+      "reason": "Не пройдена проверка фактов: The original description states that Joss Stone, Lemar and Ms. Dynamite were backed by the choir and school children, whereas the rewritten description states that the artists supported the choir and school children, changing the roles."
+    },
+    {
+      "id": "18765",
+      "artist": "Neil Diamond",
+      "reason": "Не пройдена проверка фактов: The rewritten description introduces the word 'consecutive' to describe the ten sold-out shows, a detail that was not present in the original description."
+    },
+    {
+      "id": "16434",
+      "artist": "The Doors",
+      "reason": "Не удалось восстановить маркер [[LINK_1]]"
+    },
+    {
+      "id": "3665",
+      "artist": "Brian Bell",
+      "reason": "Не пройдена проверка фактов: The rewritten description incorrectly implies that Brian Bell worked with Buddy Holly and featured on their 1995 single, whereas the original description states he is a member of Weezer, and 'Buddy Holly' is a Weezer single released in 1995 (with Buddy Holly himself having died in 1959)."
+    },
+    {
+      "id": "2718",
+      "artist": "Nick Seymour",
+      "reason": "Ошибка проверки Gemini 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+    },
+    {
+      "id": "23224",
+      "artist": "Shirley Brickley ",
+      "reason": "Не пройдена проверка фактов: The rewritten description changes the meaning of the original text regarding the backing vocals. The original states that The Orlons provided back-up vocals on Dee Dee Sharp's 'Mashed Potato Time' AND Dee Dee Sharp's second hit, 'Gravy (For My Mashed Potatoes)'. The rewrite incorrectly states that they sang back-up on 'Mashed Potato Time' 'alongside' the second hit, altering the relationship of how they provided back-up vocals to the two songs."
+    }
+  ]
+}

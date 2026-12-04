@@ -1,0 +1,185 @@
+{
+  "date": "december-11",
+  "status": "partial",
+  "totalRecords": 42,
+  "selectedRecords": 42,
+  "completedCount": 37,
+  "skippedCount": 5,
+  "completed": [
+    {
+      "id": "22698",
+      "artist": "Sean \"Diddy\" Combs"
+    },
+    {
+      "id": "22669",
+      "artist": "Jeffrey Foskett"
+    },
+    {
+      "id": "22492",
+      "artist": "Taylor Swift"
+    },
+    {
+      "id": "20725",
+      "artist": "Ed Sheeran"
+    },
+    {
+      "id": "19283",
+      "artist": "Bob Dylan"
+    },
+    {
+      "id": "19246",
+      "artist": "Ravi Shankar"
+    },
+    {
+      "id": "11685",
+      "artist": "Brian Harvey"
+    },
+    {
+      "id": "15374",
+      "artist": "David Soul"
+    },
+    {
+      "id": "11394",
+      "artist": "Richard Ashcroft"
+    },
+    {
+      "id": "10720",
+      "artist": "Morrissey"
+    },
+    {
+      "id": "10355",
+      "artist": "Mr Blobby"
+    },
+    {
+      "id": "15373",
+      "artist": "Led Zeppelin"
+    },
+    {
+      "id": "8836",
+      "artist": "Flying Pickets"
+    },
+    {
+      "id": "8694",
+      "artist": "Toni Basil"
+    },
+    {
+      "id": "15372",
+      "artist": "Kiss"
+    },
+    {
+      "id": "6993",
+      "artist": "James Brown"
+    },
+    {
+      "id": "6865",
+      "artist": "Benny Hill"
+    },
+    {
+      "id": "6401",
+      "artist": "Eric Clapton"
+    },
+    {
+      "id": "4348",
+      "artist": "Sam Cooke"
+    },
+    {
+      "id": "5483",
+      "artist": "The Marvelettes"
+    },
+    {
+      "id": "5482",
+      "artist": "Elvis Presley"
+    },
+    {
+      "id": "18520",
+      "artist": "Avenged Sevenfold"
+    },
+    {
+      "id": "3954",
+      "artist": "Easther Bennett"
+    },
+    {
+      "id": "3577",
+      "artist": "DJ Yella"
+    },
+    {
+      "id": "3307",
+      "artist": "Justin Currie"
+    },
+    {
+      "id": "3103",
+      "artist": "Curtis Williams"
+    },
+    {
+      "id": "14466",
+      "artist": "Darryl Jones"
+    },
+    {
+      "id": "2710",
+      "artist": "Nikki Sixx"
+    },
+    {
+      "id": "2366",
+      "artist": "Jermaine Jackson"
+    },
+    {
+      "id": "15910",
+      "artist": "Philip 'Spike' Edney"
+    },
+    {
+      "id": "20181",
+      "artist": "Chester Thompson"
+    },
+    {
+      "id": "21914",
+      "artist": "Bruce Barthol"
+    },
+    {
+      "id": "1002",
+      "artist": "Brenda Lee"
+    },
+    {
+      "id": "19264",
+      "artist": "J. Frank Wilson"
+    },
+    {
+      "id": "512",
+      "artist": "David Gates"
+    },
+    {
+      "id": "135",
+      "artist": "Big Mama Thornton"
+    },
+    {
+      "id": "63",
+      "artist": "Perez Prado"
+    }
+  ],
+  "skipped": [
+    {
+      "id": "15385",
+      "artist": "Simon Cowell",
+      "reason": "Ошибка проверки Gemini 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+    },
+    {
+      "id": "12080",
+      "artist": "Bobby Brown",
+      "reason": "Ошибка проверки Gemini 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+    },
+    {
+      "id": "8695",
+      "artist": "The Jam",
+      "reason": "Ошибка проверки Gemini 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+    },
+    {
+      "id": "6400",
+      "artist": "The Scaffold",
+      "reason": "Не пройдена проверка фактов: The rewritten description changes the meaning regarding the Royal Tank Corps song. The original states that 'a similar version was the unofficial regimental song', whereas the rewrite states the song 'shares similarities with an unofficial regimental anthem', which alters the specific relationship of the song itself being the unofficial regimental song.; The rewritten description introduces the year '1968', which is not mentioned anywhere in the original description."
+    },
+    {
+      "id": "22493",
+      "artist": "Elton John",
+      "reason": "Не удалось восстановить маркер [[LINK_1]]"
+    }
+  ]
+}

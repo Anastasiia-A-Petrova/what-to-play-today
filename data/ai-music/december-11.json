@@ -1,0 +1,4900 @@
+{
+  "date": "december-11",
+  "source": "december-11.json",
+  "model": "gemini-3.5-flash-lite",
+  "generatedAt": "2026-12-04T07:04:53.969Z",
+  "validatedAt": "2026-12-04T07:04:53.969Z",
+  "summary": {
+    "songs": {
+      "total": 33,
+      "confirmed": 28,
+      "normalized": 0,
+      "accept_unverified": 4,
+      "split": 0,
+      "review": 1,
+      "retry_later": 0
+    },
+    "albums": {
+      "total": 8,
+      "confirmed": 8,
+      "normalized": 0,
+      "accept_unverified": 0,
+      "split": 0,
+      "review": 0,
+      "retry_later": 0
+    }
+  },
+  "results": [
+    {
+      "id": "22698",
+      "event_artist": "Sean \"Diddy\" Combs",
+      "songs": [],
+      "albums": []
+    },
+    {
+      "id": "22669",
+      "event_artist": "Jeffrey Foskett",
+      "songs": [],
+      "albums": []
+    },
+    {
+      "id": "22492",
+      "event_artist": "Taylor Swift",
+      "songs": [],
+      "albums": []
+    },
+    {
+      "id": "20725",
+      "event_artist": "Ed Sheeran",
+      "songs": [],
+      "albums": []
+    },
+    {
+      "id": "19283",
+      "event_artist": "Bob Dylan",
+      "songs": [
+        {
+          "input": {
+            "title": "A Hard Rain's A-Gonna Fall",
+            "performer": [
+              "Patti Smith"
+            ],
+            "original_artist": null
+          },
+          "validation": {
+            "type": "recording",
+            "status": "CONFIRMED",
+            "search_level": "exact",
+            "query": "recording:\"A Hard Rain's A\\-Gonna Fall\" AND artist:\"Patti Smith\"",
+            "original_title": null,
+            "normalized_title": "A Hard Rain's A-Gonna Fall",
+            "performers": [
+              "Patti Smith"
+            ],
+            "match": {
+              "title": "A Hard Rain's A-Gonna Fall",
+              "artists": [
+                "Patti Smith"
+              ],
+              "canonicalArtist": "Patti Smith",
+              "mbid": "ceee19b8-1bf0-4725-9bd3-9fae90397820",
+              "score": 200
+            },
+            "candidates": [
+              {
+                "title": "A Hard Rain's A-Gonna Fall",
+                "artists": [
+                  "Patti Smith"
+                ],
+                "canonicalArtist": "Patti Smith",
+                "mbid": "ceee19b8-1bf0-4725-9bd3-9fae90397820",
+                "score": 200
+              }
+            ],
+            "split_parts": [],
+            "error": null
+          }
+        }
+      ],
+      "albums": []
+    },
+    {
+      "id": "19246",
+      "event_artist": "Ravi Shankar",
+      "songs": [],
+      "albums": []
+    },
+    {
+      "id": "15385",
+      "event_artist": "Simon Cowell",
+      "songs": [],
+      "albums": []
+    },
+    {
+      "id": "12080",
+      "event_artist": "Bobby Brown",
+      "songs": [],
+      "albums": []
+    },
+    {
+      "id": "11685",
+      "event_artist": "Brian Harvey",
+      "songs": [],
+      "albums": []
+    },
+    {
+      "id": "15374",
+      "event_artist": "David Soul",
+      "songs": [],
+      "albums": []
+    },
+    {
+      "id": "11394",
+      "event_artist": "Richard Ashcroft",
+      "songs": [],
+      "albums": []
+    },
+    {
+      "id": "10720",
+      "event_artist": "Morrissey",
+      "songs": [],
+      "albums": []
+    },
+    {
+      "id": "10355",
+      "event_artist": "Mr Blobby",
+      "songs": [
+        {
+          "input": {
+            "title": "Mr Blobby",
+            "performer": [
+              "Mr Blobby"
+            ],
+            "original_artist": null
+          },
+          "validation": {
+            "type": "recording",
+            "status": "CONFIRMED",
+            "search_level": "exact",
+            "query": "recording:\"Mr Blobby\" AND artist:\"Mr Blobby\"",
+            "original_title": null,
+            "normalized_title": "Mr Blobby",
+            "performers": [
+              "Mr Blobby"
+            ],
+            "match": {
+              "title": "Mr Blobby",
+              "artists": [
+                "Mr Blobby"
+              ],
+              "canonicalArtist": "Mr Blobby",
+              "mbid": "e989a03e-0150-4e7f-9878-49da5c40c327",
+              "score": 200
+            },
+            "candidates": [
+              {
+                "title": "Mr Blobby",
+                "artists": [
+                  "Mr Blobby"
+                ],
+                "canonicalArtist": "Mr Blobby",
+                "mbid": "e989a03e-0150-4e7f-9878-49da5c40c327",
+                "score": 200
+              },
+              {
+                "title": "Mr Blobby",
+                "artists": [
+                  "Mr Blobby"
+                ],
+                "canonicalArtist": "Mr Blobby",
+                "mbid": "a0640b9f-ce42-4a47-a353-624285169de4",
+                "score": 200
+              },
+              {
+                "title": "Mr Blobby's Theme",
+                "artists": [
+                  "Mr Blobby"
+                ],
+                "canonicalArtist": "Mr Blobby",
+                "mbid": "ac7861ba-49d5-4d1d-b8dc-412b45eaab54",
+                "score": 100
+              },
+              {
+                "title": "Mr Blobby’s Theme",
+                "artists": [
+                  "Mr Blobby"
+                ],
+                "canonicalArtist": "Mr Blobby",
+                "mbid": "ad30c347-c1af-4418-8a13-a701c69e40c9",
+                "score": 100
+              },
+              {
+                "title": "Mr Blobby (Instrumental Mix)",
+                "artists": [
+                  "Mr Blobby"
+                ],
+                "canonicalArtist": "Mr Blobby",
+                "mbid": "803707aa-ce8e-4182-9a3a-5603d59f1d21",
+                "score": 100
+              },
+              {
+                "title": "Mr Blobby \"Blobby Blobby Blobby\"",
+                "artists": [
+                  "Mr Blobby"
+                ],
+                "canonicalArtist": "Mr Blobby",
+                "mbid": "b6bf8579-75ec-4bc0-b7f8-b48280e8ace6",
+                "score": 100
+              }
+            ],
+            "split_parts": [],
+            "error": null
+          }
+        }
+      ],
+      "albums": []
+    },
+    {
+      "id": "15373",
+      "event_artist": "Led Zeppelin",
+      "songs": [],
+      "albums": [
+        {
+          "input": {
+            "title": "Presence",
+            "artist": "Led Zeppelin"
+          },
+          "validation": {
+            "type": "release",
+            "status": "CONFIRMED",
+            "search_level": "exact",
+            "query": "release:\"Presence\" AND artist:\"Led Zeppelin\"",
+            "original_title": null,
+            "normalized_title": "Presence",
+            "match": {
+              "title": "Presence",
+              "artists": [
+                "Led Zeppelin"
+              ],
+              "canonicalArtist": "Led Zeppelin",
+              "mbid": "fd7e8458-491d-41eb-9d04-47fbc6eff77d",
+              "score": 200
+            },
+            "candidates": [
+              {
+                "title": "Presence",
+                "artists": [
+                  "Led Zeppelin"
+                ],
+                "canonicalArtist": "Led Zeppelin",
+                "mbid": "fd7e8458-491d-41eb-9d04-47fbc6eff77d",
+                "score": 200
+              },
+              {
+                "title": "Presence",
+                "artists": [
+                  "Led Zeppelin"
+                ],
+                "canonicalArtist": "Led Zeppelin",
+                "mbid": "5c1032af-2d86-424b-963e-dd9e65f7281b",
+                "score": 200
+              },
+              {
+                "title": "Presence",
+                "artists": [
+                  "Led Zeppelin"
+                ],
+                "canonicalArtist": "Led Zeppelin",
+                "mbid": "614c65b0-145f-4c79-88cd-74a3cc451621",
+                "score": 200
+              },
+              {
+                "title": "Presence",
+                "artists": [
+                  "Led Zeppelin"
+                ],
+                "canonicalArtist": "Led Zeppelin",
+                "mbid": "0f5ccdea-c6c1-3b8d-a741-c8ddc38f779a",
+                "score": 200
+              },
+              {
+                "title": "Presence",
+                "artists": [
+                  "Led Zeppelin"
+                ],
+                "canonicalArtist": "Led Zeppelin",
+                "mbid": "003f3280-7725-4690-9cf8-683cc11730ae",
+                "score": 200
+              },
+              {
+                "title": "Presence",
+                "artists": [
+                  "Led Zeppelin"
+                ],
+                "canonicalArtist": "Led Zeppelin",
+                "mbid": "62832e8b-6464-3d17-94ea-cbb8e985a104",
+                "score": 200
+              },
+              {
+                "title": "Presence",
+                "artists": [
+                  "Led Zeppelin"
+                ],
+                "canonicalArtist": "Led Zeppelin",
+                "mbid": "0c6e631d-4d64-3313-80d5-505eccbfbffa",
+                "score": 200
+              },
+              {
+                "title": "Presence",
+                "artists": [
+                  "Led Zeppelin"
+                ],
+                "canonicalArtist": "Led Zeppelin",
+                "mbid": "74ee6f99-4b09-3ace-8408-aa75e0b42877",
+                "score": 200
+              },
+              {
+                "title": "Presence",
+                "artists": [
+                  "Led Zeppelin"
+                ],
+                "canonicalArtist": "Led Zeppelin",
+                "mbid": "46d9c3d8-9ed6-40fa-8a9c-abb6fe6746a1",
+                "score": 200
+              },
+              {
+                "title": "Presence",
+                "artists": [
+                  "Led Zeppelin"
+                ],
+                "canonicalArtist": "Led Zeppelin",
+                "mbid": "e171d5b0-7b79-4baf-8388-6263dfbbc88d",
+                "score": 200
+              }
+            ],
+            "error": null
+          }
+        },
+        {
+          "input": {
+            "title": "Led Zeppelin",
+            "artist": "Led Zeppelin"
+          },
+          "validation": {
+            "type": "release",
+            "status": "CONFIRMED",
+            "search_level": "exact",
+            "query": "release:\"Led Zeppelin\" AND artist:\"Led Zeppelin\"",
+            "original_title": null,
+            "normalized_title": "Led Zeppelin",
+            "match": {
+              "title": "Led Zeppelin",
+              "artists": [
+                "Led Zeppelin"
+              ],
+              "canonicalArtist": "Led Zeppelin",
+              "mbid": "2ff3108a-1e3f-34b8-8bdc-415df8bb759d",
+              "score": 200
+            },
+            "candidates": [
+              {
+                "title": "Led Zeppelin",
+                "artists": [
+                  "Led Zeppelin"
+                ],
+                "canonicalArtist": "Led Zeppelin",
+                "mbid": "2ff3108a-1e3f-34b8-8bdc-415df8bb759d",
+                "score": 200
+              },
+              {
+                "title": "Led Zeppelin",
+                "artists": [
+                  "Led Zeppelin"
+                ],
+                "canonicalArtist": "Led Zeppelin",
+                "mbid": "30adf1e4-4eb1-4ccb-9fb9-92358b10cd2f",
+                "score": 200
+              },
+              {
+                "title": "Led Zeppelin",
+                "artists": [
+                  "Led Zeppelin"
+                ],
+                "canonicalArtist": "Led Zeppelin",
+                "mbid": "e6ac555e-e831-32d7-8e0a-10d7cc187950",
+                "score": 200
+              },
+              {
+                "title": "Led Zeppelin",
+                "artists": [
+                  "Led Zeppelin"
+                ],
+                "canonicalArtist": "Led Zeppelin",
+                "mbid": "3df3b60f-d6e1-3af9-913f-0014e73650ee",
+                "score": 200
+              },
+              {
+                "title": "Led Zeppelin",
+                "artists": [
+                  "Led Zeppelin"
+                ],
+                "canonicalArtist": "Led Zeppelin",
+                "mbid": "49a37840-8359-4fe2-957e-fafac8461ba5",
+                "score": 200
+              },
+              {
+                "title": "Led Zeppelin",
+                "artists": [
+                  "Led Zeppelin"
+                ],
+                "canonicalArtist": "Led Zeppelin",
+                "mbid": "4bd72d5b-1033-395a-9ed3-6110b7b85556",
+                "score": 200
+              },
+              {
+                "title": "Led Zeppelin",
+                "artists": [
+                  "Led Zeppelin"
+                ],
+                "canonicalArtist": "Led Zeppelin",
+                "mbid": "f0e0a3c5-6bee-415f-990e-9064fb3876ec",
+                "score": 200
+              },
+              {
+                "title": "Led Zeppelin",
+                "artists": [
+                  "Led Zeppelin"
+                ],
+                "canonicalArtist": "Led Zeppelin",
+                "mbid": "c1ad1b90-13b3-4389-b3a4-e9e556cd0bd5",
+                "score": 200
+              },
+              {
+                "title": "Led Zeppelin x Led Zeppelin",
+                "artists": [
+                  "Led Zeppelin"
+                ],
+                "canonicalArtist": "Led Zeppelin",
+                "mbid": "eca4f64f-78af-471d-86fe-24ed1b3a3e6b",
+                "score": 100
+              },
+              {
+                "title": "Led Zeppelin x Led Zeppelin",
+                "artists": [
+                  "Led Zeppelin"
+                ],
+                "canonicalArtist": "Led Zeppelin",
+                "mbid": "25a9c57a-a49b-4f4d-a73a-bcf35f01168c",
+                "score": 100
+              }
+            ],
+            "error": null
+          }
+        },
+        {
+          "input": {
+            "title": "Physical Graffiti",
+            "artist": "Led Zeppelin"
+          },
+          "validation": {
+            "type": "release",
+            "status": "CONFIRMED",
+            "search_level": "exact",
+            "query": "release:\"Physical Graffiti\" AND artist:\"Led Zeppelin\"",
+            "original_title": null,
+            "normalized_title": "Physical Graffiti",
+            "match": {
+              "title": "Physical Graffiti",
+              "artists": [
+                "Led Zeppelin"
+              ],
+              "canonicalArtist": "Led Zeppelin",
+              "mbid": "0d075c33-d562-3f6c-9b8e-ad27d38c0073",
+              "score": 200
+            },
+            "candidates": [
+              {
+                "title": "Physical Graffiti",
+                "artists": [
+                  "Led Zeppelin"
+                ],
+                "canonicalArtist": "Led Zeppelin",
+                "mbid": "0d075c33-d562-3f6c-9b8e-ad27d38c0073",
+                "score": 200
+              },
+              {
+                "title": "Physical Graffiti",
+                "artists": [
+                  "Led Zeppelin"
+                ],
+                "canonicalArtist": "Led Zeppelin",
+                "mbid": "4ac7ca4e-e3bb-4cc4-91d5-c17b963d09f8",
+                "score": 200
+              },
+              {
+                "title": "Physical Graffiti",
+                "artists": [
+                  "Led Zeppelin"
+                ],
+                "canonicalArtist": "Led Zeppelin",
+                "mbid": "fc15594a-8a87-4550-b63e-e946c20c51a7",
+                "score": 200
+              },
+              {
+                "title": "Physical Graffiti",
+                "artists": [
+                  "Led Zeppelin"
+                ],
+                "canonicalArtist": "Led Zeppelin",
+                "mbid": "781f49d5-0977-471a-b16c-d1124501c552",
+                "score": 200
+              },
+              {
+                "title": "Physical Graffiti",
+                "artists": [
+                  "Led Zeppelin"
+                ],
+                "canonicalArtist": "Led Zeppelin",
+                "mbid": "40d746fc-ceab-353c-9a8f-263e2ab6622c",
+                "score": 200
+              },
+              {
+                "title": "Physical Graffiti",
+                "artists": [
+                  "Led Zeppelin"
+                ],
+                "canonicalArtist": "Led Zeppelin",
+                "mbid": "182790b1-9e53-413d-98b5-b536379dd4c5",
+                "score": 200
+              },
+              {
+                "title": "Physical Graffiti",
+                "artists": [
+                  "Led Zeppelin"
+                ],
+                "canonicalArtist": "Led Zeppelin",
+                "mbid": "7e886fe7-cdce-4cc4-a61f-833e24bf8121",
+                "score": 200
+              },
+              {
+                "title": "Physical Graffiti",
+                "artists": [
+                  "Led Zeppelin"
+                ],
+                "canonicalArtist": "Led Zeppelin",
+                "mbid": "0be218c3-c96e-4a29-994e-5fd72a28f68e",
+                "score": 200
+              },
+              {
+                "title": "Physical Graffiti",
+                "artists": [
+                  "Led Zeppelin"
+                ],
+                "canonicalArtist": "Led Zeppelin",
+                "mbid": "83c6599b-53ae-445f-90f9-7a9484394904",
+                "score": 200
+              },
+              {
+                "title": "Physical Graffiti",
+                "artists": [
+                  "Led Zeppelin"
+                ],
+                "canonicalArtist": "Led Zeppelin",
+                "mbid": "3eb5ec18-4f0f-4daf-b9cd-ae21bb867e05",
+                "score": 200
+              }
+            ],
+            "error": null
+          }
+        },
+        {
+          "input": {
+            "title": "In Through The Out Door",
+            "artist": "Led Zeppelin"
+          },
+          "validation": {
+            "type": "release",
+            "status": "CONFIRMED",
+            "search_level": "exact",
+            "query": "release:\"In Through The Out Door\" AND artist:\"Led Zeppelin\"",
+            "original_title": null,
+            "normalized_title": "In Through the Out Door",
+            "match": {
+              "title": "In Through the Out Door",
+              "artists": [
+                "Led Zeppelin"
+              ],
+              "canonicalArtist": "Led Zeppelin",
+              "mbid": "ead087ec-5bb9-30ae-8d1a-600852a13bd0",
+              "score": 200
+            },
+            "candidates": [
+              {
+                "title": "In Through the Out Door",
+                "artists": [
+                  "Led Zeppelin"
+                ],
+                "canonicalArtist": "Led Zeppelin",
+                "mbid": "ead087ec-5bb9-30ae-8d1a-600852a13bd0",
+                "score": 200
+              },
+              {
+                "title": "In Through the Out Door",
+                "artists": [
+                  "Led Zeppelin"
+                ],
+                "canonicalArtist": "Led Zeppelin",
+                "mbid": "6a2d45bd-7baf-4e5b-b928-a20cc5962af4",
+                "score": 200
+              },
+              {
+                "title": "In Through the Out Door",
+                "artists": [
+                  "Led Zeppelin"
+                ],
+                "canonicalArtist": "Led Zeppelin",
+                "mbid": "ad83ff39-6608-3a77-ba0a-e6490f366168",
+                "score": 200
+              },
+              {
+                "title": "In Through the Out Door",
+                "artists": [
+                  "Led Zeppelin"
+                ],
+                "canonicalArtist": "Led Zeppelin",
+                "mbid": "b809ddac-59b7-4cb8-9a3b-4246a4b930b6",
+                "score": 200
+              },
+              {
+                "title": "In Through the Out Door",
+                "artists": [
+                  "Led Zeppelin"
+                ],
+                "canonicalArtist": "Led Zeppelin",
+                "mbid": "9ee247b8-ac48-47ba-81ec-6b1732e89f8e",
+                "score": 200
+              },
+              {
+                "title": "In Through the Out Door",
+                "artists": [
+                  "Led Zeppelin"
+                ],
+                "canonicalArtist": "Led Zeppelin",
+                "mbid": "f2b32fef-a1ae-3271-988d-8886f41d48b3",
+                "score": 200
+              },
+              {
+                "title": "In Through the Out Door",
+                "artists": [
+                  "Led Zeppelin"
+                ],
+                "canonicalArtist": "Led Zeppelin",
+                "mbid": "4f8def5d-c3da-400c-b2cc-ebc1ecce9b34",
+                "score": 200
+              },
+              {
+                "title": "In Through the Out Door",
+                "artists": [
+                  "Led Zeppelin"
+                ],
+                "canonicalArtist": "Led Zeppelin",
+                "mbid": "9c2f7717-d60e-4b12-8c27-02d00da2d344",
+                "score": 200
+              },
+              {
+                "title": "In Through the Out Door",
+                "artists": [
+                  "Led Zeppelin"
+                ],
+                "canonicalArtist": "Led Zeppelin",
+                "mbid": "8e71b5b2-fe6c-40a7-b544-f868140341b3",
+                "score": 200
+              },
+              {
+                "title": "In Through the Out Door",
+                "artists": [
+                  "Led Zeppelin"
+                ],
+                "canonicalArtist": "Led Zeppelin",
+                "mbid": "ffe2a83b-7dda-4d85-8b49-32a0a738b2da",
+                "score": 200
+              }
+            ],
+            "error": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "8836",
+      "event_artist": "Flying Pickets",
+      "songs": [
+        {
+          "input": {
+            "title": "Only You",
+            "performer": [
+              "Flying Pickets"
+            ],
+            "original_artist": "Yazoo"
+          },
+          "validation": {
+            "type": "recording",
+            "status": "CONFIRMED",
+            "search_level": "exact",
+            "query": "recording:\"Only You\" AND artist:\"Flying Pickets\"",
+            "original_title": null,
+            "normalized_title": "Only You",
+            "performers": [
+              "The Flying Pickets"
+            ],
+            "match": {
+              "title": "Only You",
+              "artists": [
+                "The Flying Pickets"
+              ],
+              "canonicalArtist": "The Flying Pickets",
+              "mbid": "a9f3f84e-7bec-4e55-acc9-c39ec3414787",
+              "score": 200
+            },
+            "candidates": [
+              {
+                "title": "Only You",
+                "artists": [
+                  "The Flying Pickets"
+                ],
+                "canonicalArtist": "The Flying Pickets",
+                "mbid": "a9f3f84e-7bec-4e55-acc9-c39ec3414787",
+                "score": 200
+              },
+              {
+                "title": "Only You",
+                "artists": [
+                  "The Flying Pickets"
+                ],
+                "canonicalArtist": "The Flying Pickets",
+                "mbid": "0e31c163-257f-42dc-9037-3598c0c95e65",
+                "score": 200
+              },
+              {
+                "title": "Only You",
+                "artists": [
+                  "The Flying Pickets"
+                ],
+                "canonicalArtist": "The Flying Pickets",
+                "mbid": "20028cbe-8fbc-4b1e-bf9d-6d1746282337",
+                "score": 200
+              },
+              {
+                "title": "Only You",
+                "artists": [
+                  "The Flying Pickets"
+                ],
+                "canonicalArtist": "The Flying Pickets",
+                "mbid": "a3aee915-be22-4542-b864-e75e32375770",
+                "score": 200
+              },
+              {
+                "title": "Only You",
+                "artists": [
+                  "The Flying Pickets"
+                ],
+                "canonicalArtist": "The Flying Pickets",
+                "mbid": "7e2a8918-0171-4e43-be4c-7b2cee8e26a3",
+                "score": 200
+              },
+              {
+                "title": "Only You",
+                "artists": [
+                  "The Flying Pickets"
+                ],
+                "canonicalArtist": "The Flying Pickets",
+                "mbid": "ce9e109d-7fc7-43ba-9d67-2f56a43f4141",
+                "score": 200
+              },
+              {
+                "title": "Only You",
+                "artists": [
+                  "The Flying Pickets"
+                ],
+                "canonicalArtist": "The Flying Pickets",
+                "mbid": "e652b5d3-fbde-4903-ab9f-d98049498ee6",
+                "score": 200
+              },
+              {
+                "title": "Only You",
+                "artists": [
+                  "The Flying Pickets"
+                ],
+                "canonicalArtist": "The Flying Pickets",
+                "mbid": "91f00ddd-590a-40e4-aa11-94cf165855e0",
+                "score": 200
+              },
+              {
+                "title": "Only You",
+                "artists": [
+                  "The Flying Pickets"
+                ],
+                "canonicalArtist": "The Flying Pickets",
+                "mbid": "d8635012-609e-4f54-9e43-354f3501b974",
+                "score": 200
+              },
+              {
+                "title": "Only You",
+                "artists": [
+                  "The Flying Pickets"
+                ],
+                "canonicalArtist": "The Flying Pickets",
+                "mbid": "2836ef70-d298-4b51-8728-f6553e9cd917",
+                "score": 200
+              }
+            ],
+            "split_parts": [],
+            "error": null
+          }
+        }
+      ],
+      "albums": []
+    },
+    {
+      "id": "8695",
+      "event_artist": "The Jam",
+      "songs": [],
+      "albums": []
+    },
+    {
+      "id": "8694",
+      "event_artist": "Toni Basil",
+      "songs": [
+        {
+          "input": {
+            "title": "Mickey",
+            "performer": [
+              "Toni Basil"
+            ],
+            "original_artist": null
+          },
+          "validation": {
+            "type": "recording",
+            "status": "CONFIRMED",
+            "search_level": "exact",
+            "query": "recording:\"Mickey\" AND artist:\"Toni Basil\"",
+            "original_title": null,
+            "normalized_title": "Mickey",
+            "performers": [
+              "Toni Basil"
+            ],
+            "match": {
+              "title": "Mickey",
+              "artists": [
+                "Toni Basil"
+              ],
+              "canonicalArtist": "Toni Basil",
+              "mbid": "3717cc94-ca3a-4cd3-99c6-02743c182832",
+              "score": 200
+            },
+            "candidates": [
+              {
+                "title": "Mickey",
+                "artists": [
+                  "Toni Basil"
+                ],
+                "canonicalArtist": "Toni Basil",
+                "mbid": "3717cc94-ca3a-4cd3-99c6-02743c182832",
+                "score": 200
+              },
+              {
+                "title": "Mickey",
+                "artists": [
+                  "Toni Basil"
+                ],
+                "canonicalArtist": "Toni Basil",
+                "mbid": "a6ae6e3c-7b05-47aa-9101-f24d3840ab94",
+                "score": 200
+              },
+              {
+                "title": "Mickey",
+                "artists": [
+                  "Toni Basil"
+                ],
+                "canonicalArtist": "Toni Basil",
+                "mbid": "d5730798-30d8-4ce6-8055-7e5f644d19e4",
+                "score": 200
+              },
+              {
+                "title": "Mickey",
+                "artists": [
+                  "Toni Basil"
+                ],
+                "canonicalArtist": "Toni Basil",
+                "mbid": "c7fed3cb-85ed-4000-b165-971f183b5214",
+                "score": 200
+              },
+              {
+                "title": "Mickey",
+                "artists": [
+                  "Toni Basil"
+                ],
+                "canonicalArtist": "Toni Basil",
+                "mbid": "7916bb0f-fd92-4754-a2af-13a4082bd591",
+                "score": 200
+              },
+              {
+                "title": "Mickey",
+                "artists": [
+                  "Toni Basil"
+                ],
+                "canonicalArtist": "Toni Basil",
+                "mbid": "128a0b6a-7a6b-4c69-b7f1-d91a25f8d3be",
+                "score": 200
+              },
+              {
+                "title": "Mickey",
+                "artists": [
+                  "Toni Basil"
+                ],
+                "canonicalArtist": "Toni Basil",
+                "mbid": "65ec5229-7e49-4888-9fc2-94227069bd41",
+                "score": 200
+              },
+              {
+                "title": "Mickey",
+                "artists": [
+                  "Toni Basil"
+                ],
+                "canonicalArtist": "Toni Basil",
+                "mbid": "a0ced9a9-1dfe-422d-a191-e33e6554ff5b",
+                "score": 200
+              },
+              {
+                "title": "Mickey",
+                "artists": [
+                  "Toni Basil"
+                ],
+                "canonicalArtist": "Toni Basil",
+                "mbid": "120e9dc8-1cbd-4e90-a915-05b48406491b",
+                "score": 200
+              },
+              {
+                "title": "Mickey",
+                "artists": [
+                  "Toni Basil"
+                ],
+                "canonicalArtist": "Toni Basil",
+                "mbid": "f9a984d8-d57a-43bf-917b-8eaf50b02462",
+                "score": 200
+              }
+            ],
+            "split_parts": [],
+            "error": null
+          }
+        },
+        {
+          "input": {
+            "title": "Kitty",
+            "performer": [
+              "Racey"
+            ],
+            "original_artist": null
+          },
+          "validation": {
+            "type": "recording",
+            "status": "CONFIRMED",
+            "search_level": "exact",
+            "query": "recording:\"Kitty\" AND artist:\"Racey\"",
+            "original_title": null,
+            "normalized_title": "Kitty",
+            "performers": [
+              "Racey"
+            ],
+            "match": {
+              "title": "Kitty",
+              "artists": [
+                "Racey"
+              ],
+              "canonicalArtist": "Racey",
+              "mbid": "191ee552-c261-4252-ad25-e36aa9bbf5e3",
+              "score": 200
+            },
+            "candidates": [
+              {
+                "title": "Kitty",
+                "artists": [
+                  "Racey"
+                ],
+                "canonicalArtist": "Racey",
+                "mbid": "191ee552-c261-4252-ad25-e36aa9bbf5e3",
+                "score": 200
+              },
+              {
+                "title": "Kitty",
+                "artists": [
+                  "Racey"
+                ],
+                "canonicalArtist": "Racey",
+                "mbid": "ba320b6e-1d55-4ed4-8fb4-34f64312e280",
+                "score": 200
+              },
+              {
+                "title": "Kitty",
+                "artists": [
+                  "Racey"
+                ],
+                "canonicalArtist": "Racey",
+                "mbid": "67bc494e-fc7e-4728-8cac-a1449c4826e7",
+                "score": 200
+              },
+              {
+                "title": "Kitty",
+                "artists": [
+                  "Racey"
+                ],
+                "canonicalArtist": "Racey",
+                "mbid": "742dd1c1-794f-4182-a0a7-c27bb8b3184d",
+                "score": 200
+              }
+            ],
+            "split_parts": [],
+            "error": null
+          }
+        }
+      ],
+      "albums": []
+    },
+    {
+      "id": "15372",
+      "event_artist": "Kiss",
+      "songs": [],
+      "albums": []
+    },
+    {
+      "id": "6993",
+      "event_artist": "James Brown",
+      "songs": [],
+      "albums": []
+    },
+    {
+      "id": "6865",
+      "event_artist": "Benny Hill",
+      "songs": [
+        {
+          "input": {
+            "title": "Ernie (The Fastest Milkman In The West)",
+            "performer": [
+              "Benny Hill"
+            ],
+            "original_artist": null
+          },
+          "validation": {
+            "type": "recording",
+            "status": "CONFIRMED",
+            "search_level": "exact",
+            "query": "recording:\"Ernie \\(The Fastest Milkman In The West\\)\" AND artist:\"Benny Hill\"",
+            "original_title": null,
+            "normalized_title": "Ernie (The Fastest Milkman in the West)",
+            "performers": [
+              "Benny Hill"
+            ],
+            "match": {
+              "title": "Ernie (The Fastest Milkman in the West)",
+              "artists": [
+                "Benny Hill"
+              ],
+              "canonicalArtist": "Benny Hill",
+              "mbid": "2c30c378-f4e3-4daa-980a-59a23a8b12dd",
+              "score": 200
+            },
+            "candidates": [
+              {
+                "title": "Ernie (The Fastest Milkman in the West)",
+                "artists": [
+                  "Benny Hill"
+                ],
+                "canonicalArtist": "Benny Hill",
+                "mbid": "2c30c378-f4e3-4daa-980a-59a23a8b12dd",
+                "score": 200
+              },
+              {
+                "title": "Ernie (The Fastest Milkman in the West)",
+                "artists": [
+                  "Benny Hill"
+                ],
+                "canonicalArtist": "Benny Hill",
+                "mbid": "8e869337-c80d-43ad-9ff8-07fb414116df",
+                "score": 200
+              },
+              {
+                "title": "Ernie (The Fastest Milkman in the West)",
+                "artists": [
+                  "Benny Hill"
+                ],
+                "canonicalArtist": "Benny Hill",
+                "mbid": "523cffaf-f21d-4420-90c7-6731328f625c",
+                "score": 200
+              },
+              {
+                "title": "Ernie (The Fastest Milkman In The West)",
+                "artists": [
+                  "Benny Hill"
+                ],
+                "canonicalArtist": "Benny Hill",
+                "mbid": "c7f9af53-372d-4c99-beca-8f0aa62f2250",
+                "score": 200
+              },
+              {
+                "title": "Ernie (The Fastest Milkman in the West)",
+                "artists": [
+                  "Benny Hill"
+                ],
+                "canonicalArtist": "Benny Hill",
+                "mbid": "5acd7540-e09a-4668-9103-628b40f10cc8",
+                "score": 200
+              }
+            ],
+            "split_parts": [],
+            "error": null
+          }
+        }
+      ],
+      "albums": []
+    },
+    {
+      "id": "6401",
+      "event_artist": "Eric Clapton",
+      "songs": [],
+      "albums": []
+    },
+    {
+      "id": "6400",
+      "event_artist": "The Scaffold",
+      "songs": [
+        {
+          "input": {
+            "title": "Lily The Pink",
+            "performer": [
+              "The Scaffold"
+            ],
+            "original_artist": "The Ballad of Lydia Pinkham"
+          },
+          "validation": {
+            "type": "recording",
+            "status": "CONFIRMED",
+            "search_level": "exact",
+            "query": "recording:\"Lily The Pink\" AND artist:\"The Scaffold\"",
+            "original_title": null,
+            "normalized_title": "Lily the Pink",
+            "performers": [
+              "The Scaffold"
+            ],
+            "match": {
+              "title": "Lily the Pink",
+              "artists": [
+                "The Scaffold"
+              ],
+              "canonicalArtist": "The Scaffold",
+              "mbid": "599efe9e-7d85-4745-8b05-fd14b87418b6",
+              "score": 200
+            },
+            "candidates": [
+              {
+                "title": "Lily the Pink",
+                "artists": [
+                  "The Scaffold"
+                ],
+                "canonicalArtist": "The Scaffold",
+                "mbid": "599efe9e-7d85-4745-8b05-fd14b87418b6",
+                "score": 200
+              },
+              {
+                "title": "Lily the Pink",
+                "artists": [
+                  "The Scaffold"
+                ],
+                "canonicalArtist": "The Scaffold",
+                "mbid": "f2939aa4-e28a-4249-adce-a4e47e96eb86",
+                "score": 200
+              },
+              {
+                "title": "Lily the Pink",
+                "artists": [
+                  "The Scaffold"
+                ],
+                "canonicalArtist": "The Scaffold",
+                "mbid": "8a6eca63-bc38-49f4-862d-091fbf59c120",
+                "score": 200
+              },
+              {
+                "title": "Lily the Pink",
+                "artists": [
+                  "The Scaffold"
+                ],
+                "canonicalArtist": "The Scaffold",
+                "mbid": "f1cb024f-e4f8-4add-a0ca-25cdf86e86b6",
+                "score": 200
+              },
+              {
+                "title": "Lily the Pink",
+                "artists": [
+                  "The Scaffold"
+                ],
+                "canonicalArtist": "The Scaffold",
+                "mbid": "6907bf99-58d0-4f44-b0cb-427228513f12",
+                "score": 200
+              },
+              {
+                "title": "Lily the Pink",
+                "artists": [
+                  "The Scaffold"
+                ],
+                "canonicalArtist": "The Scaffold",
+                "mbid": "476cf2f5-472f-4b60-a829-12bc5e8bba92",
+                "score": 200
+              },
+              {
+                "title": "Lily the Pink",
+                "artists": [
+                  "The Scaffold"
+                ],
+                "canonicalArtist": "The Scaffold",
+                "mbid": "106920a2-374a-44a9-9bad-0e9ac0568b93",
+                "score": 200
+              },
+              {
+                "title": "Lily the Pink",
+                "artists": [
+                  "The Scaffold"
+                ],
+                "canonicalArtist": "The Scaffold",
+                "mbid": "130fba5b-c65b-4342-b77a-b9453a09bc49",
+                "score": 200
+              },
+              {
+                "title": "Lily the Pink",
+                "artists": [
+                  "The Scaffold"
+                ],
+                "canonicalArtist": "The Scaffold",
+                "mbid": "48145caa-6d7f-4e65-91dd-e5023031003e",
+                "score": 200
+              },
+              {
+                "title": "Lily the Pink",
+                "artists": [
+                  "The Scaffold"
+                ],
+                "canonicalArtist": "The Scaffold",
+                "mbid": "0704575e-368d-434c-917e-67512f120ee4",
+                "score": 200
+              }
+            ],
+            "split_parts": [],
+            "error": null
+          }
+        },
+        {
+          "input": {
+            "title": "The Ballad of Lydia Pinkham",
+            "performer": [
+              "The Scaffold"
+            ],
+            "original_artist": null
+          },
+          "validation": {
+            "type": "recording",
+            "status": "REVIEW",
+            "search_level": "loose",
+            "query": "recording:The Ballad of Lydia Pinkham AND artist:\"The Scaffold\"",
+            "original_title": null,
+            "normalized_title": null,
+            "performers": [
+              "The Scaffold"
+            ],
+            "match": null,
+            "candidates": [],
+            "split_parts": [],
+            "error": null
+          }
+        }
+      ],
+      "albums": []
+    },
+    {
+      "id": "22493",
+      "event_artist": "Elton John",
+      "songs": [],
+      "albums": []
+    },
+    {
+      "id": "4348",
+      "event_artist": "Sam Cooke",
+      "songs": [],
+      "albums": []
+    },
+    {
+      "id": "5483",
+      "event_artist": "The Marvelettes",
+      "songs": [
+        {
+          "input": {
+            "title": "Please Mr Postman",
+            "performer": [
+              "The Marvelettes"
+            ],
+            "original_artist": null
+          },
+          "validation": {
+            "type": "recording",
+            "status": "CONFIRMED",
+            "search_level": "exact",
+            "query": "recording:\"Please Mr Postman\" AND artist:\"The Marvelettes\"",
+            "original_title": null,
+            "normalized_title": "Please Mr. Postman",
+            "performers": [
+              "The Marvelettes"
+            ],
+            "match": {
+              "title": "Please Mr. Postman",
+              "artists": [
+                "The Marvelettes"
+              ],
+              "canonicalArtist": "The Marvelettes",
+              "mbid": "cb019d66-6270-4722-98bb-9e6b92eb4b45",
+              "score": 200
+            },
+            "candidates": [
+              {
+                "title": "Please Mr. Postman",
+                "artists": [
+                  "The Marvelettes"
+                ],
+                "canonicalArtist": "The Marvelettes",
+                "mbid": "cb019d66-6270-4722-98bb-9e6b92eb4b45",
+                "score": 200
+              },
+              {
+                "title": "Please Mr. Postman",
+                "artists": [
+                  "The Marvelettes"
+                ],
+                "canonicalArtist": "The Marvelettes",
+                "mbid": "f9b03e74-8ac8-4239-8929-e5a3066b712e",
+                "score": 200
+              },
+              {
+                "title": "Please Mr Postman",
+                "artists": [
+                  "The Marvelettes"
+                ],
+                "canonicalArtist": "The Marvelettes",
+                "mbid": "66c336e5-b79f-4ad1-8faa-700641dd4da8",
+                "score": 200
+              },
+              {
+                "title": "Please Mr. Postman",
+                "artists": [
+                  "The Marvelettes"
+                ],
+                "canonicalArtist": "The Marvelettes",
+                "mbid": "04feb559-fb74-4bfc-9d0f-16a859c8425b",
+                "score": 200
+              },
+              {
+                "title": "Please Mr. Postman",
+                "artists": [
+                  "The Marvelettes"
+                ],
+                "canonicalArtist": "The Marvelettes",
+                "mbid": "70a1210c-d67c-4cd6-bd1b-65734e5da182",
+                "score": 200
+              },
+              {
+                "title": "Please Mr. Postman",
+                "artists": [
+                  "The Marvelettes"
+                ],
+                "canonicalArtist": "The Marvelettes",
+                "mbid": "dca81543-a531-4eb9-b949-3f1c9ef4ca60",
+                "score": 200
+              },
+              {
+                "title": "Please Mr. Postman",
+                "artists": [
+                  "The Marvelettes"
+                ],
+                "canonicalArtist": "The Marvelettes",
+                "mbid": "a133a768-0bd6-49ef-adf8-f49ee6d2f7d5",
+                "score": 200
+              },
+              {
+                "title": "Please Mr. Postman",
+                "artists": [
+                  "The Marvelettes"
+                ],
+                "canonicalArtist": "The Marvelettes",
+                "mbid": "67100144-99f8-451f-80d9-c90f3d929ac6",
+                "score": 200
+              },
+              {
+                "title": "Please Mr. Postman",
+                "artists": [
+                  "The Marvelettes"
+                ],
+                "canonicalArtist": "The Marvelettes",
+                "mbid": "f5781efb-1a34-4e18-b179-8ada45d2c7cc",
+                "score": 200
+              },
+              {
+                "title": "Please Mr. Postman",
+                "artists": [
+                  "The Marvelettes"
+                ],
+                "canonicalArtist": "The Marvelettes",
+                "mbid": "8989720d-e530-4f4f-90e0-4588ebeed298",
+                "score": 200
+              }
+            ],
+            "split_parts": [],
+            "error": null
+          }
+        }
+      ],
+      "albums": []
+    },
+    {
+      "id": "5482",
+      "event_artist": "Elvis Presley",
+      "songs": [],
+      "albums": [
+        {
+          "input": {
+            "title": "Blue Hawaii",
+            "artist": "Elvis Presley"
+          },
+          "validation": {
+            "type": "release",
+            "status": "CONFIRMED",
+            "search_level": "exact",
+            "query": "release:\"Blue Hawaii\" AND artist:\"Elvis Presley\"",
+            "original_title": null,
+            "normalized_title": "Blue Hawaii",
+            "match": {
+              "title": "Blue Hawaii",
+              "artists": [
+                "Elvis Presley"
+              ],
+              "canonicalArtist": "Elvis Presley",
+              "mbid": "c0aec8c9-955f-4d65-a6f9-9444cbdf22ce",
+              "score": 200
+            },
+            "candidates": [
+              {
+                "title": "Blue Hawaii",
+                "artists": [
+                  "Elvis Presley"
+                ],
+                "canonicalArtist": "Elvis Presley",
+                "mbid": "c0aec8c9-955f-4d65-a6f9-9444cbdf22ce",
+                "score": 200
+              },
+              {
+                "title": "Blue Hawaii",
+                "artists": [
+                  "Elvis Presley"
+                ],
+                "canonicalArtist": "Elvis Presley",
+                "mbid": "860587f7-55e6-46a5-bdec-81620dd0cf1b",
+                "score": 200
+              },
+              {
+                "title": "Blue Hawaii",
+                "artists": [
+                  "Elvis Presley"
+                ],
+                "canonicalArtist": "Elvis Presley",
+                "mbid": "676318aa-1d34-4c97-bf2c-a8289d6efcea",
+                "score": 200
+              },
+              {
+                "title": "Blue Hawaii",
+                "artists": [
+                  "Elvis Presley"
+                ],
+                "canonicalArtist": "Elvis Presley",
+                "mbid": "b8e8c686-dbba-3803-b948-10824ae321d2",
+                "score": 200
+              },
+              {
+                "title": "Blue Hawaii",
+                "artists": [
+                  "Elvis Presley"
+                ],
+                "canonicalArtist": "Elvis Presley",
+                "mbid": "551061cb-f598-41e9-9ecb-380e7f5d405f",
+                "score": 200
+              },
+              {
+                "title": "Blue Hawaii",
+                "artists": [
+                  "Elvis Presley"
+                ],
+                "canonicalArtist": "Elvis Presley",
+                "mbid": "585ee8f5-cb09-4a7e-80aa-d0cd12779835",
+                "score": 200
+              },
+              {
+                "title": "Blue Hawaii",
+                "artists": [
+                  "Elvis Presley"
+                ],
+                "canonicalArtist": "Elvis Presley",
+                "mbid": "f7f86087-13ba-423c-acf7-2fb0f6fbbf40",
+                "score": 200
+              },
+              {
+                "title": "Blue Hawaii",
+                "artists": [
+                  "Elvis Presley"
+                ],
+                "canonicalArtist": "Elvis Presley",
+                "mbid": "6f5eec7b-3c43-43f5-9a0c-c68b158c940b",
+                "score": 200
+              },
+              {
+                "title": "Blue Hawaii",
+                "artists": [
+                  "Elvis Presley"
+                ],
+                "canonicalArtist": "Elvis Presley",
+                "mbid": "6174b62b-e548-4001-8fbb-fdec2c3ddc9d",
+                "score": 200
+              },
+              {
+                "title": "Blue Hawaii",
+                "artists": [
+                  "Elvis Presley"
+                ],
+                "canonicalArtist": "Elvis Presley",
+                "mbid": "a81a5ee6-5af1-470d-8578-968a2f1b9e48",
+                "score": 200
+              }
+            ],
+            "error": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "18520",
+      "event_artist": "Avenged Sevenfold",
+      "songs": [],
+      "albums": [
+        {
+          "input": {
+            "title": "Nightmare",
+            "artist": "Avenged Sevenfold"
+          },
+          "validation": {
+            "type": "release",
+            "status": "CONFIRMED",
+            "search_level": "exact",
+            "query": "release:\"Nightmare\" AND artist:\"Avenged Sevenfold\"",
+            "original_title": null,
+            "normalized_title": "Nightmare",
+            "match": {
+              "title": "Nightmare",
+              "artists": [
+                "Avenged Sevenfold"
+              ],
+              "canonicalArtist": "Avenged Sevenfold",
+              "mbid": "37e4a79b-723f-4501-94aa-775c609b7fdf",
+              "score": 200
+            },
+            "candidates": [
+              {
+                "title": "Nightmare",
+                "artists": [
+                  "Avenged Sevenfold"
+                ],
+                "canonicalArtist": "Avenged Sevenfold",
+                "mbid": "37e4a79b-723f-4501-94aa-775c609b7fdf",
+                "score": 200
+              },
+              {
+                "title": "Nightmare",
+                "artists": [
+                  "Avenged Sevenfold"
+                ],
+                "canonicalArtist": "Avenged Sevenfold",
+                "mbid": "85cb4213-ffc2-38b1-a256-bd6e5ce2e0af",
+                "score": 200
+              },
+              {
+                "title": "Nightmare",
+                "artists": [
+                  "Avenged Sevenfold"
+                ],
+                "canonicalArtist": "Avenged Sevenfold",
+                "mbid": "f3c47f70-4ffa-4765-ad01-5cadca338023",
+                "score": 200
+              },
+              {
+                "title": "Nightmare",
+                "artists": [
+                  "Avenged Sevenfold"
+                ],
+                "canonicalArtist": "Avenged Sevenfold",
+                "mbid": "d325c65b-e154-4897-9675-edfe4c3b8b8d",
+                "score": 200
+              },
+              {
+                "title": "Nightmare",
+                "artists": [
+                  "Avenged Sevenfold"
+                ],
+                "canonicalArtist": "Avenged Sevenfold",
+                "mbid": "5c630a2f-2457-43fe-ab60-6ae74552c3fd",
+                "score": 200
+              },
+              {
+                "title": "Nightmare",
+                "artists": [
+                  "Avenged Sevenfold"
+                ],
+                "canonicalArtist": "Avenged Sevenfold",
+                "mbid": "d69f89eb-bcbf-4de6-9968-20c0dbba882e",
+                "score": 200
+              },
+              {
+                "title": "Nightmare",
+                "artists": [
+                  "Avenged Sevenfold"
+                ],
+                "canonicalArtist": "Avenged Sevenfold",
+                "mbid": "59b50e4f-da43-4bf2-9772-eea8234427f8",
+                "score": 200
+              },
+              {
+                "title": "Nightmare",
+                "artists": [
+                  "Avenged Sevenfold"
+                ],
+                "canonicalArtist": "Avenged Sevenfold",
+                "mbid": "17d90f48-9128-4693-86cd-2d940f87f69f",
+                "score": 200
+              },
+              {
+                "title": "Nightmare",
+                "artists": [
+                  "Avenged Sevenfold"
+                ],
+                "canonicalArtist": "Avenged Sevenfold",
+                "mbid": "a1b0e073-2427-43da-a59c-8fb8d81251f5",
+                "score": 200
+              },
+              {
+                "title": "Nightmare",
+                "artists": [
+                  "Avenged Sevenfold"
+                ],
+                "canonicalArtist": "Avenged Sevenfold",
+                "mbid": "cf2c92cd-9fb4-42cc-861a-57349515be24",
+                "score": 200
+              }
+            ],
+            "error": null
+          }
+        },
+        {
+          "input": {
+            "title": "Hail to the King",
+            "artist": "Avenged Sevenfold"
+          },
+          "validation": {
+            "type": "release",
+            "status": "CONFIRMED",
+            "search_level": "exact",
+            "query": "release:\"Hail to the King\" AND artist:\"Avenged Sevenfold\"",
+            "original_title": null,
+            "normalized_title": "Hail to the King",
+            "match": {
+              "title": "Hail to the King",
+              "artists": [
+                "Avenged Sevenfold"
+              ],
+              "canonicalArtist": "Avenged Sevenfold",
+              "mbid": "e3e63dfb-adfc-4e6d-828d-973fc9542b71",
+              "score": 200
+            },
+            "candidates": [
+              {
+                "title": "Hail to the King",
+                "artists": [
+                  "Avenged Sevenfold"
+                ],
+                "canonicalArtist": "Avenged Sevenfold",
+                "mbid": "e3e63dfb-adfc-4e6d-828d-973fc9542b71",
+                "score": 200
+              },
+              {
+                "title": "Hail to the King",
+                "artists": [
+                  "Avenged Sevenfold"
+                ],
+                "canonicalArtist": "Avenged Sevenfold",
+                "mbid": "691fe438-315d-4d34-998d-ee27911c2dbc",
+                "score": 200
+              },
+              {
+                "title": "Hail to the King",
+                "artists": [
+                  "Avenged Sevenfold"
+                ],
+                "canonicalArtist": "Avenged Sevenfold",
+                "mbid": "371811c9-6ad1-47b3-b038-9e766387b0ee",
+                "score": 200
+              },
+              {
+                "title": "Hail to the King",
+                "artists": [
+                  "Avenged Sevenfold"
+                ],
+                "canonicalArtist": "Avenged Sevenfold",
+                "mbid": "80dae2d3-811c-42d2-b9d0-15eecbf71eb9",
+                "score": 200
+              },
+              {
+                "title": "Hail to the King",
+                "artists": [
+                  "Avenged Sevenfold"
+                ],
+                "canonicalArtist": "Avenged Sevenfold",
+                "mbid": "d167eb1e-2822-4467-8d12-1859ad14d2cf",
+                "score": 200
+              },
+              {
+                "title": "Hail to the King",
+                "artists": [
+                  "Avenged Sevenfold"
+                ],
+                "canonicalArtist": "Avenged Sevenfold",
+                "mbid": "e441cc38-ea43-4f6e-ae40-2c6dd03d3f18",
+                "score": 200
+              },
+              {
+                "title": "Hail to the King",
+                "artists": [
+                  "Avenged Sevenfold"
+                ],
+                "canonicalArtist": "Avenged Sevenfold",
+                "mbid": "6ce3d1be-1cee-4eba-868d-7c2e978bb614",
+                "score": 200
+              },
+              {
+                "title": "Hail to the King",
+                "artists": [
+                  "Avenged Sevenfold"
+                ],
+                "canonicalArtist": "Avenged Sevenfold",
+                "mbid": "d9719a7a-ba22-4a4c-9d43-5185c299c049",
+                "score": 200
+              },
+              {
+                "title": "Hail to the King",
+                "artists": [
+                  "Avenged Sevenfold"
+                ],
+                "canonicalArtist": "Avenged Sevenfold",
+                "mbid": "3b6553eb-de7d-4b31-a911-c97ee3fe4612",
+                "score": 200
+              },
+              {
+                "title": "Hail to the King",
+                "artists": [
+                  "Avenged Sevenfold"
+                ],
+                "canonicalArtist": "Avenged Sevenfold",
+                "mbid": "6799c193-fa17-417e-8f75-0862928da695",
+                "score": 200
+              }
+            ],
+            "error": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "3954",
+      "event_artist": "Easther Bennett",
+      "songs": [
+        {
+          "input": {
+            "title": "I Wanna Be The Only One",
+            "performer": [
+              "Eternal"
+            ],
+            "original_artist": null
+          },
+          "validation": {
+            "type": "recording",
+            "status": "CONFIRMED",
+            "search_level": "exact",
+            "query": "recording:\"I Wanna Be The Only One\" AND artist:\"Eternal\"",
+            "original_title": null,
+            "normalized_title": "I Wanna Be the Only One",
+            "performers": [
+              "Eternal"
+            ],
+            "match": {
+              "title": "I Wanna Be the Only One",
+              "artists": [
+                "Eternal"
+              ],
+              "canonicalArtist": "Eternal",
+              "mbid": "4b02db56-9853-4f8b-bff1-e6c44960e3c3",
+              "score": 200
+            },
+            "candidates": [
+              {
+                "title": "I Wanna Be the Only One",
+                "artists": [
+                  "Eternal"
+                ],
+                "canonicalArtist": "Eternal",
+                "mbid": "4b02db56-9853-4f8b-bff1-e6c44960e3c3",
+                "score": 200
+              },
+              {
+                "title": "I Wanna Be the Only One",
+                "artists": [
+                  "Eternal"
+                ],
+                "canonicalArtist": "Eternal",
+                "mbid": "2a984a50-f908-481c-aa95-438e9c9b1475",
+                "score": 200
+              },
+              {
+                "title": "I Wanna Be the Only One",
+                "artists": [
+                  "Eternal"
+                ],
+                "canonicalArtist": "Eternal",
+                "mbid": "3e61a64b-265e-46c2-8360-16a148ce860a",
+                "score": 200
+              },
+              {
+                "title": "I Wanna Be the Only One",
+                "artists": [
+                  "Eternal"
+                ],
+                "canonicalArtist": "Eternal",
+                "mbid": "4ca9dfb6-d43b-426e-8f02-78ca9951451a",
+                "score": 200
+              },
+              {
+                "title": "I Wanna Be the Only One",
+                "artists": [
+                  "Eternal"
+                ],
+                "canonicalArtist": "Eternal",
+                "mbid": "87a78d7f-6638-41cc-9f22-7daa60d3340c",
+                "score": 200
+              },
+              {
+                "title": "I Wanna Be the Only One",
+                "artists": [
+                  "Eternal",
+                  "BeBe Winans"
+                ],
+                "canonicalArtist": "Eternal feat. BeBe Winans",
+                "mbid": "11fea347-df32-403b-aba3-4a1a5f32ee22",
+                "score": 200
+              },
+              {
+                "title": "I Wanna Be the Only One",
+                "artists": [
+                  "Eternal",
+                  "BeBe Winans"
+                ],
+                "canonicalArtist": "Eternal & BeBe Winans",
+                "mbid": "daff878a-4d90-4d4f-83ce-21f6598a2fb4",
+                "score": 200
+              },
+              {
+                "title": "I Wanna Be The Only One",
+                "artists": [
+                  "Eternal",
+                  "BeBe Winans"
+                ],
+                "canonicalArtist": "Eternal feat. BeBe Winans",
+                "mbid": "4fb756cb-1d2b-4f77-9257-124f6427bafe",
+                "score": 200
+              },
+              {
+                "title": "I Wanna Be the Only One",
+                "artists": [
+                  "Eternal",
+                  "BeBe Winans"
+                ],
+                "canonicalArtist": "Eternal feat. BeBe Winans",
+                "mbid": "f13c2f2e-4ed5-4ef2-ac9f-05410f32f948",
+                "score": 200
+              },
+              {
+                "title": "I Wanna Be the Only One (radio edit)",
+                "artists": [
+                  "Eternal"
+                ],
+                "canonicalArtist": "Eternal",
+                "mbid": "76507dda-17be-4e4a-8862-f58941ab5af3",
+                "score": 160
+              }
+            ],
+            "split_parts": [],
+            "error": null
+          }
+        }
+      ],
+      "albums": [
+        {
+          "input": {
+            "title": "Always & Forever",
+            "artist": "Eternal"
+          },
+          "validation": {
+            "type": "release",
+            "status": "CONFIRMED",
+            "search_level": "exact",
+            "query": "release:\"Always & Forever\" AND artist:\"Eternal\"",
+            "original_title": null,
+            "normalized_title": "Always & Forever",
+            "match": {
+              "title": "Always & Forever",
+              "artists": [
+                "Eternal"
+              ],
+              "canonicalArtist": "Eternal",
+              "mbid": "a832c582-efb4-4427-95cd-a1d607b695a7",
+              "score": 200
+            },
+            "candidates": [
+              {
+                "title": "Always & Forever",
+                "artists": [
+                  "Eternal"
+                ],
+                "canonicalArtist": "Eternal",
+                "mbid": "a832c582-efb4-4427-95cd-a1d607b695a7",
+                "score": 200
+              },
+              {
+                "title": "Always & Forever",
+                "artists": [
+                  "Eternal"
+                ],
+                "canonicalArtist": "Eternal",
+                "mbid": "9b744fbc-3ad0-4dec-9b88-464e5dcc8178",
+                "score": 200
+              },
+              {
+                "title": "Always and Forever",
+                "artists": [
+                  "Eternal"
+                ],
+                "canonicalArtist": "Eternal",
+                "mbid": "0a9dedaf-c29a-47f4-bd83-d02bf3f652b5",
+                "score": 100
+              }
+            ],
+            "error": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "3577",
+      "event_artist": "DJ Yella",
+      "songs": [],
+      "albums": []
+    },
+    {
+      "id": "3307",
+      "event_artist": "Justin Currie",
+      "songs": [
+        {
+          "input": {
+            "title": "Nothing Ever Happens",
+            "performer": [
+              "Del Amitri"
+            ],
+            "original_artist": null
+          },
+          "validation": {
+            "type": "recording",
+            "status": "CONFIRMED",
+            "search_level": "exact",
+            "query": "recording:\"Nothing Ever Happens\" AND artist:\"Del Amitri\"",
+            "original_title": null,
+            "normalized_title": "Nothing Ever Happens",
+            "performers": [
+              "Del Amitri"
+            ],
+            "match": {
+              "title": "Nothing Ever Happens",
+              "artists": [
+                "Del Amitri"
+              ],
+              "canonicalArtist": "Del Amitri",
+              "mbid": "a4208f37-bcba-4cd2-9e20-6c3a6c94f53a",
+              "score": 200
+            },
+            "candidates": [
+              {
+                "title": "Nothing Ever Happens",
+                "artists": [
+                  "Del Amitri"
+                ],
+                "canonicalArtist": "Del Amitri",
+                "mbid": "a4208f37-bcba-4cd2-9e20-6c3a6c94f53a",
+                "score": 200
+              },
+              {
+                "title": "Nothing Ever Happens",
+                "artists": [
+                  "Del Amitri"
+                ],
+                "canonicalArtist": "Del Amitri",
+                "mbid": "8d4be645-e94c-422d-9625-79595b604844",
+                "score": 200
+              },
+              {
+                "title": "Nothing Ever Happens",
+                "artists": [
+                  "Del Amitri"
+                ],
+                "canonicalArtist": "Del Amitri",
+                "mbid": "4fb8c47d-7da4-4bc9-8213-1b81ddada032",
+                "score": 200
+              },
+              {
+                "title": "Nothing Ever Happens",
+                "artists": [
+                  "Del Amitri"
+                ],
+                "canonicalArtist": "Del Amitri",
+                "mbid": "e2381aa5-2e47-40f0-af8e-e634fb0285c9",
+                "score": 200
+              },
+              {
+                "title": "Nothing Ever Happens",
+                "artists": [
+                  "Del Amitri"
+                ],
+                "canonicalArtist": "Del Amitri",
+                "mbid": "7bac566c-e911-48b4-964b-00a5fe7b66e1",
+                "score": 200
+              },
+              {
+                "title": "Nothing Ever Happens",
+                "artists": [
+                  "Del Amitri"
+                ],
+                "canonicalArtist": "Del Amitri",
+                "mbid": "f38b555c-9548-4e4d-900e-a9c857effe14",
+                "score": 200
+              },
+              {
+                "title": "Nothing Ever Happens",
+                "artists": [
+                  "Del Amitri"
+                ],
+                "canonicalArtist": "Del Amitri",
+                "mbid": "9c31a594-c78b-48e2-8883-ab9221febed4",
+                "score": 200
+              },
+              {
+                "title": "Nothing Ever Happens",
+                "artists": [
+                  "Del Amitri"
+                ],
+                "canonicalArtist": "Del Amitri",
+                "mbid": "94793237-e1c9-4d1b-a370-154bf6e85a96",
+                "score": 200
+              },
+              {
+                "title": "Nothing Ever Happens",
+                "artists": [
+                  "Del Amitri"
+                ],
+                "canonicalArtist": "Del Amitri",
+                "mbid": "513d5fb3-4c86-4dd0-b1ad-e88f0a5bd394",
+                "score": 200
+              },
+              {
+                "title": "Nothing Ever Happens",
+                "artists": [
+                  "Del Amitri"
+                ],
+                "canonicalArtist": "Del Amitri",
+                "mbid": "9473556c-ad66-4fe6-92fe-22d3a3acb30f",
+                "score": 200
+              }
+            ],
+            "split_parts": [],
+            "error": null
+          }
+        },
+        {
+          "input": {
+            "title": "Roll to Me",
+            "performer": [
+              "Del Amitri"
+            ],
+            "original_artist": null
+          },
+          "validation": {
+            "type": "recording",
+            "status": "CONFIRMED",
+            "search_level": "exact",
+            "query": "recording:\"Roll to Me\" AND artist:\"Del Amitri\"",
+            "original_title": null,
+            "normalized_title": "Roll To Me",
+            "performers": [
+              "Del Amitri"
+            ],
+            "match": {
+              "title": "Roll To Me",
+              "artists": [
+                "Del Amitri"
+              ],
+              "canonicalArtist": "Del Amitri",
+              "mbid": "6e6ac6b9-4437-40be-9f78-58c3a4f27c5f",
+              "score": 200
+            },
+            "candidates": [
+              {
+                "title": "Roll To Me",
+                "artists": [
+                  "Del Amitri"
+                ],
+                "canonicalArtist": "Del Amitri",
+                "mbid": "6e6ac6b9-4437-40be-9f78-58c3a4f27c5f",
+                "score": 200
+              },
+              {
+                "title": "Roll To Me",
+                "artists": [
+                  "Del Amitri"
+                ],
+                "canonicalArtist": "Del Amitri",
+                "mbid": "032d0292-3499-4989-86a7-49bb841d012d",
+                "score": 200
+              },
+              {
+                "title": "Roll to Me",
+                "artists": [
+                  "Del Amitri"
+                ],
+                "canonicalArtist": "Del Amitri",
+                "mbid": "9383fe69-ea30-40a1-aad7-fa79ed657fcc",
+                "score": 200
+              },
+              {
+                "title": "Roll to Me",
+                "artists": [
+                  "Del Amitri"
+                ],
+                "canonicalArtist": "Del Amitri",
+                "mbid": "9c09c51d-6b30-499e-832f-12401253e4ac",
+                "score": 200
+              },
+              {
+                "title": "Roll To Me",
+                "artists": [
+                  "Del Amitri"
+                ],
+                "canonicalArtist": "Del Amitri",
+                "mbid": "9abcc04d-e058-40dd-84ee-f0f47041a140",
+                "score": 200
+              },
+              {
+                "title": "Roll To Me",
+                "artists": [
+                  "Del Amitri"
+                ],
+                "canonicalArtist": "Del Amitri",
+                "mbid": "61528163-90de-414a-a470-fa7568bb6d5e",
+                "score": 200
+              },
+              {
+                "title": "Roll to Me",
+                "artists": [
+                  "Del Amitri"
+                ],
+                "canonicalArtist": "Del Amitri",
+                "mbid": "48da84de-e878-456b-84fe-24a2680526b1",
+                "score": 200
+              },
+              {
+                "title": "Roll to Me",
+                "artists": [
+                  "Del Amitri"
+                ],
+                "canonicalArtist": "Del Amitri",
+                "mbid": "115b01c2-b3f5-4810-9b3c-d1f1ae7b3b97",
+                "score": 200
+              },
+              {
+                "title": "Roll to Me",
+                "artists": [
+                  "Del Amitri"
+                ],
+                "canonicalArtist": "Del Amitri",
+                "mbid": "46e09ab0-5c19-4eb7-b1cd-63ad37b1081c",
+                "score": 200
+              },
+              {
+                "title": "Roll to Me",
+                "artists": [
+                  "Del Amitri"
+                ],
+                "canonicalArtist": "Del Amitri",
+                "mbid": "f14a15c5-f59f-4926-92fc-4c4f73cdb70c",
+                "score": 200
+              }
+            ],
+            "split_parts": [],
+            "error": null
+          }
+        }
+      ],
+      "albums": []
+    },
+    {
+      "id": "3103",
+      "event_artist": "Curtis Williams",
+      "songs": [
+        {
+          "input": {
+            "title": "Ladies' Night",
+            "performer": [
+              "Kool & The Gang"
+            ],
+            "original_artist": null
+          },
+          "validation": {
+            "type": "recording",
+            "status": "CONFIRMED",
+            "search_level": "exact",
+            "query": "recording:\"Ladies' Night\" AND artist:\"Kool & The Gang\"",
+            "original_title": null,
+            "normalized_title": "Ladies’ Night",
+            "performers": [
+              "Kool & the Gang"
+            ],
+            "match": {
+              "title": "Ladies’ Night",
+              "artists": [
+                "Kool & the Gang"
+              ],
+              "canonicalArtist": "Kool & the Gang",
+              "mbid": "2da8cdcb-b86a-42d6-899a-b9b7debf324d",
+              "score": 200
+            },
+            "candidates": [
+              {
+                "title": "Ladies’ Night",
+                "artists": [
+                  "Kool & the Gang"
+                ],
+                "canonicalArtist": "Kool & the Gang",
+                "mbid": "2da8cdcb-b86a-42d6-899a-b9b7debf324d",
+                "score": 200
+              },
+              {
+                "title": "Ladies’ Night",
+                "artists": [
+                  "Kool & the Gang"
+                ],
+                "canonicalArtist": "Kool & the Gang",
+                "mbid": "3b1a827a-de3e-47a4-abf5-f63c595eb649",
+                "score": 200
+              },
+              {
+                "title": "Ladies’ Night",
+                "artists": [
+                  "Kool & the Gang"
+                ],
+                "canonicalArtist": "Kool & the Gang",
+                "mbid": "aff4e021-dad7-4e8d-bc84-83fc1044688c",
+                "score": 200
+              },
+              {
+                "title": "Ladies Night",
+                "artists": [
+                  "Kool & the Gang"
+                ],
+                "canonicalArtist": "Kool & the Gang",
+                "mbid": "f80d6ff3-a20c-4ca7-bc1f-b4a9059d62b1",
+                "score": 100
+              },
+              {
+                "title": "Ladies Night",
+                "artists": [
+                  "Kool & the Gang"
+                ],
+                "canonicalArtist": "Kool & the Gang",
+                "mbid": "48a1e049-5c90-4b45-a874-40daf166514b",
+                "score": 100
+              },
+              {
+                "title": "Ladies Night",
+                "artists": [
+                  "Kool & the Gang"
+                ],
+                "canonicalArtist": "Kool & the Gang",
+                "mbid": "49edb863-dc46-4f15-8292-776a5ebfcfcd",
+                "score": 100
+              },
+              {
+                "title": "Ladies Night",
+                "artists": [
+                  "Kool & the Gang"
+                ],
+                "canonicalArtist": "Kool & the Gang",
+                "mbid": "23bfdd4e-3646-40bb-a3e8-f11d736c2dd3",
+                "score": 100
+              },
+              {
+                "title": "Ladies Night",
+                "artists": [
+                  "Kool & the Gang"
+                ],
+                "canonicalArtist": "Kool & the Gang",
+                "mbid": "8e61926a-58f9-446c-9e2d-9898f7fa7cb6",
+                "score": 100
+              },
+              {
+                "title": "Ladies Night",
+                "artists": [
+                  "Kool & the Gang"
+                ],
+                "canonicalArtist": "Kool & the Gang",
+                "mbid": "913ebcfd-ccc4-4891-9095-1ac28a445545",
+                "score": 100
+              },
+              {
+                "title": "Ladies Night",
+                "artists": [
+                  "Kool & the Gang"
+                ],
+                "canonicalArtist": "Kool & the Gang",
+                "mbid": "f6a28fc5-a6a9-483b-ab4a-e2ca5ab629b5",
+                "score": 100
+              }
+            ],
+            "split_parts": [],
+            "error": null
+          }
+        },
+        {
+          "input": {
+            "title": "Celebration",
+            "performer": [
+              "Kool & The Gang"
+            ],
+            "original_artist": null
+          },
+          "validation": {
+            "type": "recording",
+            "status": "CONFIRMED",
+            "search_level": "exact",
+            "query": "recording:\"Celebration\" AND artist:\"Kool & The Gang\"",
+            "original_title": null,
+            "normalized_title": "Celebration",
+            "performers": [
+              "Kool & the Gang"
+            ],
+            "match": {
+              "title": "Celebration",
+              "artists": [
+                "Kool & the Gang"
+              ],
+              "canonicalArtist": "Kool & the Gang",
+              "mbid": "fb7afb2d-a2c0-4e7c-8672-38ac041d7ef8",
+              "score": 200
+            },
+            "candidates": [
+              {
+                "title": "Celebration",
+                "artists": [
+                  "Kool & the Gang"
+                ],
+                "canonicalArtist": "Kool & the Gang",
+                "mbid": "fb7afb2d-a2c0-4e7c-8672-38ac041d7ef8",
+                "score": 200
+              },
+              {
+                "title": "Celebration",
+                "artists": [
+                  "Kool & the Gang"
+                ],
+                "canonicalArtist": "Kool & the Gang",
+                "mbid": "fcf2cecf-ae8f-460d-a792-df4e9ebd39ca",
+                "score": 200
+              },
+              {
+                "title": "Celebration",
+                "artists": [
+                  "Kool & the Gang"
+                ],
+                "canonicalArtist": "Kool & the Gang",
+                "mbid": "41f5ae7c-739c-4b28-b836-1a315546ea34",
+                "score": 200
+              },
+              {
+                "title": "Celebration",
+                "artists": [
+                  "Kool & the Gang"
+                ],
+                "canonicalArtist": "Kool & the Gang",
+                "mbid": "d5130090-66b0-4930-9a01-9d85baee20a0",
+                "score": 200
+              },
+              {
+                "title": "Celebration",
+                "artists": [
+                  "Kool & the Gang"
+                ],
+                "canonicalArtist": "Kool & the Gang",
+                "mbid": "e748f810-851e-41df-aeb4-bbc9559f4fb4",
+                "score": 200
+              },
+              {
+                "title": "Celebration",
+                "artists": [
+                  "Kool & the Gang"
+                ],
+                "canonicalArtist": "Kool & the Gang",
+                "mbid": "fda47192-4522-43e4-bd22-f6df2688afa4",
+                "score": 200
+              },
+              {
+                "title": "Celebration",
+                "artists": [
+                  "Kool & the Gang"
+                ],
+                "canonicalArtist": "Kool & the Gang",
+                "mbid": "1ce30ab6-cbc9-413c-9979-c0814aeecfcd",
+                "score": 200
+              },
+              {
+                "title": "Celebration",
+                "artists": [
+                  "Kool & the Gang"
+                ],
+                "canonicalArtist": "Kool & the Gang",
+                "mbid": "26493b60-f8dd-49b7-b8d3-145bf366a2be",
+                "score": 200
+              },
+              {
+                "title": "Celebration",
+                "artists": [
+                  "Kool & the Gang"
+                ],
+                "canonicalArtist": "Kool & the Gang",
+                "mbid": "1e12133a-4e69-43bf-898b-3e825356421b",
+                "score": 200
+              },
+              {
+                "title": "Celebration",
+                "artists": [
+                  "Kool & the Gang"
+                ],
+                "canonicalArtist": "Kool & the Gang",
+                "mbid": "5f70abf1-192d-4c10-a1d0-cfdcc5afbac7",
+                "score": 200
+              }
+            ],
+            "split_parts": [],
+            "error": null
+          }
+        },
+        {
+          "input": {
+            "title": "Get Down on It",
+            "performer": [
+              "Kool & The Gang"
+            ],
+            "original_artist": null
+          },
+          "validation": {
+            "type": "recording",
+            "status": "CONFIRMED",
+            "search_level": "exact",
+            "query": "recording:\"Get Down on It\" AND artist:\"Kool & The Gang\"",
+            "original_title": null,
+            "normalized_title": "Get Down on It",
+            "performers": [
+              "Kool & the Gang"
+            ],
+            "match": {
+              "title": "Get Down on It",
+              "artists": [
+                "Kool & the Gang"
+              ],
+              "canonicalArtist": "Kool & the Gang",
+              "mbid": "e292bd31-844e-40b2-a178-abc41204d0c9",
+              "score": 200
+            },
+            "candidates": [
+              {
+                "title": "Get Down on It",
+                "artists": [
+                  "Kool & the Gang"
+                ],
+                "canonicalArtist": "Kool & the Gang",
+                "mbid": "e292bd31-844e-40b2-a178-abc41204d0c9",
+                "score": 200
+              },
+              {
+                "title": "Get Down on It",
+                "artists": [
+                  "Kool & the Gang"
+                ],
+                "canonicalArtist": "Kool & the Gang",
+                "mbid": "2d68e3d0-c2fb-4257-9d45-abc7eb7c0db8",
+                "score": 200
+              },
+              {
+                "title": "Get Down On It",
+                "artists": [
+                  "Kool & the Gang"
+                ],
+                "canonicalArtist": "Kool & the Gang",
+                "mbid": "7fc1a687-220b-44e0-857f-6ad274ea2683",
+                "score": 200
+              },
+              {
+                "title": "Get Down on It",
+                "artists": [
+                  "Kool & the Gang"
+                ],
+                "canonicalArtist": "Kool & the Gang",
+                "mbid": "9078ac40-2472-47f3-b288-6bc42d11aebd",
+                "score": 200
+              },
+              {
+                "title": "Get Down on It",
+                "artists": [
+                  "Kool & the Gang"
+                ],
+                "canonicalArtist": "Kool & the Gang",
+                "mbid": "e5cf2e90-ae6c-479d-8666-dea2a2d184f3",
+                "score": 200
+              },
+              {
+                "title": "Get Down on It",
+                "artists": [
+                  "Kool & the Gang"
+                ],
+                "canonicalArtist": "Kool & the Gang",
+                "mbid": "25540d3a-206e-4df5-8f32-78c6f69791db",
+                "score": 200
+              },
+              {
+                "title": "Get Down on It",
+                "artists": [
+                  "Kool & the Gang"
+                ],
+                "canonicalArtist": "Kool & the Gang",
+                "mbid": "e0a2d79a-cbc7-42cb-add5-f39ebda1002b",
+                "score": 200
+              },
+              {
+                "title": "Get Down on It",
+                "artists": [
+                  "Kool & the Gang"
+                ],
+                "canonicalArtist": "Kool & the Gang",
+                "mbid": "98431888-ab5f-490e-8906-77bab0589ee9",
+                "score": 200
+              },
+              {
+                "title": "Get Down on It",
+                "artists": [
+                  "Kool & the Gang"
+                ],
+                "canonicalArtist": "Kool & the Gang",
+                "mbid": "9a7e9b4c-e006-46cb-aceb-95152b32461d",
+                "score": 200
+              },
+              {
+                "title": "Get Down on It",
+                "artists": [
+                  "Kool & the Gang"
+                ],
+                "canonicalArtist": "Kool & the Gang",
+                "mbid": "6b65c06d-f259-428e-941d-bbfe190448ad",
+                "score": 200
+              }
+            ],
+            "split_parts": [],
+            "error": null
+          }
+        },
+        {
+          "input": {
+            "title": "Joanna",
+            "performer": [
+              "Kool & The Gang"
+            ],
+            "original_artist": null
+          },
+          "validation": {
+            "type": "recording",
+            "status": "CONFIRMED",
+            "search_level": "exact",
+            "query": "recording:\"Joanna\" AND artist:\"Kool & The Gang\"",
+            "original_title": null,
+            "normalized_title": "Joanna",
+            "performers": [
+              "Kool & the Gang"
+            ],
+            "match": {
+              "title": "Joanna",
+              "artists": [
+                "Kool & the Gang"
+              ],
+              "canonicalArtist": "Kool & the Gang",
+              "mbid": "34b041a0-f7f2-457c-bac0-62fab989bb94",
+              "score": 200
+            },
+            "candidates": [
+              {
+                "title": "Joanna",
+                "artists": [
+                  "Kool & the Gang"
+                ],
+                "canonicalArtist": "Kool & the Gang",
+                "mbid": "34b041a0-f7f2-457c-bac0-62fab989bb94",
+                "score": 200
+              },
+              {
+                "title": "Joanna",
+                "artists": [
+                  "Kool & the Gang"
+                ],
+                "canonicalArtist": "Kool & the Gang",
+                "mbid": "3dcb8515-6e89-49d6-ad88-e4f97e3d7063",
+                "score": 200
+              },
+              {
+                "title": "Joanna",
+                "artists": [
+                  "Kool & the Gang"
+                ],
+                "canonicalArtist": "Kool & the Gang",
+                "mbid": "b7c766fe-64ea-446a-b096-e4720487765f",
+                "score": 200
+              },
+              {
+                "title": "Joanna",
+                "artists": [
+                  "Kool & the Gang"
+                ],
+                "canonicalArtist": "Kool & the Gang",
+                "mbid": "6ebb3015-ef3a-4a96-b2da-f88f7b618b8b",
+                "score": 200
+              },
+              {
+                "title": "Joanna",
+                "artists": [
+                  "Kool & the Gang"
+                ],
+                "canonicalArtist": "Kool & the Gang",
+                "mbid": "05ead30e-8fc2-40d8-b711-943621e76036",
+                "score": 200
+              },
+              {
+                "title": "Joanna",
+                "artists": [
+                  "Kool & the Gang"
+                ],
+                "canonicalArtist": "Kool & the Gang",
+                "mbid": "50fd8619-762f-405d-b9c5-6522937ddb74",
+                "score": 200
+              },
+              {
+                "title": "Joanna",
+                "artists": [
+                  "Kool & the Gang"
+                ],
+                "canonicalArtist": "Kool & the Gang",
+                "mbid": "ab9dbd00-b52f-4bc8-bf26-7ef4646e97bf",
+                "score": 200
+              },
+              {
+                "title": "Joanna",
+                "artists": [
+                  "Kool & the Gang"
+                ],
+                "canonicalArtist": "Kool & the Gang",
+                "mbid": "02cdda07-8633-414a-ba32-c6f615bf422e",
+                "score": 200
+              },
+              {
+                "title": "Joanna",
+                "artists": [
+                  "Kool & the Gang"
+                ],
+                "canonicalArtist": "Kool & the Gang",
+                "mbid": "10a5d322-89a1-4f34-9c22-96e8dbe5717d",
+                "score": 200
+              },
+              {
+                "title": "Joanna",
+                "artists": [
+                  "Kool & the Gang"
+                ],
+                "canonicalArtist": "Kool & the Gang",
+                "mbid": "5c006cd5-2167-447f-85fb-c506c8a053e1",
+                "score": 200
+              }
+            ],
+            "split_parts": [],
+            "error": null
+          }
+        },
+        {
+          "input": {
+            "title": "Misled",
+            "performer": [
+              "Kool & The Gang"
+            ],
+            "original_artist": null
+          },
+          "validation": {
+            "type": "recording",
+            "status": "CONFIRMED",
+            "search_level": "exact",
+            "query": "recording:\"Misled\" AND artist:\"Kool & The Gang\"",
+            "original_title": null,
+            "normalized_title": "Misled",
+            "performers": [
+              "Kool & the Gang"
+            ],
+            "match": {
+              "title": "Misled",
+              "artists": [
+                "Kool & the Gang"
+              ],
+              "canonicalArtist": "Kool & the Gang",
+              "mbid": "345baaa6-7939-440f-8152-426fb23bb26c",
+              "score": 200
+            },
+            "candidates": [
+              {
+                "title": "Misled",
+                "artists": [
+                  "Kool & the Gang"
+                ],
+                "canonicalArtist": "Kool & the Gang",
+                "mbid": "345baaa6-7939-440f-8152-426fb23bb26c",
+                "score": 200
+              },
+              {
+                "title": "Misled",
+                "artists": [
+                  "Kool & the Gang"
+                ],
+                "canonicalArtist": "Kool & the Gang",
+                "mbid": "eda99a4f-861c-4616-bce6-efc34fa548dc",
+                "score": 200
+              },
+              {
+                "title": "Misled",
+                "artists": [
+                  "Kool & the Gang"
+                ],
+                "canonicalArtist": "Kool & the Gang",
+                "mbid": "2d01ef47-b5e0-426b-a928-1f3d55114eee",
+                "score": 200
+              },
+              {
+                "title": "Misled",
+                "artists": [
+                  "Kool & the Gang"
+                ],
+                "canonicalArtist": "Kool & the Gang",
+                "mbid": "7d865da3-1b87-424f-884b-7b9feff076dd",
+                "score": 200
+              },
+              {
+                "title": "Misled",
+                "artists": [
+                  "Kool & the Gang"
+                ],
+                "canonicalArtist": "Kool & the Gang",
+                "mbid": "ccb2c502-895d-40fc-a631-11dd6c80a49f",
+                "score": 200
+              },
+              {
+                "title": "Misled",
+                "artists": [
+                  "Kool & the Gang"
+                ],
+                "canonicalArtist": "Kool & the Gang",
+                "mbid": "19b9dc0f-ad6f-44f9-bafa-602efc9e334b",
+                "score": 200
+              },
+              {
+                "title": "Misled",
+                "artists": [
+                  "Kool & the Gang"
+                ],
+                "canonicalArtist": "Kool & the Gang",
+                "mbid": "519c89b9-92ec-4662-a3dc-49f5fca8abd6",
+                "score": 200
+              },
+              {
+                "title": "Misled",
+                "artists": [
+                  "Kool & the Gang"
+                ],
+                "canonicalArtist": "Kool & the Gang",
+                "mbid": "61687b29-fdf6-4512-bc6d-29ac95ab3765",
+                "score": 200
+              },
+              {
+                "title": "Misled",
+                "artists": [
+                  "Kool & the Gang"
+                ],
+                "canonicalArtist": "Kool & the Gang",
+                "mbid": "412c4b66-dd0a-4970-8936-beef7eb2f78e",
+                "score": 200
+              },
+              {
+                "title": "Misled",
+                "artists": [
+                  "Kool & the Gang"
+                ],
+                "canonicalArtist": "Kool & the Gang",
+                "mbid": "083c71de-d104-462b-a09b-36c43602b858",
+                "score": 200
+              }
+            ],
+            "split_parts": [],
+            "error": null
+          }
+        },
+        {
+          "input": {
+            "title": "Cherish",
+            "performer": [
+              "Kool & The Gang"
+            ],
+            "original_artist": null
+          },
+          "validation": {
+            "type": "recording",
+            "status": "CONFIRMED",
+            "search_level": "exact",
+            "query": "recording:\"Cherish\" AND artist:\"Kool & The Gang\"",
+            "original_title": null,
+            "normalized_title": "Cherish",
+            "performers": [
+              "Kool & the Gang"
+            ],
+            "match": {
+              "title": "Cherish",
+              "artists": [
+                "Kool & the Gang"
+              ],
+              "canonicalArtist": "Kool & the Gang",
+              "mbid": "adff7d52-dfa4-4aeb-a098-69e00591c208",
+              "score": 200
+            },
+            "candidates": [
+              {
+                "title": "Cherish",
+                "artists": [
+                  "Kool & the Gang"
+                ],
+                "canonicalArtist": "Kool & the Gang",
+                "mbid": "adff7d52-dfa4-4aeb-a098-69e00591c208",
+                "score": 200
+              },
+              {
+                "title": "Cherish",
+                "artists": [
+                  "Kool & the Gang"
+                ],
+                "canonicalArtist": "Kool & the Gang",
+                "mbid": "9459cbf7-0929-48f7-9706-3423e379c12f",
+                "score": 200
+              },
+              {
+                "title": "Cherish",
+                "artists": [
+                  "Kool & the Gang"
+                ],
+                "canonicalArtist": "Kool & the Gang",
+                "mbid": "91c18a76-a775-4d9c-972f-f3430deab9a8",
+                "score": 200
+              },
+              {
+                "title": "Cherish",
+                "artists": [
+                  "Kool & the Gang"
+                ],
+                "canonicalArtist": "Kool & the Gang",
+                "mbid": "e950a275-74ee-4ecc-97e2-609d2c415312",
+                "score": 200
+              },
+              {
+                "title": "Cherish",
+                "artists": [
+                  "Kool & the Gang"
+                ],
+                "canonicalArtist": "Kool & the Gang",
+                "mbid": "1ff8b2ac-ff3f-4b2d-b4ea-716802977c3d",
+                "score": 200
+              },
+              {
+                "title": "Cherish",
+                "artists": [
+                  "Kool & the Gang"
+                ],
+                "canonicalArtist": "Kool & the Gang",
+                "mbid": "0d4a1a77-48b4-47ef-b7d8-287c01b203f6",
+                "score": 200
+              },
+              {
+                "title": "Cherish",
+                "artists": [
+                  "Kool & the Gang"
+                ],
+                "canonicalArtist": "Kool & the Gang",
+                "mbid": "324a7678-84e3-44e7-9b84-3ab97fe55e4d",
+                "score": 200
+              },
+              {
+                "title": "Cherish",
+                "artists": [
+                  "Kool & the Gang"
+                ],
+                "canonicalArtist": "Kool & the Gang",
+                "mbid": "7ae38ba0-124a-4799-933c-27a04f84ce1f",
+                "score": 200
+              },
+              {
+                "title": "Cherish",
+                "artists": [
+                  "Kool & the Gang"
+                ],
+                "canonicalArtist": "Kool & the Gang",
+                "mbid": "a3a9bbd5-ba52-4f2a-8a38-cabd45c32c66",
+                "score": 200
+              },
+              {
+                "title": "Cherish",
+                "artists": [
+                  "Kool & the Gang"
+                ],
+                "canonicalArtist": "Kool & the Gang",
+                "mbid": "817931ab-c993-4cc7-870d-4ad805ff5813",
+                "score": 200
+              }
+            ],
+            "split_parts": [],
+            "error": null
+          }
+        }
+      ],
+      "albums": []
+    },
+    {
+      "id": "14466",
+      "event_artist": "Darryl Jones",
+      "songs": [],
+      "albums": []
+    },
+    {
+      "id": "2710",
+      "event_artist": "Nikki Sixx",
+      "songs": [],
+      "albums": []
+    },
+    {
+      "id": "2366",
+      "event_artist": "Jermaine Jackson",
+      "songs": [
+        {
+          "input": {
+            "title": "I Want You Back",
+            "performer": [
+              "The Jackson 5"
+            ],
+            "original_artist": null
+          },
+          "validation": {
+            "type": "recording",
+            "status": "ACCEPT_UNVERIFIED",
+            "search_level": "title_only",
+            "query": "recording:\"I Want You Back\"",
+            "original_title": null,
+            "normalized_title": "I Want You Back",
+            "performers": [
+              "The Jackson 5"
+            ],
+            "match": {
+              "title": "I Want You Back",
+              "artists": [
+                "Down Low"
+              ],
+              "canonicalArtist": "Down Low",
+              "mbid": "2ec9886d-1d01-489b-8456-d45ffe4656d2",
+              "score": 100
+            },
+            "candidates": [
+              {
+                "title": "I Want You Back",
+                "artists": [
+                  "Down Low"
+                ],
+                "canonicalArtist": "Down Low",
+                "mbid": "2ec9886d-1d01-489b-8456-d45ffe4656d2",
+                "score": 100
+              },
+              {
+                "title": "I Want You Back",
+                "artists": [
+                  "Amazin’ Blue"
+                ],
+                "canonicalArtist": "Amazin’ Blue",
+                "mbid": "ec42f54b-0c03-4a64-8cff-d274569ea7d2",
+                "score": 100
+              },
+              {
+                "title": "I Want You Back",
+                "artists": [
+                  "Fern Kinney"
+                ],
+                "canonicalArtist": "Fern Kinney",
+                "mbid": "8515fdaa-48c6-4a8e-925a-72be9edaa409",
+                "score": 100
+              },
+              {
+                "title": "I Want You Back",
+                "artists": [
+                  "Ezio"
+                ],
+                "canonicalArtist": "Ezio",
+                "mbid": "35aff5eb-9ad3-4e94-a6d0-75b908df96e0",
+                "score": 100
+              },
+              {
+                "title": "I Want You Back",
+                "artists": [
+                  "The Jacksons"
+                ],
+                "canonicalArtist": "The Jacksons",
+                "mbid": "1e0ff808-2c05-443e-8e55-df94bb80a58f",
+                "score": 100
+              },
+              {
+                "title": "I Want You Back",
+                "artists": [
+                  "Brenton Mumford"
+                ],
+                "canonicalArtist": "Brenton Mumford",
+                "mbid": "fe1dd597-2682-42d8-87eb-a40dc4bf0d44",
+                "score": 100
+              },
+              {
+                "title": "I Want You Back",
+                "artists": [
+                  "Native"
+                ],
+                "canonicalArtist": "Native",
+                "mbid": "a9f5a356-1a13-4650-860f-70c32d6ca16e",
+                "score": 100
+              },
+              {
+                "title": "I Want You Back",
+                "artists": [
+                  "Raphael Saadiq",
+                  "Teedra Moses"
+                ],
+                "canonicalArtist": "Raphael Saadiq feat. Teedra Moses",
+                "mbid": "907c9e27-bddd-445d-83fe-f8679d5547ef",
+                "score": 100
+              },
+              {
+                "title": "I Want You Back",
+                "artists": [
+                  "Anne McCue"
+                ],
+                "canonicalArtist": "Anne McCue",
+                "mbid": "580e19f5-dd94-44ca-b384-6e9544105840",
+                "score": 100
+              },
+              {
+                "title": "I Want You Back",
+                "artists": [
+                  "Human Nature"
+                ],
+                "canonicalArtist": "Human Nature",
+                "mbid": "4cc12c07-cbc2-43e3-86ec-7eb2f2c34457",
+                "score": 100
+              }
+            ],
+            "split_parts": [],
+            "error": null
+          }
+        },
+        {
+          "input": {
+            "title": "ABC",
+            "performer": [
+              "The Jackson 5"
+            ],
+            "original_artist": null
+          },
+          "validation": {
+            "type": "recording",
+            "status": "ACCEPT_UNVERIFIED",
+            "search_level": "title_only",
+            "query": "recording:\"ABC\"",
+            "original_title": null,
+            "normalized_title": "ABC",
+            "performers": [
+              "The Jackson 5"
+            ],
+            "match": {
+              "title": "ABC",
+              "artists": [
+                "4.U fra Sankt Annæ Gymnasium"
+              ],
+              "canonicalArtist": "4.U fra Sankt Annæ Gymnasium",
+              "mbid": "dd6a9d25-67da-421c-a008-f73a39d72dd2",
+              "score": 100
+            },
+            "candidates": [
+              {
+                "title": "ABC",
+                "artists": [
+                  "4.U fra Sankt Annæ Gymnasium"
+                ],
+                "canonicalArtist": "4.U fra Sankt Annæ Gymnasium",
+                "mbid": "dd6a9d25-67da-421c-a008-f73a39d72dd2",
+                "score": 100
+              },
+              {
+                "title": "ABC",
+                "artists": [
+                  "Rally"
+                ],
+                "canonicalArtist": "Rally",
+                "mbid": "9f5d5808-de55-4f43-8607-90431653823c",
+                "score": 100
+              },
+              {
+                "title": "ABC",
+                "artists": [
+                  "Specimen 37"
+                ],
+                "canonicalArtist": "Specimen 37",
+                "mbid": "852d258c-6616-4cd5-828a-2f42b797ce8a",
+                "score": 100
+              },
+              {
+                "title": "ABC",
+                "artists": [
+                  "The Macalester Traditions"
+                ],
+                "canonicalArtist": "The Macalester Traditions",
+                "mbid": "dc7dc922-3530-4869-b054-c824003a8413",
+                "score": 100
+              },
+              {
+                "title": "ABC",
+                "artists": [
+                  "Trance Cult Riot"
+                ],
+                "canonicalArtist": "Trance Cult Riot",
+                "mbid": "3dd66971-781f-4a65-a526-2062d251553b",
+                "score": 100
+              },
+              {
+                "title": "ABC",
+                "artists": [
+                  "Trance Cult Riot"
+                ],
+                "canonicalArtist": "Trance Cult Riot",
+                "mbid": "15605dad-9606-4e5c-a88f-1782de35e5c9",
+                "score": 100
+              },
+              {
+                "title": "ABC",
+                "artists": [
+                  "Anna Book"
+                ],
+                "canonicalArtist": "Anna Book",
+                "mbid": "2048eb7a-ac1f-4a8c-84f3-a7bb5982611a",
+                "score": 100
+              },
+              {
+                "title": "ABC",
+                "artists": [
+                  "Emily Powers"
+                ],
+                "canonicalArtist": "Emily Powers",
+                "mbid": "08afc892-ca93-4602-afe7-215db5333a76",
+                "score": 100
+              },
+              {
+                "title": "ABC - ABC",
+                "artists": [
+                  "Junge Dichter und Denker"
+                ],
+                "canonicalArtist": "Junge Dichter und Denker",
+                "mbid": "034a2172-1ee0-40b7-b4d5-52d4ce2c7593",
+                "score": 0
+              },
+              {
+                "title": "ABC's",
+                "artists": [
+                  "Music for Little People Choir"
+                ],
+                "canonicalArtist": "Music for Little People Choir",
+                "mbid": "81e5bd82-2556-48f9-a6c2-26022d51f406",
+                "score": 0
+              }
+            ],
+            "split_parts": [],
+            "error": null
+          }
+        },
+        {
+          "input": {
+            "title": "The Love You Save",
+            "performer": [
+              "The Jackson 5"
+            ],
+            "original_artist": null
+          },
+          "validation": {
+            "type": "recording",
+            "status": "ACCEPT_UNVERIFIED",
+            "search_level": "title_only",
+            "query": "recording:\"The Love You Save\"",
+            "original_title": null,
+            "normalized_title": "The Love You Save",
+            "performers": [
+              "The Jackson 5"
+            ],
+            "match": {
+              "title": "The Love You Save",
+              "artists": [
+                "Madder Rose"
+              ],
+              "canonicalArtist": "Madder Rose",
+              "mbid": "ecafa803-e55f-4e88-a75f-1a9807d57d37",
+              "score": 100
+            },
+            "candidates": [
+              {
+                "title": "The Love You Save",
+                "artists": [
+                  "Madder Rose"
+                ],
+                "canonicalArtist": "Madder Rose",
+                "mbid": "ecafa803-e55f-4e88-a75f-1a9807d57d37",
+                "score": 100
+              },
+              {
+                "title": "The Love You Save",
+                "artists": [
+                  "The Holmes Brothers"
+                ],
+                "canonicalArtist": "The Holmes Brothers",
+                "mbid": "4d462ed6-8aec-4c42-8725-42c9469a9bb1",
+                "score": 100
+              },
+              {
+                "title": "The Love You Save",
+                "artists": [
+                  "Jason Morphew"
+                ],
+                "canonicalArtist": "Jason Morphew",
+                "mbid": "c8e65844-81d5-4056-bda1-98a93885c675",
+                "score": 100
+              },
+              {
+                "title": "The Love You Save",
+                "artists": [
+                  "The Jacksons"
+                ],
+                "canonicalArtist": "The Jacksons",
+                "mbid": "3d3abb26-0b83-4a50-9ce7-9c1f839cd7c3",
+                "score": 100
+              },
+              {
+                "title": "The Love You Save",
+                "artists": [
+                  "The Jacksons"
+                ],
+                "canonicalArtist": "The Jacksons",
+                "mbid": "5830cc6b-3b54-4ac5-aa87-8dbdd2ddc958",
+                "score": 100
+              },
+              {
+                "title": "The Love You Save",
+                "artists": [
+                  "Alexis Korner"
+                ],
+                "canonicalArtist": "Alexis Korner",
+                "mbid": "9c7821eb-3e1e-4ad2-a21b-0645c6195261",
+                "score": 100
+              },
+              {
+                "title": "The Love You Save",
+                "artists": [
+                  "Alexis Korner"
+                ],
+                "canonicalArtist": "Alexis Korner",
+                "mbid": "3c6db6d6-28dd-496b-9e98-e4cba363e7ca",
+                "score": 100
+              },
+              {
+                "title": "The Love you Save",
+                "artists": [
+                  "Madder Rose"
+                ],
+                "canonicalArtist": "Madder Rose",
+                "mbid": "2e941100-2d8d-4445-aeb2-2e69637d8d07",
+                "score": 100
+              },
+              {
+                "title": "The Love You Save",
+                "artists": [
+                  "The Jacksons"
+                ],
+                "canonicalArtist": "The Jacksons",
+                "mbid": "58bb5e36-5513-496c-959d-4c0438f82039",
+                "score": 100
+              },
+              {
+                "title": "The Love You Save",
+                "artists": [
+                  "The Jacksons"
+                ],
+                "canonicalArtist": "The Jacksons",
+                "mbid": "d43b1edd-df7b-4b93-9f53-8dd050ae672f",
+                "score": 100
+              }
+            ],
+            "split_parts": [],
+            "error": null
+          }
+        },
+        {
+          "input": {
+            "title": "I'll Be There",
+            "performer": [
+              "The Jackson 5"
+            ],
+            "original_artist": null
+          },
+          "validation": {
+            "type": "recording",
+            "status": "ACCEPT_UNVERIFIED",
+            "search_level": "title_only",
+            "query": "recording:\"I'll Be There\"",
+            "original_title": null,
+            "normalized_title": "I’ll Be There",
+            "performers": [
+              "The Jackson 5"
+            ],
+            "match": {
+              "title": "I’ll Be There",
+              "artists": [
+                "Loon",
+                "Carl Thomas"
+              ],
+              "canonicalArtist": "Loon feat. Carl Thomas",
+              "mbid": "7976f768-4dcc-425f-a891-afb53fe91dd5",
+              "score": 100
+            },
+            "candidates": [
+              {
+                "title": "I’ll Be There",
+                "artists": [
+                  "Loon",
+                  "Carl Thomas"
+                ],
+                "canonicalArtist": "Loon feat. Carl Thomas",
+                "mbid": "7976f768-4dcc-425f-a891-afb53fe91dd5",
+                "score": 100
+              },
+              {
+                "title": "I'll Be There",
+                "artists": [
+                  "John Holt"
+                ],
+                "canonicalArtist": "John Holt",
+                "mbid": "d21298c1-0fca-47e8-84e9-c7d32c1391ed",
+                "score": 100
+              },
+              {
+                "title": "I'll Be There",
+                "artists": [
+                  "Duke University Pitchforks"
+                ],
+                "canonicalArtist": "Duke University Pitchforks",
+                "mbid": "3b75576a-3a5d-4111-8408-fb813ebb47e2",
+                "score": 100
+              },
+              {
+                "title": "I'll Be There",
+                "artists": [
+                  "Big Moses"
+                ],
+                "canonicalArtist": "Big Moses",
+                "mbid": "4468ae13-75c6-4006-b977-da4273c41a53",
+                "score": 100
+              },
+              {
+                "title": "I’ll Be There",
+                "artists": [
+                  "Screamin’ Jay Hawkins"
+                ],
+                "canonicalArtist": "Screamin’ Jay Hawkins",
+                "mbid": "70b6f509-2a69-4542-ae46-6c94a7f57522",
+                "score": 100
+              },
+              {
+                "title": "I'll Be There",
+                "artists": [
+                  "Sherissa Stewart"
+                ],
+                "canonicalArtist": "Sherissa Stewart",
+                "mbid": "e16817e7-7693-4dae-b13f-2411f0c79b44",
+                "score": 100
+              },
+              {
+                "title": "I'll Be There",
+                "artists": [
+                  "The Anchormen"
+                ],
+                "canonicalArtist": "The Anchormen",
+                "mbid": "8a4dfd66-e236-4ab3-827e-8cf2db62d63d",
+                "score": 100
+              },
+              {
+                "title": "I'll Be There",
+                "artists": [
+                  "Muttonheads"
+                ],
+                "canonicalArtist": "Muttonheads",
+                "mbid": "6e70dbad-1249-4404-a487-e1fddf8a5812",
+                "score": 100
+              },
+              {
+                "title": "I'll be There",
+                "artists": [
+                  "Island Jamz"
+                ],
+                "canonicalArtist": "Island Jamz",
+                "mbid": "393f1a0c-877b-45e0-929b-2b7e5b975f80",
+                "score": 100
+              },
+              {
+                "title": "I'll Be There",
+                "artists": [
+                  "Katerine Avgoustakis"
+                ],
+                "canonicalArtist": "Katerine Avgoustakis",
+                "mbid": "303fe038-05c6-4b68-97c4-fba236c58c60",
+                "score": 100
+              }
+            ],
+            "split_parts": [],
+            "error": null
+          }
+        },
+        {
+          "input": {
+            "title": "Shake Your Body (Down to the Ground)",
+            "performer": [
+              "The Jacksons"
+            ],
+            "original_artist": null
+          },
+          "validation": {
+            "type": "recording",
+            "status": "CONFIRMED",
+            "search_level": "exact",
+            "query": "recording:\"Shake Your Body \\(Down to the Ground\\)\" AND artist:\"The Jacksons\"",
+            "original_title": null,
+            "normalized_title": "Shake Your Body (Down To The Ground)",
+            "performers": [
+              "The Jacksons"
+            ],
+            "match": {
+              "title": "Shake Your Body (Down To The Ground)",
+              "artists": [
+                "The Jacksons"
+              ],
+              "canonicalArtist": "The Jacksons",
+              "mbid": "a5ca4701-03f0-47f6-9823-25d68cab51f7",
+              "score": 200
+            },
+            "candidates": [
+              {
+                "title": "Shake Your Body (Down To The Ground)",
+                "artists": [
+                  "The Jacksons"
+                ],
+                "canonicalArtist": "The Jacksons",
+                "mbid": "a5ca4701-03f0-47f6-9823-25d68cab51f7",
+                "score": 200
+              },
+              {
+                "title": "Shake Your Body (Down to the Ground)",
+                "artists": [
+                  "The Jacksons"
+                ],
+                "canonicalArtist": "The Jacksons",
+                "mbid": "626838dc-d4ca-43e6-b68b-590aa9773cd6",
+                "score": 200
+              },
+              {
+                "title": "Shake Your Body (Down to the Ground)",
+                "artists": [
+                  "The Jacksons"
+                ],
+                "canonicalArtist": "The Jacksons",
+                "mbid": "2f5a5da6-8140-4fcd-a719-bb0cb61a031b",
+                "score": 200
+              },
+              {
+                "title": "Shake Your Body (Down to the Ground)",
+                "artists": [
+                  "The Jacksons"
+                ],
+                "canonicalArtist": "The Jacksons",
+                "mbid": "63889dcb-d29e-4c48-a8e1-b05bdaa6e4a6",
+                "score": 200
+              },
+              {
+                "title": "Shake Your Body (Down to the Ground)",
+                "artists": [
+                  "The Jacksons"
+                ],
+                "canonicalArtist": "The Jacksons",
+                "mbid": "cfbac956-61e7-4f23-b64b-7c93b0f710da",
+                "score": 200
+              },
+              {
+                "title": "Shake Your Body (Down to the Ground)",
+                "artists": [
+                  "The Jacksons"
+                ],
+                "canonicalArtist": "The Jacksons",
+                "mbid": "744fbc6a-f0b3-4662-9e3a-94d3a30d9d66",
+                "score": 200
+              },
+              {
+                "title": "Shake Your Body (Down to the Ground)",
+                "artists": [
+                  "The Jacksons"
+                ],
+                "canonicalArtist": "The Jacksons",
+                "mbid": "5a6bf0c9-0686-4c1d-a727-081471261fb5",
+                "score": 200
+              },
+              {
+                "title": "Shake Your Body (Down to the Ground)",
+                "artists": [
+                  "The Jacksons"
+                ],
+                "canonicalArtist": "The Jacksons",
+                "mbid": "e86d90cf-92c6-4d04-99cb-6bafc1159798",
+                "score": 200
+              },
+              {
+                "title": "Shake Your Body (Down to the Ground)",
+                "artists": [
+                  "The Jacksons"
+                ],
+                "canonicalArtist": "The Jacksons",
+                "mbid": "db5bbb0f-352d-4d01-b7fb-6b792096b98d",
+                "score": 200
+              },
+              {
+                "title": "Shake Your Body (Down to the Ground)",
+                "artists": [
+                  "The Jacksons"
+                ],
+                "canonicalArtist": "The Jacksons",
+                "mbid": "97508a37-217f-4e71-9721-bffaafdd6c69",
+                "score": 200
+              }
+            ],
+            "split_parts": [],
+            "error": null
+          }
+        }
+      ],
+      "albums": []
+    },
+    {
+      "id": "15910",
+      "event_artist": "Philip 'Spike' Edney",
+      "songs": [],
+      "albums": []
+    },
+    {
+      "id": "20181",
+      "event_artist": "Chester Thompson",
+      "songs": [],
+      "albums": []
+    },
+    {
+      "id": "21914",
+      "event_artist": "Bruce Barthol",
+      "songs": [],
+      "albums": []
+    },
+    {
+      "id": "1002",
+      "event_artist": "Brenda Lee",
+      "songs": [
+        {
+          "input": {
+            "title": "I'm Sorry",
+            "performer": [
+              "Brenda Lee"
+            ],
+            "original_artist": null
+          },
+          "validation": {
+            "type": "recording",
+            "status": "CONFIRMED",
+            "search_level": "exact",
+            "query": "recording:\"I'm Sorry\" AND artist:\"Brenda Lee\"",
+            "original_title": null,
+            "normalized_title": "I’m Sorry",
+            "performers": [
+              "Brenda Lee"
+            ],
+            "match": {
+              "title": "I’m Sorry",
+              "artists": [
+                "Brenda Lee"
+              ],
+              "canonicalArtist": "Brenda Lee",
+              "mbid": "2c4645e4-7697-45d8-bb09-7ffb2d48b6ea",
+              "score": 200
+            },
+            "candidates": [
+              {
+                "title": "I’m Sorry",
+                "artists": [
+                  "Brenda Lee"
+                ],
+                "canonicalArtist": "Brenda Lee",
+                "mbid": "2c4645e4-7697-45d8-bb09-7ffb2d48b6ea",
+                "score": 200
+              },
+              {
+                "title": "I’m Sorry",
+                "artists": [
+                  "Brenda Lee"
+                ],
+                "canonicalArtist": "Brenda Lee",
+                "mbid": "7913d24f-b3b4-4cd7-8d21-ddd4098b8458",
+                "score": 200
+              },
+              {
+                "title": "I'm Sorry",
+                "artists": [
+                  "Brenda Lee"
+                ],
+                "canonicalArtist": "Brenda Lee",
+                "mbid": "5c30c6c4-d08d-4376-bfcd-36195cd46198",
+                "score": 200
+              },
+              {
+                "title": "I’m Sorry",
+                "artists": [
+                  "Brenda Lee"
+                ],
+                "canonicalArtist": "Brenda Lee",
+                "mbid": "4a03d469-858a-4859-a2ce-473d873e2055",
+                "score": 200
+              },
+              {
+                "title": "I’m Sorry",
+                "artists": [
+                  "Brenda Lee"
+                ],
+                "canonicalArtist": "Brenda Lee",
+                "mbid": "220d315e-e7fd-438b-967b-99139e79eaa5",
+                "score": 200
+              },
+              {
+                "title": "I’m Sorry",
+                "artists": [
+                  "Brenda Lee"
+                ],
+                "canonicalArtist": "Brenda Lee",
+                "mbid": "9f7a2b2d-720b-4a78-a0b3-9a6c7106aadd",
+                "score": 200
+              },
+              {
+                "title": "I'm Sorry",
+                "artists": [
+                  "Brenda Lee"
+                ],
+                "canonicalArtist": "Brenda Lee",
+                "mbid": "d117f061-7c3c-40ef-9e30-316f6b060546",
+                "score": 200
+              },
+              {
+                "title": "I’m Sorry",
+                "artists": [
+                  "Brenda Lee"
+                ],
+                "canonicalArtist": "Brenda Lee",
+                "mbid": "69fca1d6-fe69-4cef-a5d6-cc6153404265",
+                "score": 200
+              },
+              {
+                "title": "I’m Sorry",
+                "artists": [
+                  "Brenda Lee"
+                ],
+                "canonicalArtist": "Brenda Lee",
+                "mbid": "87384216-9705-4eb8-8812-61aec90e8501",
+                "score": 200
+              },
+              {
+                "title": "I’m Sorry",
+                "artists": [
+                  "Brenda Lee"
+                ],
+                "canonicalArtist": "Brenda Lee",
+                "mbid": "81472e52-11f4-46d6-b3b0-5464603cb894",
+                "score": 200
+              }
+            ],
+            "split_parts": [],
+            "error": null
+          }
+        },
+        {
+          "input": {
+            "title": "Sweet Nothin's",
+            "performer": [
+              "Brenda Lee"
+            ],
+            "original_artist": null
+          },
+          "validation": {
+            "type": "recording",
+            "status": "CONFIRMED",
+            "search_level": "exact",
+            "query": "recording:\"Sweet Nothin's\" AND artist:\"Brenda Lee\"",
+            "original_title": null,
+            "normalized_title": "Sweet Nothin's",
+            "performers": [
+              "Brenda Lee"
+            ],
+            "match": {
+              "title": "Sweet Nothin's",
+              "artists": [
+                "Brenda Lee"
+              ],
+              "canonicalArtist": "Brenda Lee",
+              "mbid": "14ae832e-62be-4efc-b3c1-b8ff2d2da8b1",
+              "score": 200
+            },
+            "candidates": [
+              {
+                "title": "Sweet Nothin's",
+                "artists": [
+                  "Brenda Lee"
+                ],
+                "canonicalArtist": "Brenda Lee",
+                "mbid": "14ae832e-62be-4efc-b3c1-b8ff2d2da8b1",
+                "score": 200
+              },
+              {
+                "title": "Sweet Nothin's",
+                "artists": [
+                  "Brenda Lee"
+                ],
+                "canonicalArtist": "Brenda Lee",
+                "mbid": "1bb526e1-ad71-44fc-8f03-b4275a5cddeb",
+                "score": 200
+              },
+              {
+                "title": "Sweet Nothin’s",
+                "artists": [
+                  "Brenda Lee"
+                ],
+                "canonicalArtist": "Brenda Lee",
+                "mbid": "ae1580b5-8766-454e-b745-b9d41272ace9",
+                "score": 200
+              },
+              {
+                "title": "Sweet Nothin's",
+                "artists": [
+                  "Brenda Lee"
+                ],
+                "canonicalArtist": "Brenda Lee",
+                "mbid": "b8ab5f32-9e5e-44cb-bbc1-7a62f311af05",
+                "score": 200
+              },
+              {
+                "title": "Sweet Nothin’s",
+                "artists": [
+                  "Brenda Lee"
+                ],
+                "canonicalArtist": "Brenda Lee",
+                "mbid": "11a64996-137c-42b1-ae86-ed590a74732b",
+                "score": 200
+              },
+              {
+                "title": "Sweet Nothin’s",
+                "artists": [
+                  "Brenda Lee"
+                ],
+                "canonicalArtist": "Brenda Lee",
+                "mbid": "f3206fce-608c-4ce6-b8a5-ffd753d78267",
+                "score": 200
+              },
+              {
+                "title": "Sweet Nothin’s",
+                "artists": [
+                  "Brenda Lee"
+                ],
+                "canonicalArtist": "Brenda Lee",
+                "mbid": "bfa8e016-0338-4424-bbec-973502c5ed54",
+                "score": 200
+              },
+              {
+                "title": "Sweet Nothin's",
+                "artists": [
+                  "Brenda Lee"
+                ],
+                "canonicalArtist": "Brenda Lee",
+                "mbid": "f199f4b9-23a0-45e3-b447-503559c1cdff",
+                "score": 200
+              },
+              {
+                "title": "Sweet Nothin's",
+                "artists": [
+                  "Brenda Lee"
+                ],
+                "canonicalArtist": "Brenda Lee",
+                "mbid": "f3835ffa-d197-4e6a-a76e-325863712c2b",
+                "score": 200
+              },
+              {
+                "title": "Sweet Nothin’s",
+                "artists": [
+                  "Brenda Lee"
+                ],
+                "canonicalArtist": "Brenda Lee",
+                "mbid": "0a150fed-c8c5-4b0e-967e-d6d87b2474ff",
+                "score": 200
+              }
+            ],
+            "split_parts": [],
+            "error": null
+          }
+        },
+        {
+          "input": {
+            "title": "Rockin' Around the Christmas Tree",
+            "performer": [
+              "Brenda Lee"
+            ],
+            "original_artist": null
+          },
+          "validation": {
+            "type": "recording",
+            "status": "CONFIRMED",
+            "search_level": "exact",
+            "query": "recording:\"Rockin' Around the Christmas Tree\" AND artist:\"Brenda Lee\"",
+            "original_title": null,
+            "normalized_title": "Rockin’ Around the Christmas Tree",
+            "performers": [
+              "Brenda Lee"
+            ],
+            "match": {
+              "title": "Rockin’ Around the Christmas Tree",
+              "artists": [
+                "Brenda Lee"
+              ],
+              "canonicalArtist": "Brenda Lee",
+              "mbid": "f0f99cb8-e726-4f8e-a7ce-5878db071486",
+              "score": 200
+            },
+            "candidates": [
+              {
+                "title": "Rockin’ Around the Christmas Tree",
+                "artists": [
+                  "Brenda Lee"
+                ],
+                "canonicalArtist": "Brenda Lee",
+                "mbid": "f0f99cb8-e726-4f8e-a7ce-5878db071486",
+                "score": 200
+              },
+              {
+                "title": "Rockin' Around the Christmas Tree",
+                "artists": [
+                  "Brenda Lee"
+                ],
+                "canonicalArtist": "Brenda Lee",
+                "mbid": "e03f4822-09d0-40e4-a4af-de883bc98c6f",
+                "score": 200
+              },
+              {
+                "title": "Rockin’ Around the Christmas Tree",
+                "artists": [
+                  "Brenda Lee"
+                ],
+                "canonicalArtist": "Brenda Lee",
+                "mbid": "c5bc05bd-b306-47a9-8ce6-a140f0ed2fd6",
+                "score": 200
+              },
+              {
+                "title": "Rockin’ Around the Christmas Tree",
+                "artists": [
+                  "Brenda Lee"
+                ],
+                "canonicalArtist": "Brenda Lee",
+                "mbid": "97d534a7-c816-421a-838e-9e28d91ef392",
+                "score": 200
+              },
+              {
+                "title": "Rockin’ Around the Christmas Tree",
+                "artists": [
+                  "Brenda Lee"
+                ],
+                "canonicalArtist": "Brenda Lee",
+                "mbid": "9c7bed64-ad5b-4d80-afba-ebae26c14156",
+                "score": 200
+              },
+              {
+                "title": "Rockin’ Around the Christmas Tree",
+                "artists": [
+                  "Brenda Lee"
+                ],
+                "canonicalArtist": "Brenda Lee",
+                "mbid": "def9b580-ad29-4ebd-a67b-a55555808d34",
+                "score": 200
+              },
+              {
+                "title": "Rockin’ Around the Christmas Tree",
+                "artists": [
+                  "Brenda Lee"
+                ],
+                "canonicalArtist": "Brenda Lee",
+                "mbid": "92671cfc-9cb5-4d86-b256-c12c6694e22a",
+                "score": 200
+              },
+              {
+                "title": "Rockin' Around the Christmas Tree",
+                "artists": [
+                  "Brenda Lee"
+                ],
+                "canonicalArtist": "Brenda Lee",
+                "mbid": "e14e7033-45a5-4985-9f1b-50fa95123365",
+                "score": 200
+              },
+              {
+                "title": "Rockin' Around the Christmas Tree",
+                "artists": [
+                  "Brenda Lee"
+                ],
+                "canonicalArtist": "Brenda Lee",
+                "mbid": "080ea773-bc46-4c2e-a46f-36034df0334f",
+                "score": 200
+              },
+              {
+                "title": "Rockin Around the Christmas Tree",
+                "artists": [
+                  "Brenda Lee"
+                ],
+                "canonicalArtist": "Brenda Lee",
+                "mbid": "2bfc5a04-97e2-4d83-be0a-07e22a3a726d",
+                "score": 160
+              }
+            ],
+            "split_parts": [],
+            "error": null
+          }
+        }
+      ],
+      "albums": []
+    },
+    {
+      "id": "19264",
+      "event_artist": "J. Frank Wilson",
+      "songs": [
+        {
+          "input": {
+            "title": "Last Kiss",
+            "performer": [
+              "J. Frank Wilson and the Cavaliers"
+            ],
+            "original_artist": null
+          },
+          "validation": {
+            "type": "recording",
+            "status": "CONFIRMED",
+            "search_level": "exact",
+            "query": "recording:\"Last Kiss\" AND artist:\"J. Frank Wilson and the Cavaliers\"",
+            "original_title": null,
+            "normalized_title": "Last Kiss",
+            "performers": [
+              "J. Frank Wilson and the Cavaliers"
+            ],
+            "match": {
+              "title": "Last Kiss",
+              "artists": [
+                "J. Frank Wilson and the Cavaliers"
+              ],
+              "canonicalArtist": "J. Frank Wilson and the Cavaliers",
+              "mbid": "5fb04f1b-6a21-48a1-a03f-f9d10c156c23",
+              "score": 200
+            },
+            "candidates": [
+              {
+                "title": "Last Kiss",
+                "artists": [
+                  "J. Frank Wilson and the Cavaliers"
+                ],
+                "canonicalArtist": "J. Frank Wilson and the Cavaliers",
+                "mbid": "5fb04f1b-6a21-48a1-a03f-f9d10c156c23",
+                "score": 200
+              },
+              {
+                "title": "Last Kiss",
+                "artists": [
+                  "J. Frank Wilson and the Cavaliers"
+                ],
+                "canonicalArtist": "J. Frank Wilson and the Cavaliers",
+                "mbid": "cefa9f11-24ca-461e-830a-d3d24ccef5b0",
+                "score": 200
+              },
+              {
+                "title": "Last Kiss",
+                "artists": [
+                  "J. Frank Wilson and the Cavaliers"
+                ],
+                "canonicalArtist": "J. Frank Wilson and the Cavaliers",
+                "mbid": "de99288f-d19f-49b2-b18c-14c6e6056aa0",
+                "score": 200
+              },
+              {
+                "title": "Last Kiss",
+                "artists": [
+                  "J. Frank Wilson and the Cavaliers"
+                ],
+                "canonicalArtist": "J. Frank Wilson and the Cavaliers",
+                "mbid": "9c6c8a8b-792e-41ea-bcb7-99cb529ce702",
+                "score": 200
+              },
+              {
+                "title": "Last Kiss",
+                "artists": [
+                  "J. Frank Wilson and the Cavaliers"
+                ],
+                "canonicalArtist": "J. Frank Wilson and the Cavaliers",
+                "mbid": "6f7a3df4-5c22-4f36-aa07-be8f3699861d",
+                "score": 200
+              },
+              {
+                "title": "Last Kiss",
+                "artists": [
+                  "J. Frank Wilson and the Cavaliers"
+                ],
+                "canonicalArtist": "J. Frank Wilson and the Cavaliers",
+                "mbid": "31be2c10-f462-4f2a-9a66-4d9f1400c3a8",
+                "score": 200
+              },
+              {
+                "title": "Last Kiss",
+                "artists": [
+                  "J. Frank Wilson and the Cavaliers"
+                ],
+                "canonicalArtist": "J. Frank Wilson and the Cavaliers",
+                "mbid": "0aaa4d1e-1da2-4732-aabd-1901947b483b",
+                "score": 200
+              },
+              {
+                "title": "Last Kiss",
+                "artists": [
+                  "J. Frank Wilson and the Cavaliers"
+                ],
+                "canonicalArtist": "J. Frank Wilson and the Cavaliers",
+                "mbid": "1f482e5f-76f9-407a-839b-f452c80df1b0",
+                "score": 200
+              },
+              {
+                "title": "Last Kiss",
+                "artists": [
+                  "J. Frank Wilson and the Cavaliers"
+                ],
+                "canonicalArtist": "J. Frank Wilson and the Cavaliers",
+                "mbid": "43466aa1-c22c-4bb8-a90c-efb7f8872f94",
+                "score": 200
+              },
+              {
+                "title": "Last Kiss (alt)",
+                "artists": [
+                  "J. Frank Wilson and the Cavaliers"
+                ],
+                "canonicalArtist": "J. Frank Wilson and the Cavaliers",
+                "mbid": "68208de5-8399-4555-96b4-5e9d18d97a3e",
+                "score": 100
+              }
+            ],
+            "split_parts": [],
+            "error": null
+          }
+        }
+      ],
+      "albums": []
+    },
+    {
+      "id": "512",
+      "event_artist": "David Gates",
+      "songs": [
+        {
+          "input": {
+            "title": "Make It With You",
+            "performer": [
+              "Bread"
+            ],
+            "original_artist": null
+          },
+          "validation": {
+            "type": "recording",
+            "status": "CONFIRMED",
+            "search_level": "exact",
+            "query": "recording:\"Make It With You\" AND artist:\"Bread\"",
+            "original_title": null,
+            "normalized_title": "Make It With You",
+            "performers": [
+              "Bread"
+            ],
+            "match": {
+              "title": "Make It With You",
+              "artists": [
+                "Bread"
+              ],
+              "canonicalArtist": "Bread",
+              "mbid": "8cee0fa6-273c-48d7-b195-3c30a493ccee",
+              "score": 200
+            },
+            "candidates": [
+              {
+                "title": "Make It With You",
+                "artists": [
+                  "Bread"
+                ],
+                "canonicalArtist": "Bread",
+                "mbid": "8cee0fa6-273c-48d7-b195-3c30a493ccee",
+                "score": 200
+              },
+              {
+                "title": "Make It With You",
+                "artists": [
+                  "Bread"
+                ],
+                "canonicalArtist": "Bread",
+                "mbid": "d5c58cf9-a908-44d6-984f-2b4d4c92555f",
+                "score": 200
+              },
+              {
+                "title": "Make It With You",
+                "artists": [
+                  "Bread"
+                ],
+                "canonicalArtist": "Bread",
+                "mbid": "cda29a96-9523-460d-bcfe-4b46f6f0a53a",
+                "score": 200
+              },
+              {
+                "title": "Make It With You",
+                "artists": [
+                  "Bread"
+                ],
+                "canonicalArtist": "Bread",
+                "mbid": "1c589e2a-5725-434e-8818-3fed1961fd33",
+                "score": 200
+              },
+              {
+                "title": "Make It With You",
+                "artists": [
+                  "Bread"
+                ],
+                "canonicalArtist": "Bread",
+                "mbid": "ea95367f-0748-46e1-8f05-e6105af24c2f",
+                "score": 200
+              },
+              {
+                "title": "Make It With You",
+                "artists": [
+                  "Bread"
+                ],
+                "canonicalArtist": "Bread",
+                "mbid": "aab12473-756b-46d1-ab01-894e4568930f",
+                "score": 200
+              },
+              {
+                "title": "Make It With You",
+                "artists": [
+                  "Bread"
+                ],
+                "canonicalArtist": "Bread",
+                "mbid": "09435714-7536-4771-b3b8-5778adbb78f8",
+                "score": 200
+              },
+              {
+                "title": "Make It With You (remix)",
+                "artists": [
+                  "Bread"
+                ],
+                "canonicalArtist": "Bread",
+                "mbid": "0c7be987-36fb-4cfd-bd21-83b7387c3dc7",
+                "score": 160
+              }
+            ],
+            "split_parts": [],
+            "error": null
+          }
+        },
+        {
+          "input": {
+            "title": "Popsicles and Icicles",
+            "performer": [
+              "The Murmaids"
+            ],
+            "original_artist": null
+          },
+          "validation": {
+            "type": "recording",
+            "status": "CONFIRMED",
+            "search_level": "exact",
+            "query": "recording:\"Popsicles and Icicles\" AND artist:\"The Murmaids\"",
+            "original_title": null,
+            "normalized_title": "Popsicles and Icicles",
+            "performers": [
+              "The Murmaids"
+            ],
+            "match": {
+              "title": "Popsicles and Icicles",
+              "artists": [
+                "The Murmaids"
+              ],
+              "canonicalArtist": "The Murmaids",
+              "mbid": "5d21cb91-b280-42df-8833-0fcc5b19a08e",
+              "score": 200
+            },
+            "candidates": [
+              {
+                "title": "Popsicles and Icicles",
+                "artists": [
+                  "The Murmaids"
+                ],
+                "canonicalArtist": "The Murmaids",
+                "mbid": "5d21cb91-b280-42df-8833-0fcc5b19a08e",
+                "score": 200
+              },
+              {
+                "title": "Popsicles and Icicles",
+                "artists": [
+                  "The Murmaids"
+                ],
+                "canonicalArtist": "The Murmaids",
+                "mbid": "ea3fabea-7656-4ade-911f-bc90c77d1b2a",
+                "score": 200
+              },
+              {
+                "title": "Popsicles and Icicles",
+                "artists": [
+                  "The Murmaids"
+                ],
+                "canonicalArtist": "The Murmaids",
+                "mbid": "becb5de6-1304-47ef-86a2-6d94dde886a4",
+                "score": 200
+              },
+              {
+                "title": "Popsicles and Icicles",
+                "artists": [
+                  "The Murmaids"
+                ],
+                "canonicalArtist": "The Murmaids",
+                "mbid": "7a542c65-424f-4d9f-86de-f3ea3732705c",
+                "score": 200
+              },
+              {
+                "title": "Popsicles and Icicles",
+                "artists": [
+                  "The Murmaids"
+                ],
+                "canonicalArtist": "The Murmaids",
+                "mbid": "e5625139-971d-48c4-a193-ef9624bbb4ff",
+                "score": 200
+              },
+              {
+                "title": "Popsicles and Icicles",
+                "artists": [
+                  "The Murmaids"
+                ],
+                "canonicalArtist": "The Murmaids",
+                "mbid": "ecf06eb8-23e7-4b28-a459-324c5a9ee86e",
+                "score": 200
+              },
+              {
+                "title": "Popsicles and Icicles",
+                "artists": [
+                  "The Murmaids"
+                ],
+                "canonicalArtist": "The Murmaids",
+                "mbid": "84b3a735-3179-4dbf-90a6-e6deff465f48",
+                "score": 200
+              },
+              {
+                "title": "Popsicles and Icicles",
+                "artists": [
+                  "The Murmaids"
+                ],
+                "canonicalArtist": "The Murmaids",
+                "mbid": "da03dc6b-cf19-4f34-bab2-8c7793e942f4",
+                "score": 200
+              },
+              {
+                "title": "Popsicles and Icicles",
+                "artists": [
+                  "The Murmaids"
+                ],
+                "canonicalArtist": "The Murmaids",
+                "mbid": "f733dff8-dd29-4674-abb9-1991aedeb9e0",
+                "score": 200
+              },
+              {
+                "title": "Popsicles & Icicles",
+                "artists": [
+                  "The Murmaids"
+                ],
+                "canonicalArtist": "The Murmaids",
+                "mbid": "7f171950-07dc-402d-944d-7afdab94d956",
+                "score": 100
+              }
+            ],
+            "split_parts": [],
+            "error": null
+          }
+        },
+        {
+          "input": {
+            "title": "Saturday's Child",
+            "performer": [
+              "The Monkees"
+            ],
+            "original_artist": null
+          },
+          "validation": {
+            "type": "recording",
+            "status": "CONFIRMED",
+            "search_level": "exact",
+            "query": "recording:\"Saturday's Child\" AND artist:\"The Monkees\"",
+            "original_title": null,
+            "normalized_title": "Saturday's Child",
+            "performers": [
+              "The Monkees"
+            ],
+            "match": {
+              "title": "Saturday's Child",
+              "artists": [
+                "The Monkees"
+              ],
+              "canonicalArtist": "The Monkees",
+              "mbid": "0fbb0707-5b5d-4678-9993-31f48b19eca4",
+              "score": 200
+            },
+            "candidates": [
+              {
+                "title": "Saturday's Child",
+                "artists": [
+                  "The Monkees"
+                ],
+                "canonicalArtist": "The Monkees",
+                "mbid": "0fbb0707-5b5d-4678-9993-31f48b19eca4",
+                "score": 200
+              },
+              {
+                "title": "Saturday’s Child",
+                "artists": [
+                  "The Monkees"
+                ],
+                "canonicalArtist": "The Monkees",
+                "mbid": "4539fb87-0941-4d8d-8132-72b638574ad9",
+                "score": 200
+              },
+              {
+                "title": "Saturday’s Child",
+                "artists": [
+                  "The Monkees"
+                ],
+                "canonicalArtist": "The Monkees",
+                "mbid": "45c49144-3690-4395-a792-10e22dca3eb2",
+                "score": 200
+              },
+              {
+                "title": "Saturday's Child",
+                "artists": [
+                  "The Monkees"
+                ],
+                "canonicalArtist": "The Monkees",
+                "mbid": "6d7d0603-ab34-4dbe-8191-f6eaa882e0f7",
+                "score": 200
+              },
+              {
+                "title": "Saturday's Child",
+                "artists": [
+                  "The Monkees"
+                ],
+                "canonicalArtist": "The Monkees",
+                "mbid": "842f9cf1-1d99-4c9f-ba98-4e1c33cccbf8",
+                "score": 200
+              },
+              {
+                "title": "Saturday's Child",
+                "artists": [
+                  "The Monkees"
+                ],
+                "canonicalArtist": "The Monkees",
+                "mbid": "0983ec03-9a78-4d7e-bcd5-1b7bd96d59d2",
+                "score": 200
+              },
+              {
+                "title": "Saturday’s Child",
+                "artists": [
+                  "The Monkees"
+                ],
+                "canonicalArtist": "The Monkees",
+                "mbid": "60353bf6-f451-4065-b2b1-0a50be648152",
+                "score": 200
+              },
+              {
+                "title": "Saturday's Child",
+                "artists": [
+                  "The Monkees"
+                ],
+                "canonicalArtist": "The Monkees",
+                "mbid": "62037ce8-2290-4cf9-9370-4688e0e1b66d",
+                "score": 200
+              },
+              {
+                "title": "Saturday’s Child (stereo remix)",
+                "artists": [
+                  "The Monkees"
+                ],
+                "canonicalArtist": "The Monkees",
+                "mbid": "3f869a22-378e-4c5f-9752-69fa535112e9",
+                "score": 100
+              },
+              {
+                "title": "Saturday’s Child (mono mix)",
+                "artists": [
+                  "The Monkees"
+                ],
+                "canonicalArtist": "The Monkees",
+                "mbid": "9523fd69-5665-43da-9c0d-72494cbe7dac",
+                "score": 100
+              }
+            ],
+            "split_parts": [],
+            "error": null
+          }
+        }
+      ],
+      "albums": []
+    },
+    {
+      "id": "135",
+      "event_artist": "Big Mama Thornton",
+      "songs": [
+        {
+          "input": {
+            "title": "Ball And Chain",
+            "performer": [
+              "Janis Joplin"
+            ],
+            "original_artist": "Big Mama Thornton"
+          },
+          "validation": {
+            "type": "recording",
+            "status": "CONFIRMED",
+            "search_level": "exact",
+            "query": "recording:\"Ball And Chain\" AND artist:\"Janis Joplin\"",
+            "original_title": null,
+            "normalized_title": "Ball and Chain",
+            "performers": [
+              "Janis Joplin"
+            ],
+            "match": {
+              "title": "Ball and Chain",
+              "artists": [
+                "Janis Joplin"
+              ],
+              "canonicalArtist": "Janis Joplin",
+              "mbid": "c8261c40-d048-47fd-81e7-e2fe9714e720",
+              "score": 200
+            },
+            "candidates": [
+              {
+                "title": "Ball and Chain",
+                "artists": [
+                  "Janis Joplin"
+                ],
+                "canonicalArtist": "Janis Joplin",
+                "mbid": "c8261c40-d048-47fd-81e7-e2fe9714e720",
+                "score": 200
+              },
+              {
+                "title": "Ball and Chain",
+                "artists": [
+                  "Janis Joplin"
+                ],
+                "canonicalArtist": "Janis Joplin",
+                "mbid": "8e75da07-0ff0-4403-a568-f0d9f62bc85e",
+                "score": 200
+              },
+              {
+                "title": "Ball and Chain",
+                "artists": [
+                  "Janis Joplin"
+                ],
+                "canonicalArtist": "Janis Joplin",
+                "mbid": "c4c5528e-5f80-42b7-bfab-ac53a1a36fab",
+                "score": 200
+              },
+              {
+                "title": "Ball and Chain",
+                "artists": [
+                  "Janis Joplin"
+                ],
+                "canonicalArtist": "Janis Joplin",
+                "mbid": "ec20be21-8953-40eb-87ec-9a2ae6679687",
+                "score": 200
+              },
+              {
+                "title": "Ball and Chain",
+                "artists": [
+                  "Janis Joplin"
+                ],
+                "canonicalArtist": "Janis Joplin",
+                "mbid": "c99d6ea1-c0e4-4fc2-b65e-c56f80fbf41a",
+                "score": 200
+              },
+              {
+                "title": "Ball and Chain",
+                "artists": [
+                  "Janis Joplin"
+                ],
+                "canonicalArtist": "Janis Joplin",
+                "mbid": "53e2e49a-3039-4a46-b58e-1eaa52f9ce1b",
+                "score": 200
+              },
+              {
+                "title": "Ball and Chain",
+                "artists": [
+                  "Janis Joplin"
+                ],
+                "canonicalArtist": "Janis Joplin",
+                "mbid": "e1a80a64-6e5f-4404-ac81-7659041ef35a",
+                "score": 200
+              },
+              {
+                "title": "Ball and Chain",
+                "artists": [
+                  "Janis Joplin"
+                ],
+                "canonicalArtist": "Janis Joplin",
+                "mbid": "ae483cf1-d99d-4b13-8067-1c7be472a8a5",
+                "score": 200
+              },
+              {
+                "title": "Ball & Chain",
+                "artists": [
+                  "Janis Joplin"
+                ],
+                "canonicalArtist": "Janis Joplin",
+                "mbid": "b3bc8710-70d7-412b-bfbd-5b75169f603d",
+                "score": 100
+              },
+              {
+                "title": "Ball & Chain",
+                "artists": [
+                  "Janis Joplin"
+                ],
+                "canonicalArtist": "Janis Joplin",
+                "mbid": "86fc900f-8487-4f58-8c93-34a948ed1fe9",
+                "score": 100
+              }
+            ],
+            "split_parts": [],
+            "error": null
+          }
+        },
+        {
+          "input": {
+            "title": "Hound Dog",
+            "performer": [
+              "Big Mama Thornton"
+            ],
+            "original_artist": null
+          },
+          "validation": {
+            "type": "recording",
+            "status": "CONFIRMED",
+            "search_level": "exact",
+            "query": "recording:\"Hound Dog\" AND artist:\"Big Mama Thornton\"",
+            "original_title": null,
+            "normalized_title": "Hound Dog",
+            "performers": [
+              "Big Mama Thornton"
+            ],
+            "match": {
+              "title": "Hound Dog",
+              "artists": [
+                "Big Mama Thornton"
+              ],
+              "canonicalArtist": "Big Mama Thornton",
+              "mbid": "ef91dab3-f100-4b56-b539-0e3acb932660",
+              "score": 200
+            },
+            "candidates": [
+              {
+                "title": "Hound Dog",
+                "artists": [
+                  "Big Mama Thornton"
+                ],
+                "canonicalArtist": "Big Mama Thornton",
+                "mbid": "ef91dab3-f100-4b56-b539-0e3acb932660",
+                "score": 200
+              },
+              {
+                "title": "Hound Dog",
+                "artists": [
+                  "Big Mama Thornton"
+                ],
+                "canonicalArtist": "Big Mama Thornton",
+                "mbid": "2cf2f856-71b9-4c86-8503-16a4f4c575b6",
+                "score": 200
+              },
+              {
+                "title": "Hound Dog",
+                "artists": [
+                  "Big Mama Thornton"
+                ],
+                "canonicalArtist": "Big Mama Thornton",
+                "mbid": "992c8428-eeee-4333-8a40-3428851961cf",
+                "score": 200
+              },
+              {
+                "title": "Hound Dog",
+                "artists": [
+                  "Big Mama Thornton"
+                ],
+                "canonicalArtist": "Big Mama Thornton",
+                "mbid": "15b3b649-84ca-4f2c-847f-6c5126ece586",
+                "score": 200
+              },
+              {
+                "title": "Hound Dog",
+                "artists": [
+                  "Big Mama Thornton"
+                ],
+                "canonicalArtist": "Big Mama Thornton",
+                "mbid": "bc6a0c5b-4d78-492f-aa32-752f76de7b40",
+                "score": 200
+              },
+              {
+                "title": "Hound Dog",
+                "artists": [
+                  "Big Mama Thornton"
+                ],
+                "canonicalArtist": "Big Mama Thornton",
+                "mbid": "059e539e-5c3e-4e89-8be4-7edb6faf4980",
+                "score": 200
+              },
+              {
+                "title": "Hound Dog",
+                "artists": [
+                  "Big Mama Thornton"
+                ],
+                "canonicalArtist": "Big Mama Thornton",
+                "mbid": "3e47836c-b1b4-49f0-8bef-a1982dd632ba",
+                "score": 200
+              },
+              {
+                "title": "Hound Dog",
+                "artists": [
+                  "Big Mama Thornton"
+                ],
+                "canonicalArtist": "Big Mama Thornton",
+                "mbid": "f47e8fed-5b0c-49eb-8c9c-d0c0cdf579ee",
+                "score": 200
+              },
+              {
+                "title": "Hound Dog",
+                "artists": [
+                  "Big Mama Thornton"
+                ],
+                "canonicalArtist": "Big Mama Thornton",
+                "mbid": "c7a1bb3a-ee1f-4f90-9cef-b8619923777f",
+                "score": 200
+              },
+              {
+                "title": "Hound Dog",
+                "artists": [
+                  "Big Mama Thornton"
+                ],
+                "canonicalArtist": "Big Mama Thornton",
+                "mbid": "43f7e946-0ffa-47e3-8abe-dc6dc48f6e62",
+                "score": 200
+              }
+            ],
+            "split_parts": [],
+            "error": null
+          }
+        }
+      ],
+      "albums": []
+    },
+    {
+      "id": "63",
+      "event_artist": "Perez Prado",
+      "songs": [
+        {
+          "input": {
+            "title": "Cherry Pink & Apple Blossom White",
+            "performer": [
+              "Perez Prado"
+            ],
+            "original_artist": null
+          },
+          "validation": {
+            "type": "recording",
+            "status": "CONFIRMED",
+            "search_level": "exact",
+            "query": "recording:\"Cherry Pink & Apple Blossom White\" AND artist:\"Perez Prado\"",
+            "original_title": null,
+            "normalized_title": "Cherry Pink & Apple Blossom White",
+            "performers": [
+              "Pérez Prado"
+            ],
+            "match": {
+              "title": "Cherry Pink & Apple Blossom White",
+              "artists": [
+                "Pérez Prado"
+              ],
+              "canonicalArtist": "Pérez Prado",
+              "mbid": "e8cb29b3-cd98-46d5-a1ea-c886144191ce",
+              "score": 200
+            },
+            "candidates": [
+              {
+                "title": "Cherry Pink & Apple Blossom White",
+                "artists": [
+                  "Pérez Prado"
+                ],
+                "canonicalArtist": "Pérez Prado",
+                "mbid": "e8cb29b3-cd98-46d5-a1ea-c886144191ce",
+                "score": 200
+              },
+              {
+                "title": "Cherry Pink and Apple Blossom White",
+                "artists": [
+                  "Pérez Prado"
+                ],
+                "canonicalArtist": "Pérez Prado",
+                "mbid": "23e43373-99a5-44ca-859c-bfc03384ac7a",
+                "score": 160
+              },
+              {
+                "title": "Cherry Pink and Apple Blossom White",
+                "artists": [
+                  "Pérez Prado"
+                ],
+                "canonicalArtist": "Pérez Prado",
+                "mbid": "ea4b8cb4-1563-4c06-839c-7f81ff93acbd",
+                "score": 160
+              },
+              {
+                "title": "Cherry Pink and Apple Blossom White",
+                "artists": [
+                  "Pérez Prado"
+                ],
+                "canonicalArtist": "Pérez Prado",
+                "mbid": "1784b048-2d41-4b64-bd16-e7e60d8a826b",
+                "score": 160
+              },
+              {
+                "title": "Cherry Pink and Apple Blossom White",
+                "artists": [
+                  "Pérez Prado"
+                ],
+                "canonicalArtist": "Pérez Prado",
+                "mbid": "74a95345-38a8-423f-b5f1-4d18c8aad306",
+                "score": 160
+              },
+              {
+                "title": "Cherry Pink and Apple Blossom White",
+                "artists": [
+                  "Pérez Prado"
+                ],
+                "canonicalArtist": "Pérez Prado",
+                "mbid": "ac0732b4-eb6f-480d-a398-1b1959a47c7d",
+                "score": 160
+              },
+              {
+                "title": "Cherry Pink and Apple Blossom White",
+                "artists": [
+                  "Pérez Prado"
+                ],
+                "canonicalArtist": "Pérez Prado",
+                "mbid": "7c1a347a-7442-4a71-8c82-f86a3c0c1565",
+                "score": 160
+              },
+              {
+                "title": "Cherry pink and apple blossom white",
+                "artists": [
+                  "Pérez Prado"
+                ],
+                "canonicalArtist": "Pérez Prado",
+                "mbid": "e091e2aa-b268-4f11-a69e-e9a07e109a6b",
+                "score": 160
+              },
+              {
+                "title": "Cherry Pink and Apple Blossom White",
+                "artists": [
+                  "Pérez Prado"
+                ],
+                "canonicalArtist": "Pérez Prado",
+                "mbid": "9bccaae3-19e0-42cd-9644-a485fa110a0c",
+                "score": 160
+              },
+              {
+                "title": "Cherry Pink and Apple Blossom White",
+                "artists": [
+                  "Pérez Prado"
+                ],
+                "canonicalArtist": "Pérez Prado",
+                "mbid": "863f1cb2-92d7-4058-8c16-996acd823ebc",
+                "score": 160
+              }
+            ],
+            "split_parts": [],
+            "error": null
+          }
+        }
+      ],
+      "albums": []
+    }
+  ],
+  "conflicts": []
+}

@@ -1,0 +1,223 @@
+{
+  "date": "december-12",
+  "status": "partial",
+  "totalRecords": 51,
+  "selectedRecords": 51,
+  "completedCount": 44,
+  "skippedCount": 7,
+  "completed": [
+    {
+      "id": "23246",
+      "artist": "Peter Gabriel"
+    },
+    {
+      "id": "17604",
+      "artist": "Superstorm Sandy Concert"
+    },
+    {
+      "id": "15379",
+      "artist": "The Rolling Stones"
+    },
+    {
+      "id": "15375",
+      "artist": "John Lennon"
+    },
+    {
+      "id": "14592",
+      "artist": "Ike Turner"
+    },
+    {
+      "id": "12081",
+      "artist": "Mick Jagger"
+    },
+    {
+      "id": "11686",
+      "artist": "Arthur Lee"
+    },
+    {
+      "id": "11054",
+      "artist": "John Lennon"
+    },
+    {
+      "id": "23245",
+      "artist": "Mike Love"
+    },
+    {
+      "id": "10210",
+      "artist": "Whitney Houston"
+    },
+    {
+      "id": "9349",
+      "artist": "George Michael"
+    },
+    {
+      "id": "9076",
+      "artist": "Ian Stewart"
+    },
+    {
+      "id": "23247",
+      "artist": "Stevie Wonder"
+    },
+    {
+      "id": "6729",
+      "artist": "Jim Morrison"
+    },
+    {
+      "id": "6233",
+      "artist": "Brian Jones"
+    },
+    {
+      "id": "5926",
+      "artist": "The Beatles"
+    },
+    {
+      "id": "5652",
+      "artist": "The Beatles"
+    },
+    {
+      "id": "4946",
+      "artist": "Jerry Lee Lewis"
+    },
+    {
+      "id": "13483",
+      "artist": "Carl Dalemo"
+    },
+    {
+      "id": "22728",
+      "artist": "Paz Lenchantin"
+    },
+    {
+      "id": "3660",
+      "artist": "Danny Boy"
+    },
+    {
+      "id": "3227",
+      "artist": "Eric Schenkman"
+    },
+    {
+      "id": "3226",
+      "artist": "Claudia Brucken"
+    },
+    {
+      "id": "3011",
+      "artist": "Daniel O\\'Donnell"
+    },
+    {
+      "id": "2806",
+      "artist": "Sheila E"
+    },
+    {
+      "id": "2805",
+      "artist": "Belouis Some"
+    },
+    {
+      "id": "2721",
+      "artist": "Leslie Carter"
+    },
+    {
+      "id": "13963",
+      "artist": "Bruce Kulick"
+    },
+    {
+      "id": "22927",
+      "artist": "Anne Nolan"
+    },
+    {
+      "id": "1664",
+      "artist": "Ray Jackson"
+    },
+    {
+      "id": "19780",
+      "artist": "Denny Dias"
+    },
+    {
+      "id": "1162",
+      "artist": "Alan Ward"
+    },
+    {
+      "id": "1003",
+      "artist": "Rob Tyner"
+    },
+    {
+      "id": "21959",
+      "artist": "Paul Harris"
+    },
+    {
+      "id": "860",
+      "artist": "Mike Smith"
+    },
+    {
+      "id": "859",
+      "artist": "Grover Washington"
+    },
+    {
+      "id": "857",
+      "artist": "Dave Munden"
+    },
+    {
+      "id": "728",
+      "artist": "Tim Hauser"
+    },
+    {
+      "id": "726",
+      "artist": "Declan Clusky"
+    },
+    {
+      "id": "600",
+      "artist": "Terry Kirkman"
+    },
+    {
+      "id": "513",
+      "artist": "Dionne Warwick"
+    },
+    {
+      "id": "396",
+      "artist": "Connie Francis"
+    },
+    {
+      "id": "21131",
+      "artist": "Dick James"
+    },
+    {
+      "id": "57",
+      "artist": "Frank Sinatra"
+    }
+  ],
+  "skipped": [
+    {
+      "id": "23332",
+      "artist": "Britney Spears",
+      "reason": "Не пройдена проверка фактов: The rewritten text changes the meaning of Britney Spears's statement from 'she was \"traumatised\"' (stating her condition directly) to 'stating she experienced \"traumatised\" conditions' (which alters the original factual claim)."
+    },
+    {
+      "id": "21002",
+      "artist": "Charley Pride",
+      "reason": "Не пройдена проверка фактов: The rewritten description changed the meaning regarding his sales record: the original states he was the best-selling performer since Elvis Presley, whereas the rewrite states he was the top-selling artist following Elvis Presley, which alters the timeline and comparison."
+    },
+    {
+      "id": "8566",
+      "artist": "Human League",
+      "reason": "Ошибка проверки Gemini 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+    },
+    {
+      "id": "6728",
+      "artist": "Smokey Robinson",
+      "reason": "Ошибка проверки Gemini 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+    },
+    {
+      "id": "12352",
+      "artist": "Dan Hawkins",
+      "reason": "Не пройдена проверка фактов: The rewritten description changes the timeline of events, incorrectly implying that the album's sales and quadruple platinum certification led to the band winning three Brit Awards in 2004, whereas the original text presented the Brit Award win as a separate, chronological fact alongside the album's certification."
+    },
+    {
+      "id": "1491",
+      "artist": "Ralph Scala",
+      "reason": "Ошибка проверки Gemini 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+    },
+    {
+      "id": "858",
+      "artist": "Dickey Betts",
+      "reason": "Не пройдена проверка фактов: The rewritten description removes the preposition 'with' before 'The Allman Brothers Band', creating a grammatically awkward phrase that changes the clear association of Dickey Betts being with the band into a phrasing that could be interpreted as missing information about his role or relationship."
+    }
+  ]
+}

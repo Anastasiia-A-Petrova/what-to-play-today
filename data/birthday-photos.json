@@ -3747,5 +3747,65 @@
     "wikipediaTitle": "Dick James (American football)",
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Dick_James_(American_football)",
     "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Dick_James_1958.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "Taylor Swift": {
+    "name": "Taylor Swift",
+    "wikipediaTitle": "Taylor Swift",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Taylor_Swift",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Taylor_Swift_at_the_2023_MTV_Video_Music_Awards_%283%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "Amy Lee": {
+    "name": "Amy Lee",
+    "wikipediaTitle": "Amy Lee",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Amy_Lee",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Evanescence_-_Rock_am_Ring_2023-45665_%28cropped_4%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "Tom Delonge": {
+    "name": "Tom Delonge",
+    "wikipediaTitle": "Tom DeLonge",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Tom_DeLonge",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Angels%26Airwaves_Hansaring_06_Tom_DeLonge_%28Cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "Nick McCarthy": {
+    "name": "Nick McCarthy",
+    "wikipediaTitle": "Nick McCarthy",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Nick_McCarthy",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/38/Franz_Ferdinand_%28band%29_2008.11.24_009.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "Daniel Patrick": {
+    "name": "Daniel Patrick",
+    "wikipediaTitle": "Daniel Patrick Moynihan",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Daniel_Patrick_Moynihan",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/78/Patrick_Moynihan_1998_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "Jamie Foxx": {
+    "name": "Jamie Foxx",
+    "wikipediaTitle": "Jamie Foxx",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Jamie_Foxx",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6e/TIFF_2019_jamie_foxx_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "Pat Torpey": {
+    "name": "Pat Torpey",
+    "wikipediaTitle": "Pat Torpey",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Pat_Torpey",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Pat_Torpey_-_MrBig_-_Sofia.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "Tom Verlaine": {
+    "name": "Tom Verlaine",
+    "wikipediaTitle": "Tom Verlaine",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Tom_Verlaine",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Tom_Verlaine.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "Randy Owen": {
+    "name": "Randy Owen",
+    "wikipediaTitle": "Randy Owen",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Randy_Owen",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/47/Randy_Owens_cropped.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "Ted Nugent": {
+    "name": "Ted Nugent",
+    "wikipediaTitle": "Ted Nugent",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Ted_Nugent",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Ted_Nugent_at_the_Redneck_Country_Club%2C_July_6%2C_2017_MG_9741_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
   }
 }

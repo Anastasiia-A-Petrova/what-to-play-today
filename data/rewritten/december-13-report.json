@@ -1,0 +1,181 @@
+{
+  "date": "december-13",
+  "status": "partial",
+  "totalRecords": 41,
+  "selectedRecords": 41,
+  "completedCount": 36,
+  "skippedCount": 5,
+  "completed": [
+    {
+      "id": "21365",
+      "artist": "Joe Simon "
+    },
+    {
+      "id": "20724",
+      "artist": "Tom Petty"
+    },
+    {
+      "id": "20704",
+      "artist": "Roy Loney"
+    },
+    {
+      "id": "21785",
+      "artist": "Beyoncé "
+    },
+    {
+      "id": "17603",
+      "artist": "The Rolling Stones"
+    },
+    {
+      "id": "15380",
+      "artist": "Dizzee Rascal"
+    },
+    {
+      "id": "13201",
+      "artist": "John Lennon"
+    },
+    {
+      "id": "12082",
+      "artist": "Lauryn Hill"
+    },
+    {
+      "id": "11898",
+      "artist": "Cliff Richard"
+    },
+    {
+      "id": "4878",
+      "artist": "Zal Yanovsky"
+    },
+    {
+      "id": "19913",
+      "artist": "Chuck Schuldiner"
+    },
+    {
+      "id": "11396",
+      "artist": "Paul McCartney"
+    },
+    {
+      "id": "11395",
+      "artist": "Melody Maker"
+    },
+    {
+      "id": "11189",
+      "artist": "Shaun Ryder"
+    },
+    {
+      "id": "11188",
+      "artist": "Robbie Williams"
+    },
+    {
+      "id": "10885",
+      "artist": "Teletubbies"
+    },
+    {
+      "id": "9212",
+      "artist": "Bruce Hornsby"
+    },
+    {
+      "id": "6730",
+      "artist": "Dave Edmunds"
+    },
+    {
+      "id": "13257",
+      "artist": "Diana Ross"
+    },
+    {
+      "id": "6079",
+      "artist": "Jimi Hendrix"
+    },
+    {
+      "id": "18078",
+      "artist": "Taylor Swift"
+    },
+    {
+      "id": "4053",
+      "artist": "Tom Delonge"
+    },
+    {
+      "id": "14505",
+      "artist": "Daniel Patrick"
+    },
+    {
+      "id": "13656",
+      "artist": "Jamie Foxx"
+    },
+    {
+      "id": "21861",
+      "artist": "Berton Averre,"
+    },
+    {
+      "id": "20209",
+      "artist": "Pat Torpey"
+    },
+    {
+      "id": "1959",
+      "artist": "Davy O'List"
+    },
+    {
+      "id": "1825",
+      "artist": "Tom Verlaine"
+    },
+    {
+      "id": "18310",
+      "artist": "Randy Owen"
+    },
+    {
+      "id": "1667",
+      "artist": "Ted Nugent"
+    },
+    {
+      "id": "1666",
+      "artist": "Jeff Skunk Baxter"
+    },
+    {
+      "id": "21860",
+      "artist": "Tony Gomez"
+    },
+    {
+      "id": "19920",
+      "artist": "Chuck Findley"
+    },
+    {
+      "id": "1163",
+      "artist": "Robert Martinez"
+    },
+    {
+      "id": "21445",
+      "artist": "Ron Haffkine"
+    },
+    {
+      "id": "21104",
+      "artist": "Joe Messina\t"
+    }
+  ],
+  "skipped": [
+    {
+      "id": "5558",
+      "artist": "Elvis Presley",
+      "reason": "Не пройдена проверка фактов: The rewritten description introduces the year '1962', which is not present in the original description."
+    },
+    {
+      "id": "14595",
+      "artist": "The Beatles",
+      "reason": "Не пройдена проверка фактов: The original description states that The Beatles played 'two shows at lunchtime and then again at night', whereas the rewritten description changes this to 'two lunchtime performances followed by an evening show', incorrectly altering the number of lunchtime and evening shows."
+    },
+    {
+      "id": "5205",
+      "artist": "Dickie Valentine",
+      "reason": "Не пройдена проверка фактов: The rewritten description introduces the year '1955', which is a new factual claim not present in the original description."
+    },
+    {
+      "id": "12327",
+      "artist": "Amy Lee",
+      "reason": "Не пройдена проверка фактов: The original description states Amy Lee is the 'lead songwriter', whereas the rewritten description changes this to 'principal songwriter', which alters the meaning of her specific role."
+    },
+    {
+      "id": "12827",
+      "artist": "Nick McCarthy",
+      "reason": "Ошибка проверки Gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.5-flash-lite, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 21.338939715s.\",\n    \"status\": \"RESOURCE_EXHAUSTED\",\n    \"details\": [\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.Help\",\n        \"links\": [\n          {\n            \"description\": \"Learn more about Gemini API quotas\",\n            \"url\": \"https://aistudio.google.com/docs/rate-limits\"\n          }\n        ]\n      },\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.QuotaFailure\",\n        \"violations\": [\n          {\n            \"description\": \"Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\",\n            \"quotaMetric\": \"generativelanguage.googleapis.com/generate_content_free_tier_requests\",\n            \"quotaId\": \"GenerateRequestsPerMinutePerProjectPerModel-FreeTier\",\n            \"quotaDimensions\": {\n              \"model\": \"gemini-3.5-flash-lite\",\n              \"location\": \"global\"\n            },\n            \"quotaValue\": \"15\"\n          }\n        ]\n      },\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.RetryInfo\",\n        \"retryDelay\": \"21s\"\n      }\n    ]\n  }\n}\n"
+    }
+  ]
+}

@@ -1,0 +1,184 @@
+{
+  "date": "december-14",
+  "status": "partial",
+  "totalRecords": 42,
+  "selectedRecords": 42,
+  "completedCount": 38,
+  "skippedCount": 4,
+  "completed": [
+    {
+      "id": "20723",
+      "artist": "Rod Stewart"
+    },
+    {
+      "id": "19305",
+      "artist": "Adele"
+    },
+    {
+      "id": "19915",
+      "artist": "Billie Jo Spears"
+    },
+    {
+      "id": "17267",
+      "artist": "Reg Presley"
+    },
+    {
+      "id": "14217",
+      "artist": "Ahmet Ertegun"
+    },
+    {
+      "id": "15829",
+      "artist": "Dimebag "
+    },
+    {
+      "id": "12083",
+      "artist": "Ozzy Osbourne"
+    },
+    {
+      "id": "11190",
+      "artist": "Paul McCartney"
+    },
+    {
+      "id": "15377",
+      "artist": "Billy Preston"
+    },
+    {
+      "id": "19916",
+      "artist": "Kurt Winter"
+    },
+    {
+      "id": "10025",
+      "artist": "Michael Jackson"
+    },
+    {
+      "id": "9077",
+      "artist": "Whitney Houston"
+    },
+    {
+      "id": "15378",
+      "artist": "Yoko Ono"
+    },
+    {
+      "id": "20012",
+      "artist": "The Clash"
+    },
+    {
+      "id": "16637",
+      "artist": "Bruce Springsteen"
+    },
+    {
+      "id": "6995",
+      "artist": "Ringo Starr"
+    },
+    {
+      "id": "19307",
+      "artist": "Led Zeppelin"
+    },
+    {
+      "id": "6549",
+      "artist": "Ed Sullivan"
+    },
+    {
+      "id": "14889",
+      "artist": " The Rolling Stones"
+    },
+    {
+      "id": "4342",
+      "artist": "Dinah Washington"
+    },
+    {
+      "id": "14593",
+      "artist": "The Beatles"
+    },
+    {
+      "id": "5559",
+      "artist": "Bill Wyman"
+    },
+    {
+      "id": "14619",
+      "artist": "Vanessa Hudgens"
+    },
+    {
+      "id": "20462",
+      "artist": "Alex Gaskarth"
+    },
+    {
+      "id": "13626",
+      "artist": "Sophie Monk"
+    },
+    {
+      "id": "19251",
+      "artist": "Beth Orton"
+    },
+    {
+      "id": "3486",
+      "artist": "Tim Skold"
+    },
+    {
+      "id": "22549",
+      "artist": "C. J. Snare"
+    },
+    {
+      "id": "2712",
+      "artist": "Peter Stacy"
+    },
+    {
+      "id": "1826",
+      "artist": "Cliff Williams"
+    },
+    {
+      "id": "1303",
+      "artist": "Joyce Wilson"
+    },
+    {
+      "id": "1302",
+      "artist": "Jane Birkin"
+    },
+    {
+      "id": "1301",
+      "artist": "Jackie McAuley"
+    },
+    {
+      "id": "861",
+      "artist": "Frank Allen"
+    },
+    {
+      "id": "19306",
+      "artist": "Dick Wagner"
+    },
+    {
+      "id": "397",
+      "artist": "Gary Usher"
+    },
+    {
+      "id": "213",
+      "artist": "Charlie Rich"
+    },
+    {
+      "id": "22288",
+      "artist": "Jerry Daniels"
+    }
+  ],
+  "skipped": [
+    {
+      "id": "23248",
+      "artist": "Taylor Swift",
+      "reason": "Не удалось восстановить маркер [[LINK_0]]"
+    },
+    {
+      "id": "20352",
+      "artist": "Joe Osborn",
+      "reason": "Не пройдена проверка фактов: The rewritten description changes the meaning of the original text by implying that Osborn performed on Simon & Garfunkel's 'Bridge Over Trouble Water' alongside The 5th Dimension, whereas the original text separately credits him for Simon & Garfunkel's album and the 5th Dimension's recording of 'Aquarius/Let the Sunshine In'."
+    },
+    {
+      "id": "6402",
+      "artist": "Marvin Gaye",
+      "reason": "Не удалось восстановить маркер [[LINK_0]]"
+    },
+    {
+      "id": "2711",
+      "artist": "Mike Scott",
+      "reason": "Описание не изменилось: Gemini вернул исходный текст."
+    }
+  ]
+}

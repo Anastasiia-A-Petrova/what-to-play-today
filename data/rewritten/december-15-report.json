@@ -1,0 +1,208 @@
+{
+  "date": "december-15",
+  "status": "partial",
+  "totalRecords": 48,
+  "selectedRecords": 48,
+  "completedCount": 44,
+  "skippedCount": 4,
+  "completed": [
+    {
+      "id": "23255",
+      "artist": "Joe Ely"
+    },
+    {
+      "id": "22022",
+      "artist": "Taylor Swift"
+    },
+    {
+      "id": "21707",
+      "artist": "Dino Danelli"
+    },
+    {
+      "id": "21705",
+      "artist": "Bertha Barbee-McNeal"
+    },
+    {
+      "id": "21367",
+      "artist": "Wanda Young "
+    },
+    {
+      "id": "15485",
+      "artist": "Madonna"
+    },
+    {
+      "id": "12399",
+      "artist": "Courtney Love"
+    },
+    {
+      "id": "11899",
+      "artist": "Elton John"
+    },
+    {
+      "id": "4854",
+      "artist": "Rufus Thomas"
+    },
+    {
+      "id": "15376",
+      "artist": "Joe Walsh"
+    },
+    {
+      "id": "11191",
+      "artist": "Boy George"
+    },
+    {
+      "id": "11192",
+      "artist": "Malcolm McLaren"
+    },
+    {
+      "id": "11055",
+      "artist": "Michael Barrett"
+    },
+    {
+      "id": "10886",
+      "artist": "Spice Girls"
+    },
+    {
+      "id": "5075",
+      "artist": "Rod Stewart"
+    },
+    {
+      "id": "9504",
+      "artist": "James Brown"
+    },
+    {
+      "id": "8952",
+      "artist": "Bob Geldof"
+    },
+    {
+      "id": "8215",
+      "artist": "Pink Floyd"
+    },
+    {
+      "id": "8214",
+      "artist": "U2"
+    },
+    {
+      "id": "7851",
+      "artist": "Johnny Rotten"
+    },
+    {
+      "id": "7143",
+      "artist": "Charlie Rich"
+    },
+    {
+      "id": "6550",
+      "artist": "John Lennon"
+    },
+    {
+      "id": "14671",
+      "artist": "The Beatles"
+    },
+    {
+      "id": "15395",
+      "artist": "Elvis Presley"
+    },
+    {
+      "id": "19918",
+      "artist": "Glenn Miller"
+    },
+    {
+      "id": "4328",
+      "artist": "Fats Waller"
+    },
+    {
+      "id": "21625",
+      "artist": "Alana Haim"
+    },
+    {
+      "id": "13708",
+      "artist": "Sergio Pizzorno"
+    },
+    {
+      "id": "4159",
+      "artist": "Edele Lynch"
+    },
+    {
+      "id": "3012",
+      "artist": "Nick Beggs"
+    },
+    {
+      "id": "16784",
+      "artist": "Tim Reynolds"
+    },
+    {
+      "id": "20369",
+      "artist": "Kit Hain"
+    },
+    {
+      "id": "2449",
+      "artist": "Paul Simonon"
+    },
+    {
+      "id": "19781",
+      "artist": "Royce Jones"
+    },
+    {
+      "id": "1827",
+      "artist": "Don Johnson"
+    },
+    {
+      "id": "20037",
+      "artist": "Bob Berryhill"
+    },
+    {
+      "id": "1305",
+      "artist": "Carmine Appice"
+    },
+    {
+      "id": "1304",
+      "artist": "Harry Ray"
+    },
+    {
+      "id": "729",
+      "artist": "Dave Clark"
+    },
+    {
+      "id": "446",
+      "artist": "Cindy Birdsong"
+    },
+    {
+      "id": "22861",
+      "artist": "Frank Maffei"
+    },
+    {
+      "id": "95",
+      "artist": "Alan Freed"
+    },
+    {
+      "id": "79",
+      "artist": "Max Yasgur"
+    },
+    {
+      "id": "21675",
+      "artist": "John Hammond"
+    }
+  ],
+  "skipped": [
+    {
+      "id": "17083",
+      "artist": "Pink Floyd",
+      "reason": "Не удалось восстановить маркер [[LINK_0]]"
+    },
+    {
+      "id": "4944",
+      "artist": "Hank Williams",
+      "reason": "Не удалось восстановить маркер [[LINK_0]]"
+    },
+    {
+      "id": "23373",
+      "artist": "William Orbit",
+      "reason": "Не удалось восстановить маркер [[LINK_0]]"
+    },
+    {
+      "id": "398",
+      "artist": "Jerry Wallace",
+      "reason": "Не пройдена проверка фактов: The rewritten description changes the meaning of an original fact by stating that the Billboard Hot 100 'featured' his 1959 US No.8 single, whereas the original stated that he charted nine hits on the Billboard Hot 100, 'including' the single."
+    }
+  ]
+}

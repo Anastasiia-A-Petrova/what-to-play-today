@@ -1,0 +1,165 @@
+{
+  "date": "december-16",
+  "status": "partial",
+  "totalRecords": 37,
+  "selectedRecords": 37,
+  "completedCount": 32,
+  "skippedCount": 5,
+  "completed": [
+    {
+      "id": "21703",
+      "artist": "Charlie Gracie"
+    },
+    {
+      "id": "21680",
+      "artist": "Twenty One Pilots"
+    },
+    {
+      "id": "21679",
+      "artist": "It’s Cold Outside"
+    },
+    {
+      "id": "17256",
+      "artist": "The Beatles"
+    },
+    {
+      "id": "14674",
+      "artist": "Dan Fogelberg"
+    },
+    {
+      "id": "13202",
+      "artist": "The Beatles"
+    },
+    {
+      "id": "13105",
+      "artist": "Ozzy Osbourne"
+    },
+    {
+      "id": "12377",
+      "artist": "Michael Jackson"
+    },
+    {
+      "id": "4937",
+      "artist": "Stuart Adamson"
+    },
+    {
+      "id": "11687",
+      "artist": "Robbie Williams"
+    },
+    {
+      "id": "11399",
+      "artist": "LeAnn Rimes"
+    },
+    {
+      "id": "4729",
+      "artist": "Nicolette Larson"
+    },
+    {
+      "id": "10357",
+      "artist": "Nirvana"
+    },
+    {
+      "id": "9675",
+      "artist": "Billy Joel"
+    },
+    {
+      "id": "4592",
+      "artist": "Sylvester James"
+    },
+    {
+      "id": "21209",
+      "artist": "Dusty Hill"
+    },
+    {
+      "id": "7312",
+      "artist": "Mick Taylor"
+    },
+    {
+      "id": "6997",
+      "artist": "Billy Paul"
+    },
+    {
+      "id": "15396",
+      "artist": "Credence Clearwater Revival"
+    },
+    {
+      "id": "6234",
+      "artist": "Marianne Faithfull"
+    },
+    {
+      "id": "6080",
+      "artist": "Jimi Hendrix"
+    },
+    {
+      "id": "5924",
+      "artist": "The Beatles"
+    },
+    {
+      "id": "23252",
+      "artist": "Scott Storch"
+    },
+    {
+      "id": "3955",
+      "artist": "Michael McCary"
+    },
+    {
+      "id": "23253",
+      "artist": "Lalah Hathaway"
+    },
+    {
+      "id": "21986",
+      "artist": "Cathal Coughlan"
+    },
+    {
+      "id": "2807",
+      "artist": "Steven Irvine"
+    },
+    {
+      "id": "19255",
+      "artist": "Robben Ford"
+    },
+    {
+      "id": "20637",
+      "artist": "Billy Gibbons"
+    },
+    {
+      "id": "1164",
+      "artist": "Tony Hicks"
+    },
+    {
+      "id": "20671",
+      "artist": "Jim Glaser"
+    },
+    {
+      "id": "256",
+      "artist": "Karl Denver"
+    }
+  ],
+  "skipped": [
+    {
+      "id": "18164",
+      "artist": "Miley Cyrus",
+      "reason": "Не пройдена проверка фактов: The rewritten description changes the meaning of an original fact by stating that Miley's tongue generates more attention than her 'music', whereas the original text stated it gets more headlines than 'she is'."
+    },
+    {
+      "id": "10026",
+      "artist": "Chubby Checker",
+      "reason": "Не пройдена проверка фактов: The rewritten description introduces the year '1991', which is not present in the original description."
+    },
+    {
+      "id": "6866",
+      "artist": "Frank Zappa",
+      "reason": "Ошибка проверки Gemini 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+    },
+    {
+      "id": "19787",
+      "artist": "Zara Larsson",
+      "reason": "Не пройдена проверка фактов: The rewritten description adds the new factual claim that 'Symphony' was a 'collaboration' with Clean Bandit, which is not stated in the original description."
+    },
+    {
+      "id": "1306",
+      "artist": "Benny Andersson",
+      "reason": "Не пройдена проверка фактов: The rewritten description changes the subject of who became 'the most celebrated pop band of 1960s Sweden'. In the original, 'they' (referring to the Hep Stars) became the most celebrated band. In the rewritten version, the phrasing implies that Benny Andersson himself became the most celebrated pop band."
+    }
+  ]
+}

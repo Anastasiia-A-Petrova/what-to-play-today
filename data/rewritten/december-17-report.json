@@ -1,0 +1,182 @@
+{
+  "date": "december-17",
+  "status": "partial",
+  "totalRecords": 42,
+  "selectedRecords": 42,
+  "completedCount": 40,
+  "skippedCount": 2,
+  "completed": [
+    {
+      "id": "22648",
+      "artist": "Mike Brewer"
+    },
+    {
+      "id": "22646",
+      "artist": "Alfa Anderson"
+    },
+    {
+      "id": "21853",
+      "artist": "Sam Ryder"
+    },
+    {
+      "id": "18835",
+      "artist": "Liam Gallagher"
+    },
+    {
+      "id": "21670",
+      "artist": "Adele"
+    },
+    {
+      "id": "17102",
+      "artist": "Paul McCartney"
+    },
+    {
+      "id": "17011",
+      "artist": "Captain Beefheart"
+    },
+    {
+      "id": "13609",
+      "artist": "Denis Payton"
+    },
+    {
+      "id": "13200",
+      "artist": "U2"
+    },
+    {
+      "id": "12847",
+      "artist": "Elvis Presley"
+    },
+    {
+      "id": "4788",
+      "artist": "Grover Washington"
+    },
+    {
+      "id": "10611",
+      "artist": "Frank Zappa"
+    },
+    {
+      "id": "15398",
+      "artist": "The Four Seasons"
+    },
+    {
+      "id": "8839",
+      "artist": "Duran Duran"
+    },
+    {
+      "id": "4511",
+      "artist": "Big Joe Williams"
+    },
+    {
+      "id": "8696",
+      "artist": "Karen Carpenter"
+    },
+    {
+      "id": "7854",
+      "artist": "George Harrison"
+    },
+    {
+      "id": "7146",
+      "artist": "Slade"
+    },
+    {
+      "id": "17416",
+      "artist": "David Bowie"
+    },
+    {
+      "id": "6403",
+      "artist": "The Who"
+    },
+    {
+      "id": "15397",
+      "artist": "The Beatles"
+    },
+    {
+      "id": "13557",
+      "artist": "Bob Dylan"
+    },
+    {
+      "id": "14672",
+      "artist": "The Beatles"
+    },
+    {
+      "id": "16737",
+      "artist": "Taylor York"
+    },
+    {
+      "id": "14669",
+      "artist": "Neil Christopher"
+    },
+    {
+      "id": "18056",
+      "artist": "Eddie Fisher"
+    },
+    {
+      "id": "3821",
+      "artist": "DJ Homicide"
+    },
+    {
+      "id": "3739",
+      "artist": "Micky Quinn"
+    },
+    {
+      "id": "21760",
+      "artist": "Ginger Wildheart"
+    },
+    {
+      "id": "3104",
+      "artist": "Sarah Dallin"
+    },
+    {
+      "id": "2808",
+      "artist": "Bob Stinson"
+    },
+    {
+      "id": "2713",
+      "artist": "Mike Mills"
+    },
+    {
+      "id": "2096",
+      "artist": "Wanda Hutchinson"
+    },
+    {
+      "id": "1961",
+      "artist": "Carlton Barrett"
+    },
+    {
+      "id": "1626",
+      "artist": "Jim Hodder"
+    },
+    {
+      "id": "730",
+      "artist": "Paul Butterfield"
+    },
+    {
+      "id": "447",
+      "artist": "Eddie Kendricks"
+    },
+    {
+      "id": "23022",
+      "artist": "Carlo Little"
+    },
+    {
+      "id": "350",
+      "artist": "Art Neville"
+    },
+    {
+      "id": "316",
+      "artist": "Tommy Steele"
+    }
+  ],
+  "skipped": [
+    {
+      "id": "1828",
+      "artist": "Paul Rodgers",
+      "reason": "Не пройдена проверка фактов: The rewritten description incorrectly states that English-Canadian singer Paul Rodgers Free achieved the single, implying 'Free' is part of Rodgers' name or an alias, whereas the original text states Rodgers was with the band Free."
+    },
+    {
+      "id": "862",
+      "artist": "David Dee",
+      "reason": "Не пройдена проверка фактов: The rewritten description changes the meaning of the original text regarding the car crash: the original states he was 'called to the scene of the car crash', whereas the rewrite states he 'attended' the car crash, which changes his involvement from responding to the scene as a police cadet to implying attendance at the event."
+    }
+  ]
+}

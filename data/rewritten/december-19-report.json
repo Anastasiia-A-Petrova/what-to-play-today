@@ -1,0 +1,189 @@
+{
+  "date": "december-19",
+  "status": "partial",
+  "totalRecords": 41,
+  "selectedRecords": 41,
+  "completedCount": 28,
+  "skippedCount": 13,
+  "completed": [
+    {
+      "id": "23250",
+      "artist": "Sam Ryder"
+    },
+    {
+      "id": "19688",
+      "artist": "The Official Chart Company"
+    },
+    {
+      "id": "18836",
+      "artist": "Michael Jackson"
+    },
+    {
+      "id": "17599",
+      "artist": "Pink Floyd"
+    },
+    {
+      "id": "17556",
+      "artist": "Madonna"
+    },
+    {
+      "id": "13208",
+      "artist": "Elton John"
+    },
+    {
+      "id": "4827",
+      "artist": "Robert Buck"
+    },
+    {
+      "id": "4828",
+      "artist": "Roebuck Staples"
+    },
+    {
+      "id": "10504",
+      "artist": "Richie James"
+    },
+    {
+      "id": "19921",
+      "artist": "Joe Cole"
+    },
+    {
+      "id": "9350",
+      "artist": "Pet Shop Boys"
+    },
+    {
+      "id": "15400",
+      "artist": "The Beatles"
+    },
+    {
+      "id": "6551",
+      "artist": "Mick Jagger"
+    },
+    {
+      "id": "18170",
+      "artist": "Led Zeppelin"
+    },
+    {
+      "id": "5772",
+      "artist": "The Supremes"
+    },
+    {
+      "id": "5294",
+      "artist": "Elvis Presley"
+    },
+    {
+      "id": "23256",
+      "artist": "King Princess"
+    },
+    {
+      "id": "21424",
+      "artist": "Nathan Evans"
+    },
+    {
+      "id": "2715",
+      "artist": "Chris Hamill"
+    },
+    {
+      "id": "20368",
+      "artist": "Walter Murphy"
+    },
+    {
+      "id": "1829",
+      "artist": "John McEuen"
+    },
+    {
+      "id": "1018",
+      "artist": "Zal Yanovsky"
+    },
+    {
+      "id": "602",
+      "artist": "Maurice White"
+    },
+    {
+      "id": "515",
+      "artist": "Phil Ochs"
+    },
+    {
+      "id": "23154",
+      "artist": "Joseph Byrd"
+    },
+    {
+      "id": "23258",
+      "artist": "Gregory Carroll "
+    },
+    {
+      "id": "76",
+      "artist": "Professor Longhair"
+    },
+    {
+      "id": "19266",
+      "artist": "Édith Piaf"
+    }
+  ],
+  "skipped": [
+    {
+      "id": "13984",
+      "artist": "Pink Floyd",
+      "reason": "Не пройдена проверка фактов: The rewritten description incorrectly states that David Gilmour is of Pink Floyd and is a Crisis vice-president at the same time, whereas the original text states that Pink Floyd donated the items, and that David Gilmour, a vice-president of Crisis (not specified as being 'of Pink Floyd' in that capacity), made the statement."
+    },
+    {
+      "id": "11197",
+      "artist": "Terry Jacks",
+      "reason": "RETRYABLE 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+    },
+    {
+      "id": "4665",
+      "artist": "Michael Clarke",
+      "reason": "Ошибка проверки Gemini 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+    },
+    {
+      "id": "8568",
+      "artist": "Abba",
+      "reason": "Ошибка проверки Gemini 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+    },
+    {
+      "id": "15403",
+      "artist": "Elvis Presley",
+      "reason": "Ошибка проверки Gemini 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+    },
+    {
+      "id": "15402",
+      "artist": "Elton John",
+      "reason": "RETRYABLE 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+    },
+    {
+      "id": "18169",
+      "artist": "Buffalo Springfield",
+      "reason": "Ошибка проверки Gemini 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+    },
+    {
+      "id": "5771",
+      "artist": "The Beatles",
+      "reason": "RETRYABLE 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+    },
+    {
+      "id": "5335",
+      "artist": "Conway Twitty",
+      "reason": "RETRYABLE 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+    },
+    {
+      "id": "23257",
+      "artist": "Dan Logan",
+      "reason": "RETRYABLE 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+    },
+    {
+      "id": "19961",
+      "artist": "Jimmy Bain",
+      "reason": "RETRYABLE 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+    },
+    {
+      "id": "1004",
+      "artist": "Alvin Lee",
+      "reason": "Ошибка проверки Gemini 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+    },
+    {
+      "id": "23146",
+      "artist": "Geoff Goddard",
+      "reason": "Ошибка проверки Gemini 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+    }
+  ]
+}

@@ -1,0 +1,171 @@
+{
+  "date": "december-20",
+  "status": "partial",
+  "totalRecords": 39,
+  "selectedRecords": 39,
+  "completedCount": 36,
+  "skippedCount": 3,
+  "completed": [
+    {
+      "id": "21368",
+      "artist": "Paul Mitchell "
+    },
+    {
+      "id": "21000",
+      "artist": "Chad Stuart"
+    },
+    {
+      "id": "20999",
+      "artist": "Pelle Alsing"
+    },
+    {
+      "id": "18486",
+      "artist": "Darrell Banks"
+    },
+    {
+      "id": "18203",
+      "artist": "David Richards"
+    },
+    {
+      "id": "16654",
+      "artist": "Michael Jackson"
+    },
+    {
+      "id": "13985",
+      "artist": "Eminem"
+    },
+    {
+      "id": "12353",
+      "artist": "Hank Snow"
+    },
+    {
+      "id": "11198",
+      "artist": "Jimi Hendrix"
+    },
+    {
+      "id": "9214",
+      "artist": "Housemartins"
+    },
+    {
+      "id": "9213",
+      "artist": "Bangles"
+    },
+    {
+      "id": "8384",
+      "artist": "John Lennon"
+    },
+    {
+      "id": "15484",
+      "artist": "Joe Walsh"
+    },
+    {
+      "id": "4411",
+      "artist": "Bobby Darin"
+    },
+    {
+      "id": "6554",
+      "artist": "The Rolling Stones"
+    },
+    {
+      "id": "6553",
+      "artist": "Rolf Harris"
+    },
+    {
+      "id": "6552",
+      "artist": "Peter Paul and Mary"
+    },
+    {
+      "id": "15405",
+      "artist": "The Beatles"
+    },
+    {
+      "id": "6235",
+      "artist": "Joan Baez"
+    },
+    {
+      "id": "5560",
+      "artist": "Andy Williams"
+    },
+    {
+      "id": "15404",
+      "artist": "The Quarrymen"
+    },
+    {
+      "id": "19268",
+      "artist": "JoJo"
+    },
+    {
+      "id": "14096",
+      "artist": "Kasabian"
+    },
+    {
+      "id": "4054",
+      "artist": "Graham Hopkins"
+    },
+    {
+      "id": "3488",
+      "artist": "Chris Robinson"
+    },
+    {
+      "id": "21611",
+      "artist": "Jackie Fox"
+    },
+    {
+      "id": "2598",
+      "artist": "Anita Ward"
+    },
+    {
+      "id": "2599",
+      "artist": "Billy Bragg"
+    },
+    {
+      "id": "16848",
+      "artist": "Michael Watt"
+    },
+    {
+      "id": "16791",
+      "artist": "Guy Babylon"
+    },
+    {
+      "id": "22756",
+      "artist": "Don Heffington"
+    },
+    {
+      "id": "1670",
+      "artist": "Stevie Wright"
+    },
+    {
+      "id": "16933",
+      "artist": "Alan Parsons"
+    },
+    {
+      "id": "21863",
+      "artist": "Douglass Lubahn"
+    },
+    {
+      "id": "21864",
+      "artist": "Peter Criss"
+    },
+    {
+      "id": "1009",
+      "artist": "Bobby Colomby"
+    }
+  ],
+  "skipped": [
+    {
+      "id": "13989",
+      "artist": "Procol Harum",
+      "reason": "Не пройдена проверка фактов: The rewritten description adds the word 'exclusively' when stating the song had been attributed to Gary Brooker and Keith Reid, which introduces new limiting information not present in the original text."
+    },
+    {
+      "id": "5384",
+      "artist": "Emile Ford",
+      "reason": "Не пройдена проверка фактов: The rewritten description introduces the year '1959', which is not present in the original description."
+    },
+    {
+      "id": "23259",
+      "artist": "Kim Weston ",
+      "reason": "Не пройдена проверка фактов: The original description states that Kim Weston scored a hit with the 1966 duet 'It Takes Two', whereas the rewritten description separates it, mentioning the release of the duet in 1966 but removing the fact that it was a hit."
+    }
+  ]
+}

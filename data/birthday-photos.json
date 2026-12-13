@@ -4257,5 +4257,77 @@
     "wikipediaTitle": "Professor Longhair",
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Professor_Longhair",
     "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/74/New_Orleans_Jazz_Fest_1975_-_Jambalaya_-_Fess.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "JoJo": {
+    "name": "JoJo",
+    "wikipediaTitle": "JoJo (singer)",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/JoJo_(singer)",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/45/JoJoLevesque-byPhilipRomano.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "Kasabian": {
+    "name": "Kasabian",
+    "wikipediaTitle": "Kasabian",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Kasabian",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Kasabian_-_18.10.2021_-_The_Engine_Shed%2C_Lincoln_%2853402154824%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "Graham Hopkins": {
+    "name": "Graham Hopkins",
+    "wikipediaTitle": "Graham Hopkins",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Graham_Hopkins",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/31/Graham_Hopkins.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "Chris Robinson": {
+    "name": "Chris Robinson",
+    "wikipediaTitle": "Chris Robinson (singer)",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Chris_Robinson_(singer)",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Chris_Robinson_at_Kitchener_Bluesfest_2018_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "Jackie Fox": {
+    "name": "Jackie Fox",
+    "wikipediaTitle": "Jackie Fox",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Jackie_Fox",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f4/The_Runaways_at_Brumrock_%2776_%285_of_7%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "Anita Ward": {
+    "name": "Anita Ward",
+    "wikipediaTitle": "Anita Ward",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Anita_Ward",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Anita_Ward_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "Billy Bragg": {
+    "name": "Billy Bragg",
+    "wikipediaTitle": "Billy Bragg",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Billy_Bragg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/12/Billy_Bragg%2C_May_2010_2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "Michael Watt": {
+    "name": "Michael Watt",
+    "wikipediaTitle": "Michael Watt (physician)",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Michael_Watt_(physician)",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Michael_Watt_%28crop%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "Stevie Wright": {
+    "name": "Stevie Wright",
+    "wikipediaTitle": "Stevie Wright",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Stevie_Wright",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/58/Stevie_Wright_1968_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "Alan Parsons": {
+    "name": "Alan Parsons",
+    "wikipediaTitle": "Alan Parsons",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Alan_Parsons",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Alan_Parsons_2017-05-19_ap0033cwo.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "Peter Criss": {
+    "name": "Peter Criss",
+    "wikipediaTitle": "Peter Criss",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Peter_Criss",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c6/2025_Peter_Criss_of_the_band_KISS_at_the_Kennedy_Center_Honors_Medal_Presentation_Dinner_at_the_Department_of_State_in_Washington%2C_D.C._on_December_6_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "Kim Weston": {
+    "name": "Kim Weston",
+    "wikipediaTitle": "Kim Weston",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Kim_Weston",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Kim_Weston.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
   }
 }

@@ -1,0 +1,188 @@
+{
+  "date": "december-21",
+  "status": "partial",
+  "totalRecords": 43,
+  "selectedRecords": 43,
+  "completedCount": 39,
+  "skippedCount": 4,
+  "completed": [
+    {
+      "id": "23260",
+      "artist": "Sabrina Carpenter"
+    },
+    {
+      "id": "21296",
+      "artist": "Mariah Carey "
+    },
+    {
+      "id": "18485",
+      "artist": "Elton John"
+    },
+    {
+      "id": "18474",
+      "artist": "Ronnie Wood"
+    },
+    {
+      "id": "18073",
+      "artist": "Psy"
+    },
+    {
+      "id": "17600",
+      "artist": "Paul Simon"
+    },
+    {
+      "id": "17021",
+      "artist": "Kings of Leon"
+    },
+    {
+      "id": "16231",
+      "artist": "Alexandra Burke"
+    },
+    {
+      "id": "13207",
+      "artist": "Elton John"
+    },
+    {
+      "id": "12085",
+      "artist": "Eminem"
+    },
+    {
+      "id": "12086",
+      "artist": "Gary Jules"
+    },
+    {
+      "id": "17014",
+      "artist": "The Riffathon"
+    },
+    {
+      "id": "4762",
+      "artist": "Karl Denver"
+    },
+    {
+      "id": "10723",
+      "artist": "Knockin' on Heaven's Door"
+    },
+    {
+      "id": "4593",
+      "artist": "Paul Jeffreys"
+    },
+    {
+      "id": "15415",
+      "artist": "Bruce Springsteen"
+    },
+    {
+      "id": "7314",
+      "artist": "Mud"
+    },
+    {
+      "id": "15479",
+      "artist": "Elvis Presley"
+    },
+    {
+      "id": "6555",
+      "artist": "Diana Ross"
+    },
+    {
+      "id": "16814",
+      "artist": "Glen Campbell"
+    },
+    {
+      "id": "14679",
+      "artist": "The Beatles"
+    },
+    {
+      "id": "18839",
+      "artist": "Pink Floyd"
+    },
+    {
+      "id": "20357",
+      "artist": "Erika Ender"
+    },
+    {
+      "id": "3310",
+      "artist": "Emmett Murphy"
+    },
+    {
+      "id": "3311",
+      "artist": "Patrick Murphy"
+    },
+    {
+      "id": "2288",
+      "artist": "Betty Wright"
+    },
+    {
+      "id": "12766",
+      "artist": "Nick Gilder"
+    },
+    {
+      "id": "22732",
+      "artist": "Jim Weider"
+    },
+    {
+      "id": "18551",
+      "artist": "Paco de Lucía"
+    },
+    {
+      "id": "1308",
+      "artist": "Carl Wilson"
+    },
+    {
+      "id": "22904",
+      "artist": "Gwen McCrae"
+    },
+    {
+      "id": "864",
+      "artist": "Albert Lee"
+    },
+    {
+      "id": "517",
+      "artist": "Ray Hilderbrand"
+    },
+    {
+      "id": "516",
+      "artist": "Frank Zappa"
+    },
+    {
+      "id": "22238",
+      "artist": "Hank Crawford, Jr"
+    },
+    {
+      "id": "21091",
+      "artist": "Singin' Sammy Ward"
+    },
+    {
+      "id": "18364",
+      "artist": "Freddie Hart"
+    },
+    {
+      "id": "21931",
+      "artist": "Billy The Kid Emerson"
+    },
+    {
+      "id": "22297",
+      "artist": "Floyd Chance"
+    }
+  ],
+  "skipped": [
+    {
+      "id": "19689",
+      "artist": "Richard Marx",
+      "reason": "Не пройдена проверка фактов: The original description states that Richard Marx 'told of how he had to restrain' a fellow passenger (implying he was involved in restraining him), while the rewritten description says 'he restrained a passenger', which changes the nature of his direct action or level of involvement based on the original phrasing."
+    },
+    {
+      "id": "4652",
+      "artist": "Albert King",
+      "reason": "Не пройдена проверка фактов: The rewritten description introduces the year 1992 for Albert King's death, which is not present in the original description."
+    },
+    {
+      "id": "10028",
+      "artist": "Freddie Mercury",
+      "reason": "Не пройдена проверка фактов: The rewritten description changes the meaning of the original text by attributing the 1975 worldwide hit 'Bohemian Rhapsody' as the song that started a five-week run at No. 1, whereas the original description stated that \"'These Are The Days Of Our Lives' by Queen\" started the five-week run at No. 1."
+    },
+    {
+      "id": "3489",
+      "artist": "Gabrielle Glaser",
+      "reason": "Не пройдена проверка фактов: The rewritten description introduces the factual claim that Gabrielle Glaser is a member of Luscious Jackson, whereas the original description only associates her with the name 'Luscious Jackson' without explicitly stating membership."
+    }
+  ]
+}

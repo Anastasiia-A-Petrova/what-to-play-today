@@ -4449,5 +4449,71 @@
     "wikipediaTitle": "Barry Jenkins",
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Barry_Jenkins",
     "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/16/Filmmaker_Barry_Jenkins_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "Harry Judd": {
+    "name": "Harry Judd",
+    "wikipediaTitle": "Harry Judd",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Harry_Judd",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/39/Glastonbury2022_%28343_of_413%29_%2852182907160%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "Katie Underwood": {
+    "name": "Katie Underwood",
+    "wikipediaTitle": "Katie Underwood",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Katie_Underwood",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Katie_Underwood.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "Eddie Vedder": {
+    "name": "Eddie Vedder",
+    "wikipediaTitle": "Eddie Vedder",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Eddie_Vedder",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/49/Eddie_Vedder_2018_-2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "Sonny Emory": {
+    "name": "Sonny Emory",
+    "wikipediaTitle": "Sonny Emory",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Sonny_Emory",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/73/WikiSonnyEmery20120804.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "Dave Murray": {
+    "name": "Dave Murray",
+    "wikipediaTitle": "Dave Murray (musician)",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Dave_Murray_(musician)",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Soundwave_Iron_Maiden_%285508224503%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "David Allen": {
+    "name": "David Allen",
+    "wikipediaTitle": "David Allen Sibley",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/David_Allen_Sibley",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4a/David_sibley3184.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "Duster Bennett": {
+    "name": "Duster Bennett",
+    "wikipediaTitle": "Duster Bennett",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Duster_Bennett",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Duster_Bennett_1970.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "Derek Smalls": {
+    "name": "Derek Smalls",
+    "wikipediaTitle": "Derek Smalls",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Derek_Smalls",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Derek_Smalls_2019_by_Glenn_Francis.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "Ron Bushy": {
+    "name": "Ron Bushy",
+    "wikipediaTitle": "Ron Bushy",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Ron_Bushy",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/54/Ron_Bushy_%282005%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "Jorma Kaukonen": {
+    "name": "Jorma Kaukonen",
+    "wikipediaTitle": "Jorma Kaukonen",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Jorma_Kaukonen",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Jorma_Kaukonen.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "Esther Phillips": {
+    "name": "Esther Phillips",
+    "wikipediaTitle": "Esther Phillips",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Esther_Phillips",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Esther_Phillips.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
   }
 }

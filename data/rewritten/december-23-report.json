@@ -1,0 +1,192 @@
+{
+  "date": "december-23",
+  "status": "partial",
+  "totalRecords": 44,
+  "selectedRecords": 44,
+  "completedCount": 40,
+  "skippedCount": 4,
+  "completed": [
+    {
+      "id": "23265",
+      "artist": "Mariah Carey"
+    },
+    {
+      "id": "20336",
+      "artist": "Honey Lantree "
+    },
+    {
+      "id": "18178",
+      "artist": "George Harrison"
+    },
+    {
+      "id": "15532",
+      "artist": "Clint Ballard Jr"
+    },
+    {
+      "id": "15482",
+      "artist": "Michael Jackson"
+    },
+    {
+      "id": "22496",
+      "artist": "Oscar Peterson"
+    },
+    {
+      "id": "15414",
+      "artist": "The Police"
+    },
+    {
+      "id": "13236",
+      "artist": "Geezer Butler"
+    },
+    {
+      "id": "11903",
+      "artist": "Paul McCartney"
+    },
+    {
+      "id": "11406",
+      "artist": "Mick Hucknall"
+    },
+    {
+      "id": "15413",
+      "artist": "George Harrison"
+    },
+    {
+      "id": "5106",
+      "artist": "Nikki Sixx"
+    },
+    {
+      "id": "22495",
+      "artist": "Courtney Love"
+    },
+    {
+      "id": "22494",
+      "artist": "Eddie Hazel"
+    },
+    {
+      "id": "9081",
+      "artist": "Judas Priest"
+    },
+    {
+      "id": "22497",
+      "artist": "LL Cool J"
+    },
+    {
+      "id": "7001",
+      "artist": "Grand Funk Railroad"
+    },
+    {
+      "id": "15411",
+      "artist": "Ready, Steady Go!"
+    },
+    {
+      "id": "13559",
+      "artist": "Bob Dylan"
+    },
+    {
+      "id": "5385",
+      "artist": "Chuck Berry"
+    },
+    {
+      "id": "12343",
+      "artist": "Harry Judd"
+    },
+    {
+      "id": "13629",
+      "artist": "Katie Underwood"
+    },
+    {
+      "id": "4023",
+      "artist": "Montsho Eshe"
+    },
+    {
+      "id": "3491",
+      "artist": "Eddie Vedder"
+    },
+    {
+      "id": "21583",
+      "artist": "Sonny Emory"
+    },
+    {
+      "id": "2915",
+      "artist": "Wil Sinnott"
+    },
+    {
+      "id": "2716",
+      "artist": "Dave Murray"
+    },
+    {
+      "id": "22889",
+      "artist": "David Allen "
+    },
+    {
+      "id": "18818",
+      "artist": "Doug Stegmeyer"
+    },
+    {
+      "id": "1831",
+      "artist": "Ariel Bender"
+    },
+    {
+      "id": "15768",
+      "artist": "Adrian Belew"
+    },
+    {
+      "id": "1310",
+      "artist": "Duster Bennett"
+    },
+    {
+      "id": "18757",
+      "artist": "Ray Tabano"
+    },
+    {
+      "id": "604",
+      "artist": "Tim Hardin"
+    },
+    {
+      "id": "603",
+      "artist": "Ron Bushy"
+    },
+    {
+      "id": "518",
+      "artist": "Eugene Record"
+    },
+    {
+      "id": "448",
+      "artist": "Johnny Kidd"
+    },
+    {
+      "id": "22524",
+      "artist": "Jimmy Van Eaton"
+    },
+    {
+      "id": "282",
+      "artist": "Esther Phillips"
+    },
+    {
+      "id": "22298",
+      "artist": "Buddy Harman"
+    }
+  ],
+  "skipped": [
+    {
+      "id": "9680",
+      "artist": "Phil Collins",
+      "reason": "Не пройдена проверка фактов: The rewritten description states the track was 'pulled from' his album, whereas the original description states it was 'Taken from' his album. In this context, 'pulled from' can incorrectly imply the song was withdrawn or removed from the album rather than lifted/extracted as a single."
+    },
+    {
+      "id": "5774",
+      "artist": "Brian Wilson",
+      "reason": "Не пройдена проверка фактов: The rewritten description adds the claim that Bruce Johnston stepped in 'permanently', which is not stated in the original description."
+    },
+    {
+      "id": "865",
+      "artist": "Derek Smalls",
+      "reason": "Ошибка проверки Gemini 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+    },
+    {
+      "id": "519",
+      "artist": "Jorma Kaukonen",
+      "reason": "Ошибка проверки Gemini 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+    }
+  ]
+}

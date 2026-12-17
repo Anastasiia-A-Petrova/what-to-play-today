@@ -1,0 +1,146 @@
+{
+  "date": "december-24",
+  "status": "partial",
+  "totalRecords": 33,
+  "selectedRecords": 33,
+  "completedCount": 31,
+  "skippedCount": 2,
+  "completed": [
+    {
+      "id": "21409",
+      "artist": "LadBaby"
+    },
+    {
+      "id": "20721",
+      "artist": "Allee Willis"
+    },
+    {
+      "id": "19348",
+      "artist": "Rick Parfitt"
+    },
+    {
+      "id": "19221",
+      "artist": "Gladys Knight And The Pips"
+    },
+    {
+      "id": "18473",
+      "artist": "Ray Collins"
+    },
+    {
+      "id": "13254",
+      "artist": "Foxy Brown"
+    },
+    {
+      "id": "12087",
+      "artist": "Jack White"
+    },
+    {
+      "id": "4829",
+      "artist": "Nick Massi"
+    },
+    {
+      "id": "4789",
+      "artist": "Zeke Carey"
+    },
+    {
+      "id": "10505",
+      "artist": "Pearl Jam"
+    },
+    {
+      "id": "9514",
+      "artist": "Nirvana"
+    },
+    {
+      "id": "9513",
+      "artist": "Poison"
+    },
+    {
+      "id": "17040",
+      "artist": "Eagles"
+    },
+    {
+      "id": "17039",
+      "artist": "Doobie Brothers"
+    },
+    {
+      "id": "7002",
+      "artist": "David Bowie"
+    },
+    {
+      "id": "6237",
+      "artist": "Bee Gees"
+    },
+    {
+      "id": "17038",
+      "artist": "The Beatles"
+    },
+    {
+      "id": "18070",
+      "artist": "Louis Tomlinson"
+    },
+    {
+      "id": "4055",
+      "artist": "Joe Washbourn"
+    },
+    {
+      "id": "3885",
+      "artist": "Ricky Martin"
+    },
+    {
+      "id": "16642",
+      "artist": "Doyle Bramhall II"
+    },
+    {
+      "id": "19224",
+      "artist": "Millard Powers"
+    },
+    {
+      "id": "19223",
+      "artist": "Neil Turbin"
+    },
+    {
+      "id": "23267",
+      "artist": "Mary Ramsey"
+    },
+    {
+      "id": "19222",
+      "artist": "Darren Wharton"
+    },
+    {
+      "id": "20033",
+      "artist": "Tom Wolk"
+    },
+    {
+      "id": "1311",
+      "artist": "Jan Akkerman"
+    },
+    {
+      "id": "21917",
+      "artist": "Ron Altbach"
+    },
+    {
+      "id": "1165",
+      "artist": "Lemmy"
+    },
+    {
+      "id": "21144",
+      "artist": "Tab Martin"
+    },
+    {
+      "id": "110",
+      "artist": "Lee Dorsey"
+    }
+  ],
+  "skipped": [
+    {
+      "id": "22649",
+      "artist": "Richard Perry",
+      "reason": "Не удалось восстановить маркер [[LINK_1]]"
+    },
+    {
+      "id": "7856",
+      "artist": "Bee Gees",
+      "reason": "Не пройдена проверка фактов: The rewritten description changes the meaning of the original text by applying the record-breaking 'longest chart run in history' claim to the 17 weeks in the top 10, whereas the original text linked the record-breaking longest chart run to a combination of the 17 weeks in the top 10 and its UK chart performance."
+    }
+  ]
+}

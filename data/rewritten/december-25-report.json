@@ -1,0 +1,180 @@
+{
+  "date": "december-25",
+  "status": "partial",
+  "totalRecords": 41,
+  "selectedRecords": 41,
+  "completedCount": 37,
+  "skippedCount": 4,
+  "completed": [
+    {
+      "id": "20708",
+      "artist": "George Michael"
+    },
+    {
+      "id": "19349",
+      "artist": "George Michael"
+    },
+    {
+      "id": "19273",
+      "artist": "Ed Sheeran"
+    },
+    {
+      "id": "15434",
+      "artist": "Eartha Kitt "
+    },
+    {
+      "id": "13607",
+      "artist": "James Brown"
+    },
+    {
+      "id": "12088",
+      "artist": "Michael Jackson"
+    },
+    {
+      "id": "4763",
+      "artist": "Bryan MacLean"
+    },
+    {
+      "id": "4687",
+      "artist": "Dean Martin"
+    },
+    {
+      "id": "8700",
+      "artist": "David Bowie"
+    },
+    {
+      "id": "8571",
+      "artist": "Michael Jackson"
+    },
+    {
+      "id": "8048",
+      "artist": "John Lydon"
+    },
+    {
+      "id": "21671",
+      "artist": "Sex Pistols"
+    },
+    {
+      "id": "7642",
+      "artist": "Johnny Mathis"
+    },
+    {
+      "id": "17042",
+      "artist": "Led Zeppelin"
+    },
+    {
+      "id": "14612",
+      "artist": "The Beatles"
+    },
+    {
+      "id": "12997",
+      "artist": "Stevie Wonder"
+    },
+    {
+      "id": "4332",
+      "artist": "Johnny Ace"
+    },
+    {
+      "id": "22812",
+      "artist": "Lukas Nelson"
+    },
+    {
+      "id": "13686",
+      "artist": "Josh Freese"
+    },
+    {
+      "id": "3887",
+      "artist": "Noel Hogan"
+    },
+    {
+      "id": "3886",
+      "artist": "Dido"
+    },
+    {
+      "id": "3312",
+      "artist": "Bob Stanley"
+    },
+    {
+      "id": "13500",
+      "artist": "Alannah Myles"
+    },
+    {
+      "id": "2601",
+      "artist": "Shane MacGowan"
+    },
+    {
+      "id": "2368",
+      "artist": "Robin Campbell"
+    },
+    {
+      "id": "1671",
+      "artist": "Barbara Mandrell"
+    },
+    {
+      "id": "1312",
+      "artist": "Jimmy Buffett"
+    },
+    {
+      "id": "1166",
+      "artist": "Noel Redding"
+    },
+    {
+      "id": "1012",
+      "artist": "Kenny Everett"
+    },
+    {
+      "id": "1011",
+      "artist": "Henry Vestine"
+    },
+    {
+      "id": "22877",
+      "artist": "John Edwards"
+    },
+    {
+      "id": "866",
+      "artist": "Trevor Lucas"
+    },
+    {
+      "id": "22911",
+      "artist": "Barry Goldberg"
+    },
+    {
+      "id": "525",
+      "artist": "Pete Brown"
+    },
+    {
+      "id": "351",
+      "artist": "O\\'Kelly Isley"
+    },
+    {
+      "id": "20047",
+      "artist": "Bill Horton"
+    },
+    {
+      "id": "175",
+      "artist": "Chris Kenner"
+    }
+  ],
+  "skipped": [
+    {
+      "id": "20040",
+      "artist": "Tony Bellamy",
+      "reason": "Не пройдена проверка фактов: The rewritten description adds the claim 'Before his time in Redbone', which was not present in the original description regarding the timeline of Tony Bellamy's career."
+    },
+    {
+      "id": "19275",
+      "artist": "Vic Chesnutt",
+      "reason": "Не пройдена проверка фактов: The rewritten description changes the meaning of the original fact by stating that the albums 'featured two records produced by Michael Stipe', whereas the original stated that he released 17 albums 'including two produced by Michael Stipe' (implying the artist himself released them, not that his albums featured them)."
+    },
+    {
+      "id": "15417",
+      "artist": "Bing Crosby",
+      "reason": "Не пройдена проверка фактов: The rewritten description introduces the specific year '1954' for the chart appearance, which is not present in the original description."
+    },
+    {
+      "id": "2367",
+      "artist": "Annie Lennox",
+      "reason": "Не пройдена проверка фактов: The rewritten description changed the album title from 'Deva' in the original to 'Diva' in the rewritten version."
+    }
+  ]
+}

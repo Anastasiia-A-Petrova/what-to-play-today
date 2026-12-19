@@ -1,0 +1,4554 @@
+{
+  "date": "december-26",
+  "source": "december-26.json",
+  "model": "gemini-3.5-flash-lite",
+  "generatedAt": "2026-12-19T01:00:14.160Z",
+  "validatedAt": "2026-12-19T01:00:14.160Z",
+  "summary": {
+    "songs": {
+      "total": 26,
+      "confirmed": 22,
+      "normalized": 0,
+      "accept_unverified": 2,
+      "split": 0,
+      "review": 0,
+      "retry_later": 2
+    },
+    "albums": {
+      "total": 14,
+      "confirmed": 11,
+      "normalized": 0,
+      "accept_unverified": 0,
+      "split": 0,
+      "review": 1,
+      "retry_later": 2
+    }
+  },
+  "results": [
+    {
+      "id": "23269",
+      "event_artist": "Taylor Swift",
+      "songs": [],
+      "albums": [
+        {
+          "input": {
+            "title": "The Tortured Poets Department",
+            "artist": "Taylor Swift"
+          },
+          "validation": {
+            "type": "release",
+            "status": "CONFIRMED",
+            "search_level": "exact",
+            "query": "release:\"The Tortured Poets Department\" AND artist:\"Taylor Swift\"",
+            "original_title": null,
+            "normalized_title": "THE TORTURED POETS DEPARTMENT",
+            "match": {
+              "title": "THE TORTURED POETS DEPARTMENT",
+              "artists": [
+                "Taylor Swift"
+              ],
+              "canonicalArtist": "Taylor Swift",
+              "mbid": "9d7b7048-8e23-4b7d-9b1a-a4728a8a6c86",
+              "score": 200
+            },
+            "candidates": [
+              {
+                "title": "THE TORTURED POETS DEPARTMENT",
+                "artists": [
+                  "Taylor Swift"
+                ],
+                "canonicalArtist": "Taylor Swift",
+                "mbid": "9d7b7048-8e23-4b7d-9b1a-a4728a8a6c86",
+                "score": 200
+              },
+              {
+                "title": "THE TORTURED POETS DEPARTMENT",
+                "artists": [
+                  "Taylor Swift"
+                ],
+                "canonicalArtist": "Taylor Swift",
+                "mbid": "92011a5d-479f-449f-87a6-0db49bf435fd",
+                "score": 200
+              },
+              {
+                "title": "THE TORTURED POETS DEPARTMENT",
+                "artists": [
+                  "Taylor Swift"
+                ],
+                "canonicalArtist": "Taylor Swift",
+                "mbid": "0ff72e07-c22f-43b0-8ec4-d216a5232ad9",
+                "score": 200
+              },
+              {
+                "title": "THE TORTURED POETS DEPARTMENT",
+                "artists": [
+                  "Taylor Swift"
+                ],
+                "canonicalArtist": "Taylor Swift",
+                "mbid": "6bb0b4b8-feb8-4a76-abc0-c80c21040edb",
+                "score": 200
+              },
+              {
+                "title": "THE TORTURED POETS DEPARTMENT",
+                "artists": [
+                  "Taylor Swift"
+                ],
+                "canonicalArtist": "Taylor Swift",
+                "mbid": "46366010-5dde-43f1-8522-4f6a39ba5f52",
+                "score": 200
+              },
+              {
+                "title": "THE TORTURED POETS DEPARTMENT",
+                "artists": [
+                  "Taylor Swift"
+                ],
+                "canonicalArtist": "Taylor Swift",
+                "mbid": "d8e785bc-12ed-4d74-bb9b-386fb1a3afdc",
+                "score": 200
+              },
+              {
+                "title": "THE TORTURED POETS DEPARTMENT",
+                "artists": [
+                  "Taylor Swift"
+                ],
+                "canonicalArtist": "Taylor Swift",
+                "mbid": "58b5443d-41b9-4228-9d6e-8bb5ac54eb0f",
+                "score": 200
+              },
+              {
+                "title": "THE TORTURED POETS DEPARTMENT",
+                "artists": [
+                  "Taylor Swift"
+                ],
+                "canonicalArtist": "Taylor Swift",
+                "mbid": "5c7d936c-2a8d-493f-9888-ae2e8b003bb0",
+                "score": 200
+              },
+              {
+                "title": "THE TORTURED POETS DEPARTMENT",
+                "artists": [
+                  "Taylor Swift"
+                ],
+                "canonicalArtist": "Taylor Swift",
+                "mbid": "068e14d8-0129-44e3-a7d5-2ed9da3303e4",
+                "score": 200
+              },
+              {
+                "title": "THE TORTURED POETS DEPARTMENT",
+                "artists": [
+                  "Taylor Swift"
+                ],
+                "canonicalArtist": "Taylor Swift",
+                "mbid": "ed938a92-101d-4412-89be-8ecea3d9481a",
+                "score": 200
+              }
+            ],
+            "error": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "20720",
+      "event_artist": "Sleepy LaBeef",
+      "songs": [],
+      "albums": []
+    },
+    {
+      "id": "19991",
+      "event_artist": "Jim Burns",
+      "songs": [],
+      "albums": []
+    },
+    {
+      "id": "17597",
+      "event_artist": "Fontella Bass",
+      "songs": [
+        {
+          "input": {
+            "title": "Rescue Me",
+            "performer": [
+              "Fontella Bass"
+            ],
+            "original_artist": null
+          },
+          "validation": {
+            "type": "recording",
+            "status": "CONFIRMED",
+            "search_level": "exact",
+            "query": "recording:\"Rescue Me\" AND artist:\"Fontella Bass\"",
+            "original_title": null,
+            "normalized_title": "Rescue Me",
+            "performers": [
+              "Fontella Bass"
+            ],
+            "match": {
+              "title": "Rescue Me",
+              "artists": [
+                "Fontella Bass"
+              ],
+              "canonicalArtist": "Fontella Bass",
+              "mbid": "085642ed-1364-4b46-bc1f-e32f2510aea8",
+              "score": 200
+            },
+            "candidates": [
+              {
+                "title": "Rescue Me",
+                "artists": [
+                  "Fontella Bass"
+                ],
+                "canonicalArtist": "Fontella Bass",
+                "mbid": "085642ed-1364-4b46-bc1f-e32f2510aea8",
+                "score": 200
+              },
+              {
+                "title": "Rescue Me",
+                "artists": [
+                  "Fontella Bass"
+                ],
+                "canonicalArtist": "Fontella Bass",
+                "mbid": "5d63e908-d04e-4a23-a4de-5e7ef3b94881",
+                "score": 200
+              },
+              {
+                "title": "Rescue Me",
+                "artists": [
+                  "Fontella Bass"
+                ],
+                "canonicalArtist": "Fontella Bass",
+                "mbid": "98541292-e6ab-4f52-99d5-7d0bcbd66a27",
+                "score": 200
+              },
+              {
+                "title": "Rescue Me",
+                "artists": [
+                  "Fontella Bass"
+                ],
+                "canonicalArtist": "Fontella Bass",
+                "mbid": "7bf81473-16e6-494f-8fb9-293ab93551f8",
+                "score": 200
+              },
+              {
+                "title": "Rescue Me",
+                "artists": [
+                  "Fontella Bass"
+                ],
+                "canonicalArtist": "Fontella Bass",
+                "mbid": "abcd7b02-71dc-4bfe-9c4d-6cfeb46b892c",
+                "score": 200
+              },
+              {
+                "title": "Rescue Me",
+                "artists": [
+                  "Fontella Bass"
+                ],
+                "canonicalArtist": "Fontella Bass",
+                "mbid": "b2079a5c-721b-43e6-be1f-526d771c35ef",
+                "score": 200
+              },
+              {
+                "title": "Rescue Me",
+                "artists": [
+                  "Fontella Bass"
+                ],
+                "canonicalArtist": "Fontella Bass",
+                "mbid": "e7191c04-c0ff-45b2-9feb-bd13b50bf09e",
+                "score": 200
+              },
+              {
+                "title": "Rescue Me",
+                "artists": [
+                  "Fontella Bass"
+                ],
+                "canonicalArtist": "Fontella Bass",
+                "mbid": "44051dff-4aea-4714-a280-d6906875f4ba",
+                "score": 200
+              },
+              {
+                "title": "Rescue Me",
+                "artists": [
+                  "Fontella Bass"
+                ],
+                "canonicalArtist": "Fontella Bass",
+                "mbid": "c098df1b-eff8-4b31-8cf2-2c0e1f7d1b79",
+                "score": 200
+              },
+              {
+                "title": "Rescue Me",
+                "artists": [
+                  "Fontella Bass"
+                ],
+                "canonicalArtist": "Fontella Bass",
+                "mbid": "099d0e65-bbfe-478d-921a-ad4c40f5e1ab",
+                "score": 200
+              }
+            ],
+            "split_parts": [],
+            "error": null
+          }
+        }
+      ],
+      "albums": []
+    },
+    {
+      "id": "14675",
+      "event_artist": "Amy Winehouse",
+      "songs": [],
+      "albums": [
+        {
+          "input": {
+            "title": "Back to Black",
+            "artist": "Amy Winehouse"
+          },
+          "validation": {
+            "type": "release",
+            "status": "CONFIRMED",
+            "search_level": "exact",
+            "query": "release:\"Back to Black\" AND artist:\"Amy Winehouse\"",
+            "original_title": null,
+            "normalized_title": "Back to Black",
+            "match": {
+              "title": "Back to Black",
+              "artists": [
+                "Amy Winehouse"
+              ],
+              "canonicalArtist": "Amy Winehouse",
+              "mbid": "1a6ecd02-a613-4239-abbe-21da23149fa6",
+              "score": 200
+            },
+            "candidates": [
+              {
+                "title": "Back to Black",
+                "artists": [
+                  "Amy Winehouse"
+                ],
+                "canonicalArtist": "Amy Winehouse",
+                "mbid": "1a6ecd02-a613-4239-abbe-21da23149fa6",
+                "score": 200
+              },
+              {
+                "title": "Back to Black",
+                "artists": [
+                  "Amy Winehouse"
+                ],
+                "canonicalArtist": "Amy Winehouse",
+                "mbid": "d5829aac-9649-401b-828d-fb98967f0891",
+                "score": 200
+              },
+              {
+                "title": "Back to Black",
+                "artists": [
+                  "Amy Winehouse"
+                ],
+                "canonicalArtist": "Amy Winehouse",
+                "mbid": "ccf4da26-ea82-462f-b753-88bb976fd40e",
+                "score": 200
+              },
+              {
+                "title": "Back to Black",
+                "artists": [
+                  "Amy Winehouse"
+                ],
+                "canonicalArtist": "Amy Winehouse",
+                "mbid": "8102e070-6340-43de-80e8-b6e31c48a53e",
+                "score": 200
+              },
+              {
+                "title": "Back to Black",
+                "artists": [
+                  "Amy Winehouse"
+                ],
+                "canonicalArtist": "Amy Winehouse",
+                "mbid": "07ab1ed9-e120-3d09-a92b-b2094a8c017c",
+                "score": 200
+              },
+              {
+                "title": "Back to Black",
+                "artists": [
+                  "Amy Winehouse"
+                ],
+                "canonicalArtist": "Amy Winehouse",
+                "mbid": "c7551677-2d53-47e9-804e-17a405726a4a",
+                "score": 200
+              },
+              {
+                "title": "Back to Black",
+                "artists": [
+                  "Amy Winehouse"
+                ],
+                "canonicalArtist": "Amy Winehouse",
+                "mbid": "06fe3b0f-350a-48a3-9455-cf4b86ceed9a",
+                "score": 200
+              },
+              {
+                "title": "Back to Black",
+                "artists": [
+                  "Amy Winehouse"
+                ],
+                "canonicalArtist": "Amy Winehouse",
+                "mbid": "3b14e1b4-c5c3-4f93-83a1-e478010be110",
+                "score": 200
+              },
+              {
+                "title": "Back to Black",
+                "artists": [
+                  "Amy Winehouse"
+                ],
+                "canonicalArtist": "Amy Winehouse",
+                "mbid": "ad0833f5-b669-4e8b-b736-1fad3eaa3ac8",
+                "score": 200
+              },
+              {
+                "title": "Back to Black",
+                "artists": [
+                  "Amy Winehouse"
+                ],
+                "canonicalArtist": "Amy Winehouse",
+                "mbid": "59d53bb2-fbd8-4b5c-88aa-00398fa67200",
+                "score": 200
+              }
+            ],
+            "error": null
+          }
+        },
+        {
+          "input": {
+            "title": "Spirit",
+            "artist": "Leona Lewis"
+          },
+          "validation": {
+            "type": "release",
+            "status": "CONFIRMED",
+            "search_level": "exact",
+            "query": "release:\"Spirit\" AND artist:\"Leona Lewis\"",
+            "original_title": null,
+            "normalized_title": "Spirit",
+            "match": {
+              "title": "Spirit",
+              "artists": [
+                "Leona Lewis"
+              ],
+              "canonicalArtist": "Leona Lewis",
+              "mbid": "de42042d-dc04-4878-9309-66f65a9af23e",
+              "score": 200
+            },
+            "candidates": [
+              {
+                "title": "Spirit",
+                "artists": [
+                  "Leona Lewis"
+                ],
+                "canonicalArtist": "Leona Lewis",
+                "mbid": "de42042d-dc04-4878-9309-66f65a9af23e",
+                "score": 200
+              },
+              {
+                "title": "Spirit",
+                "artists": [
+                  "Leona Lewis"
+                ],
+                "canonicalArtist": "Leona Lewis",
+                "mbid": "ca10b15e-ca64-4142-8dc1-03e7488225bc",
+                "score": 200
+              },
+              {
+                "title": "Spirit",
+                "artists": [
+                  "Leona Lewis"
+                ],
+                "canonicalArtist": "Leona Lewis",
+                "mbid": "192e6357-6c4a-43ee-a936-c698a12912bb",
+                "score": 200
+              },
+              {
+                "title": "Spirit",
+                "artists": [
+                  "Leona Lewis"
+                ],
+                "canonicalArtist": "Leona Lewis",
+                "mbid": "102d202a-2ea9-471a-9116-fe32d72db35e",
+                "score": 200
+              },
+              {
+                "title": "Spirit",
+                "artists": [
+                  "Leona Lewis"
+                ],
+                "canonicalArtist": "Leona Lewis",
+                "mbid": "8a65897c-c8cf-3337-8819-07c56db0ad42",
+                "score": 200
+              },
+              {
+                "title": "Spirit",
+                "artists": [
+                  "Leona Lewis"
+                ],
+                "canonicalArtist": "Leona Lewis",
+                "mbid": "d9e70bb8-c95d-4f34-803c-d84383aec326",
+                "score": 200
+              },
+              {
+                "title": "Spirit",
+                "artists": [
+                  "Leona Lewis"
+                ],
+                "canonicalArtist": "Leona Lewis",
+                "mbid": "483853ef-0e0f-4bc8-8809-157fe8f7a9f5",
+                "score": 200
+              },
+              {
+                "title": "Spirit",
+                "artists": [
+                  "Leona Lewis"
+                ],
+                "canonicalArtist": "Leona Lewis",
+                "mbid": "c5f5c9fd-d77a-4a77-8f89-7d84315b1f58",
+                "score": 200
+              },
+              {
+                "title": "Spirit",
+                "artists": [
+                  "Leona Lewis"
+                ],
+                "canonicalArtist": "Leona Lewis",
+                "mbid": "52fbaa62-da59-4ad9-85bc-86e6fbfe40ae",
+                "score": 200
+              },
+              {
+                "title": "Spirit",
+                "artists": [
+                  "Leona Lewis"
+                ],
+                "canonicalArtist": "Leona Lewis",
+                "mbid": "c7e4293b-00ba-4f02-838a-3432e1b5fb1e",
+                "score": 200
+              }
+            ],
+            "error": null
+          }
+        },
+        {
+          "input": {
+            "title": "Life in Cartoon Motion",
+            "artist": "Mika"
+          },
+          "validation": {
+            "type": "release",
+            "status": "CONFIRMED",
+            "search_level": "exact",
+            "query": "release:\"Life in Cartoon Motion\" AND artist:\"Mika\"",
+            "original_title": null,
+            "normalized_title": "Life in Cartoon Motion",
+            "match": {
+              "title": "Life in Cartoon Motion",
+              "artists": [
+                "MIKA"
+              ],
+              "canonicalArtist": "MIKA",
+              "mbid": "87e4c2c3-3b53-4736-8287-f7cf25915907",
+              "score": 200
+            },
+            "candidates": [
+              {
+                "title": "Life in Cartoon Motion",
+                "artists": [
+                  "MIKA"
+                ],
+                "canonicalArtist": "MIKA",
+                "mbid": "87e4c2c3-3b53-4736-8287-f7cf25915907",
+                "score": 200
+              },
+              {
+                "title": "Life in Cartoon Motion",
+                "artists": [
+                  "MIKA"
+                ],
+                "canonicalArtist": "MIKA",
+                "mbid": "b58aab8e-8be2-3138-a3d6-dcb030295722",
+                "score": 200
+              },
+              {
+                "title": "Life in Cartoon Motion",
+                "artists": [
+                  "MIKA"
+                ],
+                "canonicalArtist": "MIKA",
+                "mbid": "076c8806-da88-3e32-83b1-85484f1df0d7",
+                "score": 200
+              },
+              {
+                "title": "Life in Cartoon Motion",
+                "artists": [
+                  "MIKA"
+                ],
+                "canonicalArtist": "MIKA",
+                "mbid": "2015d482-c567-4ce8-8ff3-f5c785aecda7",
+                "score": 200
+              },
+              {
+                "title": "Life in Cartoon Motion",
+                "artists": [
+                  "MIKA"
+                ],
+                "canonicalArtist": "MIKA",
+                "mbid": "bf825236-924d-3ef0-bbfe-04e5e82e376d",
+                "score": 200
+              },
+              {
+                "title": "Life in Cartoon Motion",
+                "artists": [
+                  "MIKA"
+                ],
+                "canonicalArtist": "MIKA",
+                "mbid": "cc582f42-1478-4da5-b9b7-6a95155c5fb6",
+                "score": 200
+              },
+              {
+                "title": "Life in Cartoon Motion",
+                "artists": [
+                  "MIKA"
+                ],
+                "canonicalArtist": "MIKA",
+                "mbid": "e06ed6f2-27a4-4ed8-9f7b-776e106a8d6d",
+                "score": 200
+              },
+              {
+                "title": "Life in Cartoon Motion",
+                "artists": [
+                  "MIKA"
+                ],
+                "canonicalArtist": "MIKA",
+                "mbid": "043761bd-a248-4d66-9d88-87f4ebe04f2b",
+                "score": 200
+              },
+              {
+                "title": "Life in Cartoon Motion",
+                "artists": [
+                  "MIKA"
+                ],
+                "canonicalArtist": "MIKA",
+                "mbid": "94faddee-e9a3-4dd5-bee2-f382384aa6ab",
+                "score": 200
+              },
+              {
+                "title": "Life in Cartoon Motion",
+                "artists": [
+                  "MIKA"
+                ],
+                "canonicalArtist": "MIKA",
+                "mbid": "1c9dbd46-ab2b-4077-9b78-84db35c172ca",
+                "score": 200
+              }
+            ],
+            "error": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "15416",
+      "event_artist": "Michael Jackson",
+      "songs": [],
+      "albums": []
+    },
+    {
+      "id": "4790",
+      "event_artist": "Curtis Mayfield",
+      "songs": [
+        {
+          "input": {
+            "title": "Lilies Of The Field",
+            "performer": [
+              "The Impressions"
+            ],
+            "original_artist": null
+          },
+          "validation": {
+            "type": "recording",
+            "status": "ACCEPT_UNVERIFIED",
+            "search_level": "title_only",
+            "query": "recording:\"Lilies Of The Field\"",
+            "original_title": null,
+            "normalized_title": "Lilies of the Field",
+            "performers": [
+              "The Impressions"
+            ],
+            "match": {
+              "title": "Lilies of the Field",
+              "artists": [
+                "Clark Terry Sextet"
+              ],
+              "canonicalArtist": "Clark Terry Sextet",
+              "mbid": "61e167ef-54a6-47c7-912b-31e23fbc7043",
+              "score": 100
+            },
+            "candidates": [
+              {
+                "title": "Lilies of the Field",
+                "artists": [
+                  "Clark Terry Sextet"
+                ],
+                "canonicalArtist": "Clark Terry Sextet",
+                "mbid": "61e167ef-54a6-47c7-912b-31e23fbc7043",
+                "score": 100
+              },
+              {
+                "title": "Lilies of the Field",
+                "artists": [
+                  "Gretchen Peters"
+                ],
+                "canonicalArtist": "Gretchen Peters",
+                "mbid": "35d24e60-64a2-4b10-b2b9-e1d011c27a46",
+                "score": 100
+              },
+              {
+                "title": "Lilies of the Field",
+                "artists": [
+                  "Martin Simpson",
+                  "Jessica Ruby Simpson"
+                ],
+                "canonicalArtist": "Martin Simpson & Jessica Ruby Simpson",
+                "mbid": "db1b0e44-143a-4ab0-b4ef-d9042a856064",
+                "score": 100
+              },
+              {
+                "title": "Lilies of the Field",
+                "artists": [
+                  "Maria Forde"
+                ],
+                "canonicalArtist": "Maria Forde",
+                "mbid": "ca6aadf2-0a78-4b79-92fe-26286043ff88",
+                "score": 100
+              },
+              {
+                "title": "Lilies Of The Field",
+                "artists": [
+                  "John Michael Talbot"
+                ],
+                "canonicalArtist": "John Michael Talbot",
+                "mbid": "b2fe6fd8-7af0-43ed-9d8e-0b6ba07a6afd",
+                "score": 100
+              },
+              {
+                "title": "Lilies of the Field",
+                "artists": [
+                  "Paul Lee"
+                ],
+                "canonicalArtist": "Paul Lee",
+                "mbid": "b0d9df7a-10f8-4b3d-9820-18062f155f7b",
+                "score": 100
+              },
+              {
+                "title": "Lilies of the Field",
+                "artists": [
+                  "The Vice"
+                ],
+                "canonicalArtist": "The Vice",
+                "mbid": "a707a950-b715-4db3-9da4-f02ae4b745a0",
+                "score": 100
+              },
+              {
+                "title": "Lilies of the Field",
+                "artists": [
+                  "Alfred Newman"
+                ],
+                "canonicalArtist": "Alfred Newman",
+                "mbid": "01b76162-c078-4cf2-9668-95f79069c4d9",
+                "score": 100
+              },
+              {
+                "title": "Lilies Of The Field",
+                "artists": [
+                  "John M. Stoneham"
+                ],
+                "canonicalArtist": "John M. Stoneham",
+                "mbid": "c1ee7e4f-ea49-4bee-9070-8499ac7961e1",
+                "score": 100
+              },
+              {
+                "title": "Lilies of the Field",
+                "artists": [
+                  "游學志"
+                ],
+                "canonicalArtist": "游學志",
+                "mbid": "7e3c4ae5-1e2c-4dbc-9989-5675f708e691",
+                "score": 100
+              }
+            ],
+            "split_parts": [],
+            "error": null
+          }
+        },
+        {
+          "input": {
+            "title": "Move On Up",
+            "performer": [
+              "Curtis Mayfield"
+            ],
+            "original_artist": null
+          },
+          "validation": {
+            "type": "recording",
+            "status": "CONFIRMED",
+            "search_level": "exact",
+            "query": "recording:\"Move On Up\" AND artist:\"Curtis Mayfield\"",
+            "original_title": null,
+            "normalized_title": "Move on Up",
+            "performers": [
+              "Curtis Mayfield"
+            ],
+            "match": {
+              "title": "Move on Up",
+              "artists": [
+                "Curtis Mayfield"
+              ],
+              "canonicalArtist": "Curtis Mayfield",
+              "mbid": "fac05f19-dd86-4516-928a-fb6d1eb08c2a",
+              "score": 200
+            },
+            "candidates": [
+              {
+                "title": "Move on Up",
+                "artists": [
+                  "Curtis Mayfield"
+                ],
+                "canonicalArtist": "Curtis Mayfield",
+                "mbid": "fac05f19-dd86-4516-928a-fb6d1eb08c2a",
+                "score": 200
+              },
+              {
+                "title": "Move on Up",
+                "artists": [
+                  "Curtis Mayfield"
+                ],
+                "canonicalArtist": "Curtis Mayfield",
+                "mbid": "8863862a-b65a-4f33-b3b7-241ab4270e1b",
+                "score": 200
+              },
+              {
+                "title": "Move on Up",
+                "artists": [
+                  "Curtis Mayfield"
+                ],
+                "canonicalArtist": "Curtis Mayfield",
+                "mbid": "c4268233-c112-45bc-a3b5-5a6c04ef37cf",
+                "score": 200
+              },
+              {
+                "title": "Move On Up",
+                "artists": [
+                  "Curtis Mayfield"
+                ],
+                "canonicalArtist": "Curtis Mayfield",
+                "mbid": "279861c8-dbb3-4c48-97ea-152e7183a3fb",
+                "score": 200
+              },
+              {
+                "title": "Move On Up",
+                "artists": [
+                  "Curtis Mayfield"
+                ],
+                "canonicalArtist": "Curtis Mayfield",
+                "mbid": "1080f39c-8a4c-4023-8055-5ce83339a4ff",
+                "score": 200
+              },
+              {
+                "title": "Move on Up",
+                "artists": [
+                  "Curtis Mayfield"
+                ],
+                "canonicalArtist": "Curtis Mayfield",
+                "mbid": "9bdc8cbc-5ec7-42d6-8d38-59039d8f06d8",
+                "score": 200
+              },
+              {
+                "title": "Move On Up",
+                "artists": [
+                  "Curtis Mayfield"
+                ],
+                "canonicalArtist": "Curtis Mayfield",
+                "mbid": "eed25ea8-0353-4764-b5cd-3ba79846ebda",
+                "score": 200
+              },
+              {
+                "title": "Move on Up",
+                "artists": [
+                  "Curtis Mayfield"
+                ],
+                "canonicalArtist": "Curtis Mayfield",
+                "mbid": "a139e0cc-e9f6-4bcf-bfc3-78b14742a30a",
+                "score": 200
+              },
+              {
+                "title": "Move On Up",
+                "artists": [
+                  "Curtis Mayfield"
+                ],
+                "canonicalArtist": "Curtis Mayfield",
+                "mbid": "06aa16bf-1feb-4ed9-89f2-745feccc1a20",
+                "score": 200
+              },
+              {
+                "title": "Move on Up",
+                "artists": [
+                  "Curtis Mayfield"
+                ],
+                "canonicalArtist": "Curtis Mayfield",
+                "mbid": "b259c25f-2212-4fd2-9300-ed1be69dcc25",
+                "score": 200
+              }
+            ],
+            "split_parts": [],
+            "error": null
+          }
+        },
+        {
+          "input": {
+            "title": "Freddie's Dead, Theme From Superfly",
+            "performer": [
+              "Curtis Mayfield"
+            ],
+            "original_artist": null
+          },
+          "validation": {
+            "type": "recording",
+            "status": "CONFIRMED",
+            "search_level": "exact",
+            "query": "recording:\"Freddie's Dead, Theme From Superfly\" AND artist:\"Curtis Mayfield\"",
+            "original_title": null,
+            "normalized_title": "Freddie’s Dead (Theme From Superfly)",
+            "performers": [
+              "Curtis Mayfield"
+            ],
+            "match": {
+              "title": "Freddie’s Dead (Theme From Superfly)",
+              "artists": [
+                "Curtis Mayfield"
+              ],
+              "canonicalArtist": "Curtis Mayfield",
+              "mbid": "7c346d3f-c8b4-4666-8715-eb389f1db128",
+              "score": 200
+            },
+            "candidates": [
+              {
+                "title": "Freddie’s Dead (Theme From Superfly)",
+                "artists": [
+                  "Curtis Mayfield"
+                ],
+                "canonicalArtist": "Curtis Mayfield",
+                "mbid": "7c346d3f-c8b4-4666-8715-eb389f1db128",
+                "score": 200
+              },
+              {
+                "title": "Freddie's Dead (Theme from Superfly)",
+                "artists": [
+                  "Curtis Mayfield"
+                ],
+                "canonicalArtist": "Curtis Mayfield",
+                "mbid": "c58176e7-2309-4779-af3d-511f00e89ba7",
+                "score": 200
+              },
+              {
+                "title": "Freddie’s Dead (Theme from Superfly)",
+                "artists": [
+                  "Curtis Mayfield"
+                ],
+                "canonicalArtist": "Curtis Mayfield",
+                "mbid": "3d793ca3-1e0e-4377-9d72-aa9428e081a5",
+                "score": 200
+              },
+              {
+                "title": "Freddie’s Dead (Theme From “Superfly”)",
+                "artists": [
+                  "Curtis Mayfield"
+                ],
+                "canonicalArtist": "Curtis Mayfield",
+                "mbid": "3842d2c4-0e3b-40be-9a48-1656d6ee2e6a",
+                "score": 160
+              },
+              {
+                "title": "Freddie’s Dead (Theme From ‘Superfly’)",
+                "artists": [
+                  "Curtis Mayfield"
+                ],
+                "canonicalArtist": "Curtis Mayfield",
+                "mbid": "0d3ae091-73c4-4bb6-aa35-b887342b9bfa",
+                "score": 160
+              },
+              {
+                "title": "Freddie’s Dead (theme from “Superfly”)",
+                "artists": [
+                  "Curtis Mayfield"
+                ],
+                "canonicalArtist": "Curtis Mayfield",
+                "mbid": "544b3370-b346-483e-b3ee-781645229804",
+                "score": 160
+              },
+              {
+                "title": "Freddie’s Dead (theme from “Superfly”)",
+                "artists": [
+                  "Curtis Mayfield"
+                ],
+                "canonicalArtist": "Curtis Mayfield",
+                "mbid": "c44cb83e-ced9-4abd-b8d9-cfc9c121b240",
+                "score": 160
+              }
+            ],
+            "split_parts": [],
+            "error": null
+          }
+        }
+      ],
+      "albums": []
+    },
+    {
+      "id": "11059",
+      "event_artist": "Spice Girls",
+      "songs": [
+        {
+          "input": {
+            "title": "Goodbye",
+            "performer": [
+              "Spice Girls"
+            ],
+            "original_artist": null
+          },
+          "validation": {
+            "type": "recording",
+            "status": "RETRY_LATER",
+            "search_level": "exact",
+            "query": "recording:\"Goodbye\" AND artist:\"Spice Girls\"",
+            "original_title": null,
+            "normalized_title": null,
+            "performers": [
+              "Spice Girls"
+            ],
+            "match": null,
+            "candidates": [],
+            "split_parts": [],
+            "error": {
+              "status": 503,
+              "body": "{\"error\": \"The MusicBrainz web server is currently busy. Please try again later.\"}\n"
+            }
+          }
+        }
+      ],
+      "albums": []
+    },
+    {
+      "id": "22529",
+      "event_artist": "Beastie Boys",
+      "songs": [],
+      "albums": [
+        {
+          "input": {
+            "title": "Licensed To Ill",
+            "artist": "Beastie Boys"
+          },
+          "validation": {
+            "type": "release",
+            "status": "CONFIRMED",
+            "search_level": "exact",
+            "query": "release:\"Licensed To Ill\" AND artist:\"Beastie Boys\"",
+            "original_title": null,
+            "normalized_title": "Licensed to Ill",
+            "match": {
+              "title": "Licensed to Ill",
+              "artists": [
+                "Beastie Boys"
+              ],
+              "canonicalArtist": "Beastie Boys",
+              "mbid": "76e39d6c-4594-4bf0-a752-4557e2110454",
+              "score": 200
+            },
+            "candidates": [
+              {
+                "title": "Licensed to Ill",
+                "artists": [
+                  "Beastie Boys"
+                ],
+                "canonicalArtist": "Beastie Boys",
+                "mbid": "76e39d6c-4594-4bf0-a752-4557e2110454",
+                "score": 200
+              },
+              {
+                "title": "Licensed to Ill",
+                "artists": [
+                  "Beastie Boys"
+                ],
+                "canonicalArtist": "Beastie Boys",
+                "mbid": "6deeb15f-c25b-4d8f-8a30-1bb45cc514a2",
+                "score": 200
+              },
+              {
+                "title": "Licensed to Ill",
+                "artists": [
+                  "Beastie Boys"
+                ],
+                "canonicalArtist": "Beastie Boys",
+                "mbid": "02187f30-9ad1-40f6-9745-0c165449fb05",
+                "score": 200
+              },
+              {
+                "title": "Licensed to Ill",
+                "artists": [
+                  "Beastie Boys"
+                ],
+                "canonicalArtist": "Beastie Boys",
+                "mbid": "97681b8f-a382-457d-9615-3993771e721b",
+                "score": 200
+              },
+              {
+                "title": "Licensed to Ill",
+                "artists": [
+                  "Beastie Boys"
+                ],
+                "canonicalArtist": "Beastie Boys",
+                "mbid": "a6232dd2-2ad7-444c-b008-8936fec67ae3",
+                "score": 200
+              },
+              {
+                "title": "Licensed to Ill",
+                "artists": [
+                  "Beastie Boys"
+                ],
+                "canonicalArtist": "Beastie Boys",
+                "mbid": "3d393154-0fc9-3182-b081-79c4f30d37e4",
+                "score": 200
+              },
+              {
+                "title": "Licensed to Ill",
+                "artists": [
+                  "Beastie Boys"
+                ],
+                "canonicalArtist": "Beastie Boys",
+                "mbid": "c5578950-43d7-3eef-8faa-4c5e232db5ee",
+                "score": 200
+              },
+              {
+                "title": "Licensed to Ill",
+                "artists": [
+                  "Beastie Boys"
+                ],
+                "canonicalArtist": "Beastie Boys",
+                "mbid": "2a8aeee5-04f5-40c4-a7b0-7b812428d112",
+                "score": 200
+              },
+              {
+                "title": "Licensed to Ill",
+                "artists": [
+                  "Beastie Boys"
+                ],
+                "canonicalArtist": "Beastie Boys",
+                "mbid": "5b00950b-f814-4502-b7df-a748da928534",
+                "score": 200
+              },
+              {
+                "title": "Licensed to Ill",
+                "artists": [
+                  "Beastie Boys"
+                ],
+                "canonicalArtist": "Beastie Boys",
+                "mbid": "40bc86de-ed15-460d-9f9f-f3d7b5480366",
+                "score": 200
+              }
+            ],
+            "error": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "8572",
+      "event_artist": "AC/DC",
+      "songs": [],
+      "albums": [
+        {
+          "input": {
+            "title": "For Those About To Rock We Salute You",
+            "artist": "AC/DC"
+          },
+          "validation": {
+            "type": "release",
+            "status": "RETRY_LATER",
+            "search_level": "exact",
+            "query": "release:\"For Those About To Rock We Salute You\" AND artist:\"AC\\/DC\"",
+            "original_title": null,
+            "normalized_title": null,
+            "match": null,
+            "candidates": [],
+            "error": {
+              "status": 503,
+              "body": "{\"error\": \"The MusicBrainz web server is currently busy. Please try again later.\"}\n"
+            }
+          }
+        },
+        {
+          "input": {
+            "title": "Back In Black",
+            "artist": "AC/DC"
+          },
+          "validation": {
+            "type": "release",
+            "status": "CONFIRMED",
+            "search_level": "exact",
+            "query": "release:\"Back In Black\" AND artist:\"AC\\/DC\"",
+            "original_title": null,
+            "normalized_title": "Back in Black",
+            "match": {
+              "title": "Back in Black",
+              "artists": [
+                "AC/DC"
+              ],
+              "canonicalArtist": "AC/DC",
+              "mbid": "83ff6988-2f79-40b9-82d5-437f2a5da5f3",
+              "score": 200
+            },
+            "candidates": [
+              {
+                "title": "Back in Black",
+                "artists": [
+                  "AC/DC"
+                ],
+                "canonicalArtist": "AC/DC",
+                "mbid": "83ff6988-2f79-40b9-82d5-437f2a5da5f3",
+                "score": 200
+              },
+              {
+                "title": "Back in Black",
+                "artists": [
+                  "AC/DC"
+                ],
+                "canonicalArtist": "AC/DC",
+                "mbid": "f7c680af-5b09-3fea-be84-5e00a7da56a0",
+                "score": 200
+              },
+              {
+                "title": "Back in Black",
+                "artists": [
+                  "AC/DC"
+                ],
+                "canonicalArtist": "AC/DC",
+                "mbid": "2d7b9c23-9456-4cbd-8d13-905ec757d5e1",
+                "score": 200
+              },
+              {
+                "title": "Back in Black",
+                "artists": [
+                  "AC/DC"
+                ],
+                "canonicalArtist": "AC/DC",
+                "mbid": "bf20db7b-9c70-4c76-b2c4-a2c9f778603f",
+                "score": 200
+              },
+              {
+                "title": "Back in Black",
+                "artists": [
+                  "AC/DC"
+                ],
+                "canonicalArtist": "AC/DC",
+                "mbid": "92646054-d5b7-46db-a6b3-5c03bd8bc867",
+                "score": 200
+              },
+              {
+                "title": "Back in Black",
+                "artists": [
+                  "AC/DC"
+                ],
+                "canonicalArtist": "AC/DC",
+                "mbid": "fdabb997-b984-4097-bd3b-89fafd5e2e75",
+                "score": 200
+              },
+              {
+                "title": "Back in Black",
+                "artists": [
+                  "AC/DC"
+                ],
+                "canonicalArtist": "AC/DC",
+                "mbid": "0a70e248-874e-499f-88b6-d2ebc5660b91",
+                "score": 200
+              },
+              {
+                "title": "Back in Black",
+                "artists": [
+                  "AC/DC"
+                ],
+                "canonicalArtist": "AC/DC",
+                "mbid": "d1d196ec-bb2b-4636-81a0-b8f5c5774514",
+                "score": 200
+              },
+              {
+                "title": "Back in Black",
+                "artists": [
+                  "AC/DC"
+                ],
+                "canonicalArtist": "AC/DC",
+                "mbid": "9ec3fe51-4bf1-49ac-bf28-78076a74ed84",
+                "score": 200
+              },
+              {
+                "title": "Back in Black",
+                "artists": [
+                  "AC/DC"
+                ],
+                "canonicalArtist": "AC/DC",
+                "mbid": "983a0790-e9c5-441f-b2ca-5cb3e5b6ca79",
+                "score": 200
+              }
+            ],
+            "error": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "15911",
+      "event_artist": "The Kampuchea Concerts",
+      "songs": [],
+      "albums": []
+    },
+    {
+      "id": "17043",
+      "event_artist": "Pink Floyd",
+      "songs": [],
+      "albums": [
+        {
+          "input": {
+            "title": "The Wall",
+            "artist": "Pink Floyd"
+          },
+          "validation": {
+            "type": "release",
+            "status": "CONFIRMED",
+            "search_level": "exact",
+            "query": "release:\"The Wall\" AND artist:\"Pink Floyd\"",
+            "original_title": null,
+            "normalized_title": "The Wall",
+            "match": {
+              "title": "The Wall",
+              "artists": [
+                "Pink Floyd"
+              ],
+              "canonicalArtist": "Pink Floyd",
+              "mbid": "081823f7-573c-43e9-a25a-541ecc832706",
+              "score": 200
+            },
+            "candidates": [
+              {
+                "title": "The Wall",
+                "artists": [
+                  "Pink Floyd"
+                ],
+                "canonicalArtist": "Pink Floyd",
+                "mbid": "081823f7-573c-43e9-a25a-541ecc832706",
+                "score": 200
+              },
+              {
+                "title": "The Wall",
+                "artists": [
+                  "Pink Floyd"
+                ],
+                "canonicalArtist": "Pink Floyd",
+                "mbid": "89f7629a-5c72-3644-b192-4556aeb267ec",
+                "score": 200
+              },
+              {
+                "title": "The Wall",
+                "artists": [
+                  "Pink Floyd"
+                ],
+                "canonicalArtist": "Pink Floyd",
+                "mbid": "b35269b4-f574-4cb0-8167-627f09f8d348",
+                "score": 200
+              },
+              {
+                "title": "The Wall",
+                "artists": [
+                  "Pink Floyd"
+                ],
+                "canonicalArtist": "Pink Floyd",
+                "mbid": "4bd2dbd5-a961-335a-a618-39c26b2ee791",
+                "score": 200
+              },
+              {
+                "title": "The Wall",
+                "artists": [
+                  "Pink Floyd"
+                ],
+                "canonicalArtist": "Pink Floyd",
+                "mbid": "b778d90c-8bef-46ae-a1e0-373293eea08b",
+                "score": 200
+              },
+              {
+                "title": "The Wall",
+                "artists": [
+                  "Pink Floyd"
+                ],
+                "canonicalArtist": "Pink Floyd",
+                "mbid": "c6e42921-85a4-4429-9f01-9d145ac04a59",
+                "score": 200
+              },
+              {
+                "title": "The Wall",
+                "artists": [
+                  "Pink Floyd"
+                ],
+                "canonicalArtist": "Pink Floyd",
+                "mbid": "b70208bf-21da-49aa-a484-fc68bc3377f2",
+                "score": 200
+              },
+              {
+                "title": "The Wall",
+                "artists": [
+                  "Pink Floyd"
+                ],
+                "canonicalArtist": "Pink Floyd",
+                "mbid": "0942a54a-70a6-432e-a832-d45571542b02",
+                "score": 200
+              },
+              {
+                "title": "The Wall",
+                "artists": [
+                  "Pink Floyd"
+                ],
+                "canonicalArtist": "Pink Floyd",
+                "mbid": "569d7a83-5904-4885-9a21-85b86f17c539",
+                "score": 200
+              },
+              {
+                "title": "The Wall",
+                "artists": [
+                  "Pink Floyd"
+                ],
+                "canonicalArtist": "Pink Floyd",
+                "mbid": "b800b4d5-b6e5-4e5e-a964-6b3e6fa4aa30",
+                "score": 200
+              }
+            ],
+            "error": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "7644",
+      "event_artist": "Sex Pistols",
+      "songs": [
+        {
+          "input": {
+            "title": "God Save The Queen",
+            "performer": [
+              "Sex Pistols"
+            ],
+            "original_artist": null
+          },
+          "validation": {
+            "type": "recording",
+            "status": "CONFIRMED",
+            "search_level": "exact",
+            "query": "recording:\"God Save The Queen\" AND artist:\"Sex Pistols\"",
+            "original_title": null,
+            "normalized_title": "God Save the Queen",
+            "performers": [
+              "Sex Pistols"
+            ],
+            "match": {
+              "title": "God Save the Queen",
+              "artists": [
+                "Sex Pistols"
+              ],
+              "canonicalArtist": "Sex Pistols",
+              "mbid": "bd00684b-97ec-48eb-959c-e1b238eef9ee",
+              "score": 200
+            },
+            "candidates": [
+              {
+                "title": "God Save the Queen",
+                "artists": [
+                  "Sex Pistols"
+                ],
+                "canonicalArtist": "Sex Pistols",
+                "mbid": "bd00684b-97ec-48eb-959c-e1b238eef9ee",
+                "score": 200
+              },
+              {
+                "title": "God Save the Queen",
+                "artists": [
+                  "Sex Pistols"
+                ],
+                "canonicalArtist": "Sex Pistols",
+                "mbid": "15b5aa0d-cc1e-40f6-9615-ee6fb6b078c6",
+                "score": 200
+              },
+              {
+                "title": "God Save the Queen",
+                "artists": [
+                  "Sex Pistols"
+                ],
+                "canonicalArtist": "Sex Pistols",
+                "mbid": "d4a487ab-97b8-48a5-ba02-79f8e7489f0e",
+                "score": 200
+              },
+              {
+                "title": "God Save the Queen",
+                "artists": [
+                  "Sex Pistols"
+                ],
+                "canonicalArtist": "Sex Pistols",
+                "mbid": "97b715f2-2e51-4ded-a0bb-03197d839610",
+                "score": 200
+              },
+              {
+                "title": "God Save the Queen",
+                "artists": [
+                  "Sex Pistols"
+                ],
+                "canonicalArtist": "Sex Pistols",
+                "mbid": "3e6d091b-1d2a-4254-8e2b-b55f99428fbc",
+                "score": 200
+              },
+              {
+                "title": "God Save the Queen",
+                "artists": [
+                  "Sex Pistols"
+                ],
+                "canonicalArtist": "Sex Pistols",
+                "mbid": "7726d4ba-777b-4e1a-9343-7dceee35d9f7",
+                "score": 200
+              },
+              {
+                "title": "God Save the Queen",
+                "artists": [
+                  "Sex Pistols"
+                ],
+                "canonicalArtist": "Sex Pistols",
+                "mbid": "860a87be-1bdc-41be-977c-f5fcdf69f20b",
+                "score": 200
+              },
+              {
+                "title": "God Save the Queen",
+                "artists": [
+                  "Sex Pistols"
+                ],
+                "canonicalArtist": "Sex Pistols",
+                "mbid": "58e996af-3033-4b97-a72f-aec2757b98c1",
+                "score": 200
+              },
+              {
+                "title": "God Save the Queen",
+                "artists": [
+                  "Sex Pistols"
+                ],
+                "canonicalArtist": "Sex Pistols",
+                "mbid": "33866568-54ea-4a64-b562-9a6d17d86864",
+                "score": 200
+              },
+              {
+                "title": "God Save the Queen",
+                "artists": [
+                  "Sex Pistols"
+                ],
+                "canonicalArtist": "Sex Pistols",
+                "mbid": "eb2616c0-1d63-483c-8596-2275648d2a23",
+                "score": 200
+              }
+            ],
+            "split_parts": [],
+            "error": null
+          }
+        }
+      ],
+      "albums": []
+    },
+    {
+      "id": "6732",
+      "event_artist": "George Harrison",
+      "songs": [
+        {
+          "input": {
+            "title": "My Sweet Lord",
+            "performer": [
+              "George Harrison"
+            ],
+            "original_artist": null
+          },
+          "validation": {
+            "type": "recording",
+            "status": "CONFIRMED",
+            "search_level": "exact",
+            "query": "recording:\"My Sweet Lord\" AND artist:\"George Harrison\"",
+            "original_title": null,
+            "normalized_title": "My Sweet Lord",
+            "performers": [
+              "George Harrison"
+            ],
+            "match": {
+              "title": "My Sweet Lord",
+              "artists": [
+                "George Harrison"
+              ],
+              "canonicalArtist": "George Harrison",
+              "mbid": "70770adb-6748-4e71-b4d8-dc3a22bb59d9",
+              "score": 200
+            },
+            "candidates": [
+              {
+                "title": "My Sweet Lord",
+                "artists": [
+                  "George Harrison"
+                ],
+                "canonicalArtist": "George Harrison",
+                "mbid": "70770adb-6748-4e71-b4d8-dc3a22bb59d9",
+                "score": 200
+              },
+              {
+                "title": "My Sweet Lord",
+                "artists": [
+                  "George Harrison"
+                ],
+                "canonicalArtist": "George Harrison",
+                "mbid": "2aa9f456-5017-4665-b5c2-7265625aab0e",
+                "score": 200
+              },
+              {
+                "title": "My Sweet Lord",
+                "artists": [
+                  "George Harrison"
+                ],
+                "canonicalArtist": "George Harrison",
+                "mbid": "b6852474-9f61-4580-8f2a-d26c2d956148",
+                "score": 200
+              },
+              {
+                "title": "My Sweet Lord",
+                "artists": [
+                  "George Harrison"
+                ],
+                "canonicalArtist": "George Harrison",
+                "mbid": "21dc99e3-adc6-498d-afb7-22044e9747be",
+                "score": 200
+              },
+              {
+                "title": "My Sweet Lord",
+                "artists": [
+                  "George Harrison"
+                ],
+                "canonicalArtist": "George Harrison",
+                "mbid": "5b3214c1-1323-4f94-b9d6-713357aefe23",
+                "score": 200
+              },
+              {
+                "title": "My Sweet Lord",
+                "artists": [
+                  "George Harrison"
+                ],
+                "canonicalArtist": "George Harrison",
+                "mbid": "14c87c06-2779-4ef9-95d1-cfda263020f7",
+                "score": 200
+              },
+              {
+                "title": "My Sweet Lord",
+                "artists": [
+                  "George Harrison"
+                ],
+                "canonicalArtist": "George Harrison",
+                "mbid": "d44ff6bb-d2ad-4cf9-a739-36fbf5a4f85a",
+                "score": 200
+              },
+              {
+                "title": "My Sweet Lord",
+                "artists": [
+                  "George Harrison"
+                ],
+                "canonicalArtist": "George Harrison",
+                "mbid": "2be989bb-6cec-4219-9ffe-2b59293a2465",
+                "score": 200
+              },
+              {
+                "title": "My Sweet Lord",
+                "artists": [
+                  "George Harrison"
+                ],
+                "canonicalArtist": "George Harrison",
+                "mbid": "fc6cdd5a-1cb3-49e4-999e-5be2edc4b943",
+                "score": 200
+              },
+              {
+                "title": "My Sweet Lord",
+                "artists": [
+                  "George Harrison"
+                ],
+                "canonicalArtist": "George Harrison",
+                "mbid": "6d915eb7-2775-453c-9849-9b0027bb97a4",
+                "score": 200
+              }
+            ],
+            "split_parts": [],
+            "error": null
+          }
+        }
+      ],
+      "albums": []
+    },
+    {
+      "id": "6405",
+      "event_artist": "Led Zeppelin",
+      "songs": [],
+      "albums": []
+    },
+    {
+      "id": "6238",
+      "event_artist": "The Beatles",
+      "songs": [],
+      "albums": []
+    },
+    {
+      "id": "6085",
+      "event_artist": "Jimi Hendrix",
+      "songs": [
+        {
+          "input": {
+            "title": "Purple Haze",
+            "performer": [
+              "Jimi Hendrix"
+            ],
+            "original_artist": null
+          },
+          "validation": {
+            "type": "recording",
+            "status": "CONFIRMED",
+            "search_level": "exact",
+            "query": "recording:\"Purple Haze\" AND artist:\"Jimi Hendrix\"",
+            "original_title": null,
+            "normalized_title": "Purple Haze",
+            "performers": [
+              "Jimi Hendrix"
+            ],
+            "match": {
+              "title": "Purple Haze",
+              "artists": [
+                "Jimi Hendrix"
+              ],
+              "canonicalArtist": "Jimi Hendrix",
+              "mbid": "c18b564c-b7f5-44ab-8355-88512372b8fc",
+              "score": 200
+            },
+            "candidates": [
+              {
+                "title": "Purple Haze",
+                "artists": [
+                  "Jimi Hendrix"
+                ],
+                "canonicalArtist": "Jimi Hendrix",
+                "mbid": "c18b564c-b7f5-44ab-8355-88512372b8fc",
+                "score": 200
+              },
+              {
+                "title": "Purple Haze",
+                "artists": [
+                  "Jimi Hendrix"
+                ],
+                "canonicalArtist": "Jimi Hendrix",
+                "mbid": "3823fbbd-0483-4131-8e3c-81315f21f301",
+                "score": 200
+              },
+              {
+                "title": "Purple Haze",
+                "artists": [
+                  "Jimi Hendrix"
+                ],
+                "canonicalArtist": "Jimi Hendrix",
+                "mbid": "03c77a0b-864c-4d1c-88cb-2c39c9e14d45",
+                "score": 200
+              },
+              {
+                "title": "Purple Haze",
+                "artists": [
+                  "Jimi Hendrix"
+                ],
+                "canonicalArtist": "Jimi Hendrix",
+                "mbid": "d981b7d0-0cb9-40cd-9e53-fca592cd8147",
+                "score": 200
+              },
+              {
+                "title": "Purple Haze",
+                "artists": [
+                  "Jimi Hendrix"
+                ],
+                "canonicalArtist": "Jimi Hendrix",
+                "mbid": "0000e151-8c39-4cd7-8acd-a9dc442f3c5b",
+                "score": 200
+              },
+              {
+                "title": "Purple Haze",
+                "artists": [
+                  "Jimi Hendrix"
+                ],
+                "canonicalArtist": "Jimi Hendrix",
+                "mbid": "3f81e297-0cf0-4937-b92c-496a03929fdd",
+                "score": 200
+              },
+              {
+                "title": "Purple Haze",
+                "artists": [
+                  "Jimi Hendrix"
+                ],
+                "canonicalArtist": "Jimi Hendrix",
+                "mbid": "e1d484cb-5b6f-4bc0-8da2-654d9b30ea8d",
+                "score": 200
+              },
+              {
+                "title": "Purple Haze",
+                "artists": [
+                  "Jimi Hendrix"
+                ],
+                "canonicalArtist": "Jimi Hendrix",
+                "mbid": "34270160-7cf9-42fe-8e09-6ba1f4602ce9",
+                "score": 200
+              },
+              {
+                "title": "Purple Haze",
+                "artists": [
+                  "Jimi Hendrix"
+                ],
+                "canonicalArtist": "Jimi Hendrix",
+                "mbid": "3f07846e-fe75-4382-a447-b7fdfba3cfe3",
+                "score": 200
+              },
+              {
+                "title": "Purple Haze",
+                "artists": [
+                  "Jimi Hendrix"
+                ],
+                "canonicalArtist": "Jimi Hendrix",
+                "mbid": "a3b62963-2f75-4551-975d-65a6ddbe69d0",
+                "score": 200
+              }
+            ],
+            "split_parts": [],
+            "error": null
+          }
+        }
+      ],
+      "albums": []
+    },
+    {
+      "id": "6084",
+      "event_artist": "John Lennon",
+      "songs": [],
+      "albums": []
+    },
+    {
+      "id": "5927",
+      "event_artist": "Paul McCartney",
+      "songs": [],
+      "albums": []
+    },
+    {
+      "id": "5778",
+      "event_artist": "The Rolling Stones",
+      "songs": [],
+      "albums": []
+    },
+    {
+      "id": "5777",
+      "event_artist": "The Beatles",
+      "songs": [
+        {
+          "input": {
+            "title": "I Feel Fine",
+            "performer": [
+              "The Beatles"
+            ],
+            "original_artist": null
+          },
+          "validation": {
+            "type": "recording",
+            "status": "CONFIRMED",
+            "search_level": "exact",
+            "query": "recording:\"I Feel Fine\" AND artist:\"The Beatles\"",
+            "original_title": null,
+            "normalized_title": "I Feel Fine",
+            "performers": [
+              "The Beatles"
+            ],
+            "match": {
+              "title": "I Feel Fine",
+              "artists": [
+                "The Beatles"
+              ],
+              "canonicalArtist": "The Beatles",
+              "mbid": "e5c5abd3-5a1e-4481-9553-9a235304e1a7",
+              "score": 200
+            },
+            "candidates": [
+              {
+                "title": "I Feel Fine",
+                "artists": [
+                  "The Beatles"
+                ],
+                "canonicalArtist": "The Beatles",
+                "mbid": "e5c5abd3-5a1e-4481-9553-9a235304e1a7",
+                "score": 200
+              },
+              {
+                "title": "I Feel Fine",
+                "artists": [
+                  "The Beatles"
+                ],
+                "canonicalArtist": "The Beatles",
+                "mbid": "094a1877-dd4f-4507-a536-edb60a41b2b1",
+                "score": 200
+              },
+              {
+                "title": "I Feel Fine",
+                "artists": [
+                  "The Beatles"
+                ],
+                "canonicalArtist": "The Beatles",
+                "mbid": "d6ee5a24-c897-40ab-86d4-8e1bc563d220",
+                "score": 200
+              },
+              {
+                "title": "I Feel Fine",
+                "artists": [
+                  "The Beatles"
+                ],
+                "canonicalArtist": "The Beatles",
+                "mbid": "78fb337a-ad2d-4605-ba75-c7b5ba2c0095",
+                "score": 200
+              },
+              {
+                "title": "I Feel Fine",
+                "artists": [
+                  "The Beatles"
+                ],
+                "canonicalArtist": "The Beatles",
+                "mbid": "47b60b42-bf0e-4e5b-8466-3aecccbcb61c",
+                "score": 200
+              },
+              {
+                "title": "I Feel Fine",
+                "artists": [
+                  "The Beatles"
+                ],
+                "canonicalArtist": "The Beatles",
+                "mbid": "5846c9e6-25df-4869-b36d-4dc2e79075a2",
+                "score": 200
+              },
+              {
+                "title": "I Feel Fine",
+                "artists": [
+                  "The Beatles"
+                ],
+                "canonicalArtist": "The Beatles",
+                "mbid": "d7df7b54-7641-425e-83e6-2bcb8566da9a",
+                "score": 200
+              },
+              {
+                "title": "I Feel Fine",
+                "artists": [
+                  "The Beatles"
+                ],
+                "canonicalArtist": "The Beatles",
+                "mbid": "0818195a-4bda-4c08-9277-d12b01948c29",
+                "score": 200
+              },
+              {
+                "title": "I Feel Fine",
+                "artists": [
+                  "The Beatles"
+                ],
+                "canonicalArtist": "The Beatles",
+                "mbid": "39b31086-dc84-4bfc-b536-f93b69dbdb4d",
+                "score": 200
+              },
+              {
+                "title": "I Feel Fine",
+                "artists": [
+                  "The Beatles"
+                ],
+                "canonicalArtist": "The Beatles",
+                "mbid": "1fde2cf7-93bf-4958-86ce-e6e0060d1c6d",
+                "score": 200
+              }
+            ],
+            "split_parts": [],
+            "error": null
+          }
+        }
+      ],
+      "albums": []
+    },
+    {
+      "id": "17044",
+      "event_artist": "The Beatles",
+      "songs": [
+        {
+          "input": {
+            "title": "I Want to Hold Your Hand",
+            "performer": [
+              "The Beatles"
+            ],
+            "original_artist": null
+          },
+          "validation": {
+            "type": "recording",
+            "status": "CONFIRMED",
+            "search_level": "exact",
+            "query": "recording:\"I Want to Hold Your Hand\" AND artist:\"The Beatles\"",
+            "original_title": null,
+            "normalized_title": "I Want to Hold Your Hand",
+            "performers": [
+              "The Beatles"
+            ],
+            "match": {
+              "title": "I Want to Hold Your Hand",
+              "artists": [
+                "The Beatles"
+              ],
+              "canonicalArtist": "The Beatles",
+              "mbid": "2b756f36-b2e2-4f12-9316-a364ba927be0",
+              "score": 200
+            },
+            "candidates": [
+              {
+                "title": "I Want to Hold Your Hand",
+                "artists": [
+                  "The Beatles"
+                ],
+                "canonicalArtist": "The Beatles",
+                "mbid": "2b756f36-b2e2-4f12-9316-a364ba927be0",
+                "score": 200
+              },
+              {
+                "title": "I Want to Hold Your Hand",
+                "artists": [
+                  "The Beatles"
+                ],
+                "canonicalArtist": "The Beatles",
+                "mbid": "5fb06ed9-6717-4ec5-9e06-43d6cda7de0a",
+                "score": 200
+              },
+              {
+                "title": "I Want to Hold Your Hand",
+                "artists": [
+                  "The Beatles"
+                ],
+                "canonicalArtist": "The Beatles",
+                "mbid": "cce09739-5df7-47f1-ae7d-e87800ad3101",
+                "score": 200
+              },
+              {
+                "title": "I Want to Hold Your Hand",
+                "artists": [
+                  "The Beatles"
+                ],
+                "canonicalArtist": "The Beatles",
+                "mbid": "7db8645b-3887-46db-b5a5-a676f0bd92aa",
+                "score": 200
+              },
+              {
+                "title": "I Want To Hold Your Hand",
+                "artists": [
+                  "The Beatles"
+                ],
+                "canonicalArtist": "The Beatles",
+                "mbid": "7216ca1b-05c0-4f95-a816-fe149581c857",
+                "score": 200
+              },
+              {
+                "title": "I Want to Hold Your Hand",
+                "artists": [
+                  "The Beatles"
+                ],
+                "canonicalArtist": "The Beatles",
+                "mbid": "4b7a48f9-6ed1-4f85-af11-c4caae060c08",
+                "score": 200
+              },
+              {
+                "title": "I Want to Hold Your Hand",
+                "artists": [
+                  "The Beatles"
+                ],
+                "canonicalArtist": "The Beatles",
+                "mbid": "6ecf25b4-41d4-4ffd-a7c1-9a39371e68b5",
+                "score": 200
+              },
+              {
+                "title": "I Want To Hold Your Hand",
+                "artists": [
+                  "The Beatles"
+                ],
+                "canonicalArtist": "The Beatles",
+                "mbid": "acc3d4c9-bc6b-4443-b050-3353726bb234",
+                "score": 200
+              },
+              {
+                "title": "I Want To Hold Your Hand",
+                "artists": [
+                  "The Beatles"
+                ],
+                "canonicalArtist": "The Beatles",
+                "mbid": "3c4febdb-e308-4fa9-b0b8-bc969aa7c16a",
+                "score": 200
+              },
+              {
+                "title": "I Want to Hold Your Hand",
+                "artists": [
+                  "The Beatles"
+                ],
+                "canonicalArtist": "The Beatles",
+                "mbid": "fbfbce9f-3469-4d6b-bdf6-3cde78d0f890",
+                "score": 200
+              }
+            ],
+            "split_parts": [],
+            "error": null
+          }
+        },
+        {
+          "input": {
+            "title": "I Saw Her Standing There",
+            "performer": [
+              "The Beatles"
+            ],
+            "original_artist": null
+          },
+          "validation": {
+            "type": "recording",
+            "status": "CONFIRMED",
+            "search_level": "exact",
+            "query": "recording:\"I Saw Her Standing There\" AND artist:\"The Beatles\"",
+            "original_title": null,
+            "normalized_title": "I Saw Her Standing There",
+            "performers": [
+              "The Beatles"
+            ],
+            "match": {
+              "title": "I Saw Her Standing There",
+              "artists": [
+                "The Beatles"
+              ],
+              "canonicalArtist": "The Beatles",
+              "mbid": "90184b82-d114-4e14-97b4-a63f5ed22dd5",
+              "score": 200
+            },
+            "candidates": [
+              {
+                "title": "I Saw Her Standing There",
+                "artists": [
+                  "The Beatles"
+                ],
+                "canonicalArtist": "The Beatles",
+                "mbid": "90184b82-d114-4e14-97b4-a63f5ed22dd5",
+                "score": 200
+              },
+              {
+                "title": "I Saw Her Standing There",
+                "artists": [
+                  "The Beatles"
+                ],
+                "canonicalArtist": "The Beatles",
+                "mbid": "bc907237-9f4f-4cde-a419-c054fcde1e19",
+                "score": 200
+              },
+              {
+                "title": "I Saw Her Standing There",
+                "artists": [
+                  "The Beatles"
+                ],
+                "canonicalArtist": "The Beatles",
+                "mbid": "5823c7fb-8910-4c9d-86af-c32ed788060d",
+                "score": 200
+              },
+              {
+                "title": "I Saw Her Standing There",
+                "artists": [
+                  "The Beatles"
+                ],
+                "canonicalArtist": "The Beatles",
+                "mbid": "a38efae5-7792-4022-a994-cf25cabccbea",
+                "score": 200
+              },
+              {
+                "title": "I Saw Her Standing There",
+                "artists": [
+                  "The Beatles"
+                ],
+                "canonicalArtist": "The Beatles",
+                "mbid": "9b22a5c4-6a63-448e-8bd4-8fdce7751132",
+                "score": 200
+              },
+              {
+                "title": "I Saw Her Standing There",
+                "artists": [
+                  "The Beatles"
+                ],
+                "canonicalArtist": "The Beatles",
+                "mbid": "d611eb98-6a2b-46d2-adac-b80f9cbfdd2e",
+                "score": 200
+              },
+              {
+                "title": "I Saw Her Standing There",
+                "artists": [
+                  "The Beatles"
+                ],
+                "canonicalArtist": "The Beatles",
+                "mbid": "9b13ad0b-7fc9-4a59-9398-ac72208ea219",
+                "score": 200
+              },
+              {
+                "title": "I Saw Her Standing There",
+                "artists": [
+                  "The Beatles"
+                ],
+                "canonicalArtist": "The Beatles",
+                "mbid": "48844105-efb8-4826-80b2-56efbe736c82",
+                "score": 200
+              },
+              {
+                "title": "I Saw Her Standing There",
+                "artists": [
+                  "The Beatles"
+                ],
+                "canonicalArtist": "The Beatles",
+                "mbid": "b55a9ffd-a426-44c4-b1ca-517874f37a2a",
+                "score": 200
+              },
+              {
+                "title": "I Saw Her Standing There",
+                "artists": [
+                  "The Beatles"
+                ],
+                "canonicalArtist": "The Beatles",
+                "mbid": "7be46bce-e5b4-4272-83f1-a47a5d368420",
+                "score": 200
+              }
+            ],
+            "split_parts": [],
+            "error": null
+          }
+        },
+        {
+          "input": {
+            "title": "This Boy",
+            "performer": [
+              "The Beatles"
+            ],
+            "original_artist": null
+          },
+          "validation": {
+            "type": "recording",
+            "status": "CONFIRMED",
+            "search_level": "exact",
+            "query": "recording:\"This Boy\" AND artist:\"The Beatles\"",
+            "original_title": null,
+            "normalized_title": "This Boy",
+            "performers": [
+              "The Beatles"
+            ],
+            "match": {
+              "title": "This Boy",
+              "artists": [
+                "The Beatles"
+              ],
+              "canonicalArtist": "The Beatles",
+              "mbid": "e20b742a-ce8b-4acb-83dd-83e61a07aec9",
+              "score": 200
+            },
+            "candidates": [
+              {
+                "title": "This Boy",
+                "artists": [
+                  "The Beatles"
+                ],
+                "canonicalArtist": "The Beatles",
+                "mbid": "e20b742a-ce8b-4acb-83dd-83e61a07aec9",
+                "score": 200
+              },
+              {
+                "title": "This Boy",
+                "artists": [
+                  "The Beatles"
+                ],
+                "canonicalArtist": "The Beatles",
+                "mbid": "fb995fd7-1d48-4ba6-8bd4-09f9e1d9d5db",
+                "score": 200
+              },
+              {
+                "title": "This Boy",
+                "artists": [
+                  "The Beatles"
+                ],
+                "canonicalArtist": "The Beatles",
+                "mbid": "55f3f504-d5ed-4e29-8abf-a7318ba03f82",
+                "score": 200
+              },
+              {
+                "title": "This Boy",
+                "artists": [
+                  "The Beatles"
+                ],
+                "canonicalArtist": "The Beatles",
+                "mbid": "1929cde4-d610-4bd6-9e2e-445af28326d2",
+                "score": 200
+              },
+              {
+                "title": "This Boy",
+                "artists": [
+                  "The Beatles"
+                ],
+                "canonicalArtist": "The Beatles",
+                "mbid": "d8fe7de0-2961-4e00-98ef-64829a4a4cc1",
+                "score": 200
+              },
+              {
+                "title": "This Boy",
+                "artists": [
+                  "The Beatles"
+                ],
+                "canonicalArtist": "The Beatles",
+                "mbid": "748cf4f1-5f9d-453e-a26a-451c4548ff7b",
+                "score": 200
+              },
+              {
+                "title": "This Boy",
+                "artists": [
+                  "The Beatles"
+                ],
+                "canonicalArtist": "The Beatles",
+                "mbid": "e3ed3683-a95a-491f-b1e3-4b373b192ede",
+                "score": 200
+              },
+              {
+                "title": "This Boy",
+                "artists": [
+                  "The Beatles"
+                ],
+                "canonicalArtist": "The Beatles",
+                "mbid": "8b41e131-58ad-45aa-b998-61a6561f981c",
+                "score": 200
+              },
+              {
+                "title": "This Boy",
+                "artists": [
+                  "The Beatles"
+                ],
+                "canonicalArtist": "The Beatles",
+                "mbid": "9067e4ab-f579-4bf9-b318-3720c70cd5bc",
+                "score": 200
+              },
+              {
+                "title": "This Boy",
+                "artists": [
+                  "The Beatles"
+                ],
+                "canonicalArtist": "The Beatles",
+                "mbid": "e91eb88f-3ec2-466b-a07c-b7251cdaf3ef",
+                "score": 200
+              }
+            ],
+            "split_parts": [],
+            "error": null
+          }
+        }
+      ],
+      "albums": []
+    },
+    {
+      "id": "5655",
+      "event_artist": "Stevie Wonder",
+      "songs": [],
+      "albums": []
+    },
+    {
+      "id": "23012",
+      "event_artist": "Jade Thirlwall",
+      "songs": [],
+      "albums": []
+    },
+    {
+      "id": "19277",
+      "event_artist": "Andy Biersack",
+      "songs": [],
+      "albums": []
+    },
+    {
+      "id": "14084",
+      "event_artist": "Daughtry",
+      "songs": [],
+      "albums": [
+        {
+          "input": {
+            "title": "Daughtry",
+            "artist": "Daughtry"
+          },
+          "validation": {
+            "type": "release",
+            "status": "CONFIRMED",
+            "search_level": "exact",
+            "query": "release:\"Daughtry\" AND artist:\"Daughtry\"",
+            "original_title": null,
+            "normalized_title": "Daughtry",
+            "match": {
+              "title": "Daughtry",
+              "artists": [
+                "Daughtry"
+              ],
+              "canonicalArtist": "Daughtry",
+              "mbid": "59f3c45f-0cfc-4b56-a04c-9479970992c6",
+              "score": 200
+            },
+            "candidates": [
+              {
+                "title": "Daughtry",
+                "artists": [
+                  "Daughtry"
+                ],
+                "canonicalArtist": "Daughtry",
+                "mbid": "59f3c45f-0cfc-4b56-a04c-9479970992c6",
+                "score": 200
+              },
+              {
+                "title": "Daughtry",
+                "artists": [
+                  "Daughtry"
+                ],
+                "canonicalArtist": "Daughtry",
+                "mbid": "f9be3a1b-268a-31bf-9e4d-33384f6f3d74",
+                "score": 200
+              },
+              {
+                "title": "Daughtry",
+                "artists": [
+                  "Daughtry"
+                ],
+                "canonicalArtist": "Daughtry",
+                "mbid": "75e51cd8-de15-4365-b641-873e9d62dfd8",
+                "score": 200
+              },
+              {
+                "title": "Daughtry",
+                "artists": [
+                  "Daughtry"
+                ],
+                "canonicalArtist": "Daughtry",
+                "mbid": "080a8940-dc1a-49f2-b295-d0c15de3b066",
+                "score": 200
+              },
+              {
+                "title": "Daughtry",
+                "artists": [
+                  "Daughtry"
+                ],
+                "canonicalArtist": "Daughtry",
+                "mbid": "7f70f4d4-2291-4989-b7c7-6463cc8cde22",
+                "score": 200
+              },
+              {
+                "title": "Daughtry",
+                "artists": [
+                  "Daughtry"
+                ],
+                "canonicalArtist": "Daughtry",
+                "mbid": "2f2878e6-30bf-4297-bbbc-3db852a28c2f",
+                "score": 200
+              },
+              {
+                "title": "Daughtry",
+                "artists": [
+                  "Daughtry"
+                ],
+                "canonicalArtist": "Daughtry",
+                "mbid": "dd8a4b0d-24cc-4845-9983-2f3995d06406",
+                "score": 200
+              },
+              {
+                "title": "Daughtry",
+                "artists": [
+                  "Daughtry"
+                ],
+                "canonicalArtist": "Daughtry",
+                "mbid": "cc48ec8e-8976-4c31-a7ee-f658d7c986b0",
+                "score": 200
+              },
+              {
+                "title": "Daughtry",
+                "artists": [
+                  "Daughtry"
+                ],
+                "canonicalArtist": "Daughtry",
+                "mbid": "87f1b4b9-00be-46d8-9fe7-1a5a076f5307",
+                "score": 200
+              },
+              {
+                "title": "Daughtry",
+                "artists": [
+                  "Daughtry"
+                ],
+                "canonicalArtist": "Daughtry",
+                "mbid": "c9133f8e-b3dd-472f-852b-05a4d55fb7d6",
+                "score": 200
+              }
+            ],
+            "error": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "14666",
+      "event_artist": "Jared Joseph Leto",
+      "songs": [],
+      "albums": [
+        {
+          "input": {
+            "title": "America",
+            "artist": "30 Seconds to Mars"
+          },
+          "validation": {
+            "type": "release",
+            "status": "REVIEW",
+            "search_level": "loose",
+            "query": "release:America AND artist:\"30 Seconds to Mars\"",
+            "original_title": null,
+            "normalized_title": null,
+            "match": null,
+            "candidates": [],
+            "error": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "22659",
+      "event_artist": "Caleb Southern",
+      "songs": [],
+      "albums": []
+    },
+    {
+      "id": "19276",
+      "event_artist": "Jay Farrar",
+      "songs": [],
+      "albums": []
+    },
+    {
+      "id": "2450",
+      "event_artist": "Lars Ulrich",
+      "songs": [],
+      "albums": []
+    },
+    {
+      "id": "22504",
+      "event_artist": "James Kottak",
+      "songs": [],
+      "albums": []
+    },
+    {
+      "id": "15418",
+      "event_artist": "Henning Schmitz",
+      "songs": [
+        {
+          "input": {
+            "title": "Computer Love / The Model",
+            "performer": [
+              "Kraftwerk"
+            ],
+            "original_artist": null
+          },
+          "validation": {
+            "type": "recording",
+            "status": "RETRY_LATER",
+            "search_level": "title_only",
+            "query": "recording:\"Computer Love \\/ The Model\"",
+            "original_title": null,
+            "normalized_title": null,
+            "performers": [
+              "Kraftwerk"
+            ],
+            "match": null,
+            "candidates": [],
+            "split_parts": [],
+            "error": {
+              "status": 503,
+              "body": "{\"error\": \"The MusicBrainz web server is currently busy. Please try again later.\"}\n"
+            }
+          }
+        }
+      ],
+      "albums": [
+        {
+          "input": {
+            "title": "Autobahn",
+            "artist": "Kraftwerk"
+          },
+          "validation": {
+            "type": "release",
+            "status": "CONFIRMED",
+            "search_level": "exact",
+            "query": "release:\"Autobahn\" AND artist:\"Kraftwerk\"",
+            "original_title": null,
+            "normalized_title": "Autobahn",
+            "match": {
+              "title": "Autobahn",
+              "artists": [
+                "Kraftwerk"
+              ],
+              "canonicalArtist": "Kraftwerk",
+              "mbid": "3591d22e-fdc5-309a-91d3-7bbafe086d6c",
+              "score": 200
+            },
+            "candidates": [
+              {
+                "title": "Autobahn",
+                "artists": [
+                  "Kraftwerk"
+                ],
+                "canonicalArtist": "Kraftwerk",
+                "mbid": "3591d22e-fdc5-309a-91d3-7bbafe086d6c",
+                "score": 200
+              },
+              {
+                "title": "Autobahn",
+                "artists": [
+                  "Kraftwerk"
+                ],
+                "canonicalArtist": "Kraftwerk",
+                "mbid": "a34e7f1c-f1a4-440d-8bd8-66bbdfd9f735",
+                "score": 200
+              },
+              {
+                "title": "Autobahn",
+                "artists": [
+                  "Kraftwerk"
+                ],
+                "canonicalArtist": "Kraftwerk",
+                "mbid": "8cc98515-1ffc-3d30-99b5-054056d1c295",
+                "score": 200
+              },
+              {
+                "title": "Autobahn",
+                "artists": [
+                  "Kraftwerk"
+                ],
+                "canonicalArtist": "Kraftwerk",
+                "mbid": "9b207eb3-5067-3e41-baa5-b5458abe25d0",
+                "score": 200
+              },
+              {
+                "title": "Autobahn",
+                "artists": [
+                  "Kraftwerk"
+                ],
+                "canonicalArtist": "Kraftwerk",
+                "mbid": "f31bf32e-d1de-4784-8d46-f5c9e9d579f3",
+                "score": 200
+              },
+              {
+                "title": "Autobahn",
+                "artists": [
+                  "Kraftwerk"
+                ],
+                "canonicalArtist": "Kraftwerk",
+                "mbid": "f35ba717-697b-4d4e-8330-6a579db44973",
+                "score": 200
+              },
+              {
+                "title": "Autobahn",
+                "artists": [
+                  "Kraftwerk"
+                ],
+                "canonicalArtist": "Kraftwerk",
+                "mbid": "6510f336-b8f4-300d-b34b-e8984df7bb15",
+                "score": 200
+              },
+              {
+                "title": "Autobahn",
+                "artists": [
+                  "Kraftwerk"
+                ],
+                "canonicalArtist": "Kraftwerk",
+                "mbid": "b2f71bb9-35d1-393f-a80d-af40f762c040",
+                "score": 200
+              },
+              {
+                "title": "Autobahn",
+                "artists": [
+                  "Kraftwerk"
+                ],
+                "canonicalArtist": "Kraftwerk",
+                "mbid": "ea19db93-def6-4b53-88d4-5cd6a6735249",
+                "score": 200
+              },
+              {
+                "title": "Autobahn",
+                "artists": [
+                  "Kraftwerk"
+                ],
+                "canonicalArtist": "Kraftwerk",
+                "mbid": "e6178717-826a-433c-a572-5f5f71c90bdd",
+                "score": 200
+              }
+            ],
+            "error": null
+          }
+        },
+        {
+          "input": {
+            "title": "Trans-Europe Express",
+            "artist": "Kraftwerk"
+          },
+          "validation": {
+            "type": "release",
+            "status": "CONFIRMED",
+            "search_level": "exact",
+            "query": "release:\"Trans\\-Europe Express\" AND artist:\"Kraftwerk\"",
+            "original_title": null,
+            "normalized_title": "Trans-Europe Express",
+            "match": {
+              "title": "Trans-Europe Express",
+              "artists": [
+                "Kraftwerk"
+              ],
+              "canonicalArtist": "Kraftwerk",
+              "mbid": "03055f40-ed52-320a-8de7-015eddefe156",
+              "score": 200
+            },
+            "candidates": [
+              {
+                "title": "Trans-Europe Express",
+                "artists": [
+                  "Kraftwerk"
+                ],
+                "canonicalArtist": "Kraftwerk",
+                "mbid": "03055f40-ed52-320a-8de7-015eddefe156",
+                "score": 200
+              },
+              {
+                "title": "Trans-Europe Express",
+                "artists": [
+                  "Kraftwerk"
+                ],
+                "canonicalArtist": "Kraftwerk",
+                "mbid": "edcee184-23cb-435e-8806-8b91d5ac3689",
+                "score": 200
+              },
+              {
+                "title": "Trans-Europe Express",
+                "artists": [
+                  "Kraftwerk"
+                ],
+                "canonicalArtist": "Kraftwerk",
+                "mbid": "a739c314-e351-3868-ab36-2abec20b98c8",
+                "score": 200
+              },
+              {
+                "title": "Trans-Europe Express",
+                "artists": [
+                  "Kraftwerk"
+                ],
+                "canonicalArtist": "Kraftwerk",
+                "mbid": "3185c6ec-25cc-37f6-a928-73de7e54f36c",
+                "score": 200
+              },
+              {
+                "title": "Trans-Europe Express",
+                "artists": [
+                  "Kraftwerk"
+                ],
+                "canonicalArtist": "Kraftwerk",
+                "mbid": "cd5f0e3d-e8e2-4d11-aed9-669e5819a9cc",
+                "score": 200
+              },
+              {
+                "title": "Trans-Europe Express",
+                "artists": [
+                  "Kraftwerk"
+                ],
+                "canonicalArtist": "Kraftwerk",
+                "mbid": "7c3d00b1-d021-3e13-8456-d9cf5d34589e",
+                "score": 200
+              },
+              {
+                "title": "Trans-Europe Express",
+                "artists": [
+                  "Kraftwerk"
+                ],
+                "canonicalArtist": "Kraftwerk",
+                "mbid": "c60b47f1-fa8e-4571-9785-7212f9249287",
+                "score": 200
+              },
+              {
+                "title": "Trans-Europe Express",
+                "artists": [
+                  "Kraftwerk"
+                ],
+                "canonicalArtist": "Kraftwerk",
+                "mbid": "8ab9ad54-6fe5-3566-b606-2557bf0c6a2f",
+                "score": 200
+              },
+              {
+                "title": "Trans Europe Express",
+                "artists": [
+                  "Kraftwerk"
+                ],
+                "canonicalArtist": "Kraftwerk",
+                "mbid": "8cc90cc5-3c36-4f09-9ee1-05f0b7ff1c46",
+                "score": 100
+              },
+              {
+                "title": "Trans Europe Express",
+                "artists": [
+                  "Kraftwerk"
+                ],
+                "canonicalArtist": "Kraftwerk",
+                "mbid": "8327a929-e283-4307-8219-50a9166ef335",
+                "score": 100
+              }
+            ],
+            "error": null
+          }
+        },
+        {
+          "input": {
+            "title": "The Man-Machine",
+            "artist": "Kraftwerk"
+          },
+          "validation": {
+            "type": "release",
+            "status": "CONFIRMED",
+            "search_level": "exact",
+            "query": "release:\"The Man\\-Machine\" AND artist:\"Kraftwerk\"",
+            "original_title": null,
+            "normalized_title": "The Man-Machine",
+            "match": {
+              "title": "The Man-Machine",
+              "artists": [
+                "Kraftwerk"
+              ],
+              "canonicalArtist": "Kraftwerk",
+              "mbid": "7cd01d23-e9a3-4e5f-919d-549d91fd834b",
+              "score": 200
+            },
+            "candidates": [
+              {
+                "title": "The Man-Machine",
+                "artists": [
+                  "Kraftwerk"
+                ],
+                "canonicalArtist": "Kraftwerk",
+                "mbid": "7cd01d23-e9a3-4e5f-919d-549d91fd834b",
+                "score": 200
+              },
+              {
+                "title": "The Man·Machine",
+                "artists": [
+                  "Kraftwerk"
+                ],
+                "canonicalArtist": "Kraftwerk",
+                "mbid": "8cb01654-34b5-409c-9217-33e1782bd433",
+                "score": 100
+              },
+              {
+                "title": "The Man·Machine",
+                "artists": [
+                  "Kraftwerk"
+                ],
+                "canonicalArtist": "Kraftwerk",
+                "mbid": "c3969377-3f8a-4a58-8638-63070aefbd8a",
+                "score": 100
+              },
+              {
+                "title": "The Man·Machine",
+                "artists": [
+                  "Kraftwerk"
+                ],
+                "canonicalArtist": "Kraftwerk",
+                "mbid": "081a744e-ad3c-3127-927d-6e7ed3ac0423",
+                "score": 100
+              },
+              {
+                "title": "The Man·Machine",
+                "artists": [
+                  "Kraftwerk"
+                ],
+                "canonicalArtist": "Kraftwerk",
+                "mbid": "ade9bd6d-2ce5-44bf-b281-8e5ac39e0309",
+                "score": 100
+              },
+              {
+                "title": "The Man·Machine",
+                "artists": [
+                  "Kraftwerk"
+                ],
+                "canonicalArtist": "Kraftwerk",
+                "mbid": "2812703f-83d6-39f4-9178-faae835a679f",
+                "score": 100
+              },
+              {
+                "title": "The Man·Machine",
+                "artists": [
+                  "Kraftwerk"
+                ],
+                "canonicalArtist": "Kraftwerk",
+                "mbid": "e75a9754-8447-3214-9067-4a0e9d654f4a",
+                "score": 100
+              },
+              {
+                "title": "The Man·Machine",
+                "artists": [
+                  "Kraftwerk"
+                ],
+                "canonicalArtist": "Kraftwerk",
+                "mbid": "ddbb0014-83e7-3ab5-afc3-946b79205f23",
+                "score": 100
+              },
+              {
+                "title": "The Man·Machine",
+                "artists": [
+                  "Kraftwerk"
+                ],
+                "canonicalArtist": "Kraftwerk",
+                "mbid": "1c4c50e6-1dd8-3024-8de2-222c6f2932f1",
+                "score": 100
+              },
+              {
+                "title": "The Man·Machine",
+                "artists": [
+                  "Kraftwerk"
+                ],
+                "canonicalArtist": "Kraftwerk",
+                "mbid": "67bbc10a-8c11-486c-8c73-1bbbfc1f68e0",
+                "score": 100
+              }
+            ],
+            "error": null
+          }
+        },
+        {
+          "input": {
+            "title": "Computer World",
+            "artist": "Kraftwerk"
+          },
+          "validation": {
+            "type": "release",
+            "status": "RETRY_LATER",
+            "search_level": "exact",
+            "query": "release:\"Computer World\" AND artist:\"Kraftwerk\"",
+            "original_title": null,
+            "normalized_title": null,
+            "match": null,
+            "candidates": [],
+            "error": {
+              "status": 503,
+              "body": "{\"error\": \"The MusicBrainz web server is currently busy. Please try again later.\"}\n"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "22949",
+      "event_artist": "Steve Witherington",
+      "songs": [
+        {
+          "input": {
+            "title": "How Long",
+            "performer": [
+              "Ace"
+            ],
+            "original_artist": null
+          },
+          "validation": {
+            "type": "recording",
+            "status": "CONFIRMED",
+            "search_level": "exact",
+            "query": "recording:\"How Long\" AND artist:\"Ace\"",
+            "original_title": null,
+            "normalized_title": "How Long",
+            "performers": [
+              "Ace"
+            ],
+            "match": {
+              "title": "How Long",
+              "artists": [
+                "Ace"
+              ],
+              "canonicalArtist": "Ace",
+              "mbid": "1effcc36-2125-46c1-b50c-d20e0c6830ec",
+              "score": 200
+            },
+            "candidates": [
+              {
+                "title": "How Long",
+                "artists": [
+                  "Ace"
+                ],
+                "canonicalArtist": "Ace",
+                "mbid": "1effcc36-2125-46c1-b50c-d20e0c6830ec",
+                "score": 200
+              },
+              {
+                "title": "How Long",
+                "artists": [
+                  "Ace"
+                ],
+                "canonicalArtist": "Ace",
+                "mbid": "557668a8-1f12-477b-bf36-938a24a7b4fa",
+                "score": 200
+              },
+              {
+                "title": "How Long",
+                "artists": [
+                  "Ace"
+                ],
+                "canonicalArtist": "Ace",
+                "mbid": "c7e641e3-c26a-4583-9eb6-6afe3c556fd9",
+                "score": 200
+              },
+              {
+                "title": "How Long",
+                "artists": [
+                  "Ace"
+                ],
+                "canonicalArtist": "Ace",
+                "mbid": "028dfdec-74ec-4b86-abe9-9e947f07814b",
+                "score": 200
+              },
+              {
+                "title": "How Long",
+                "artists": [
+                  "Ace"
+                ],
+                "canonicalArtist": "Ace",
+                "mbid": "cd69032d-97b8-4d28-b1dc-6d555864f6c4",
+                "score": 200
+              },
+              {
+                "title": "How Long",
+                "artists": [
+                  "Ace"
+                ],
+                "canonicalArtist": "Ace",
+                "mbid": "72b0e9be-61d8-40af-8583-19eae246874a",
+                "score": 200
+              },
+              {
+                "title": "How Long",
+                "artists": [
+                  "Ace"
+                ],
+                "canonicalArtist": "Ace",
+                "mbid": "d827b3b8-f39c-45f4-92f1-e83b9223ac38",
+                "score": 200
+              },
+              {
+                "title": "How Long",
+                "artists": [
+                  "Ace"
+                ],
+                "canonicalArtist": "Ace",
+                "mbid": "02697a37-0f21-49a7-a634-6c36eb031204",
+                "score": 200
+              },
+              {
+                "title": "How Long",
+                "artists": [
+                  "Ace"
+                ],
+                "canonicalArtist": "Ace",
+                "mbid": "d927b3e9-7be2-47e0-a760-a5d9ca63db04",
+                "score": 200
+              },
+              {
+                "title": "How Long",
+                "artists": [
+                  "Ace"
+                ],
+                "canonicalArtist": "Ace",
+                "mbid": "b766ee44-9c5c-44fc-b8b0-9c66e19f6e6b",
+                "score": 200
+              }
+            ],
+            "split_parts": [],
+            "error": null
+          }
+        }
+      ],
+      "albums": []
+    },
+    {
+      "id": "20234",
+      "event_artist": "Fleming Williams",
+      "songs": [
+        {
+          "input": {
+            "title": "Rock The Boat",
+            "performer": [
+              "The Hues Corporation"
+            ],
+            "original_artist": null
+          },
+          "validation": {
+            "type": "recording",
+            "status": "CONFIRMED",
+            "search_level": "exact",
+            "query": "recording:\"Rock The Boat\" AND artist:\"The Hues Corporation\"",
+            "original_title": null,
+            "normalized_title": "Rock the Boat",
+            "performers": [
+              "The Hues Corporation"
+            ],
+            "match": {
+              "title": "Rock the Boat",
+              "artists": [
+                "The Hues Corporation"
+              ],
+              "canonicalArtist": "The Hues Corporation",
+              "mbid": "871ed74a-5380-4cbb-a0e3-13a48ba7ce27",
+              "score": 200
+            },
+            "candidates": [
+              {
+                "title": "Rock the Boat",
+                "artists": [
+                  "The Hues Corporation"
+                ],
+                "canonicalArtist": "The Hues Corporation",
+                "mbid": "871ed74a-5380-4cbb-a0e3-13a48ba7ce27",
+                "score": 200
+              },
+              {
+                "title": "Rock the Boat",
+                "artists": [
+                  "The Hues Corporation"
+                ],
+                "canonicalArtist": "The Hues Corporation",
+                "mbid": "96b5872d-f7ec-4142-a226-6bff98b5167e",
+                "score": 200
+              },
+              {
+                "title": "Rock The Boat",
+                "artists": [
+                  "The Hues Corporation"
+                ],
+                "canonicalArtist": "The Hues Corporation",
+                "mbid": "9bd393ad-1175-4645-926c-74e65196cf99",
+                "score": 200
+              },
+              {
+                "title": "Rock the Boat",
+                "artists": [
+                  "The Hues Corporation"
+                ],
+                "canonicalArtist": "The Hues Corporation",
+                "mbid": "0189b987-e05f-4c03-a691-b60f9420ea6f",
+                "score": 200
+              },
+              {
+                "title": "Rock The Boat",
+                "artists": [
+                  "The Hues Corporation"
+                ],
+                "canonicalArtist": "The Hues Corporation",
+                "mbid": "df3c6262-8868-4638-b632-fea1e39942db",
+                "score": 200
+              },
+              {
+                "title": "Rock the Boat",
+                "artists": [
+                  "The Hues Corporation"
+                ],
+                "canonicalArtist": "The Hues Corporation",
+                "mbid": "f6a8e196-1b1a-436f-b92c-b30c6547913d",
+                "score": 200
+              },
+              {
+                "title": "Rock the Boat",
+                "artists": [
+                  "The Hues Corporation"
+                ],
+                "canonicalArtist": "The Hues Corporation",
+                "mbid": "2439b06e-6940-43bb-85e5-d34a9f264743",
+                "score": 200
+              },
+              {
+                "title": "Rock the Boat",
+                "artists": [
+                  "The Hues Corporation"
+                ],
+                "canonicalArtist": "The Hues Corporation",
+                "mbid": "e07e3b33-02e5-4c4c-ab08-735e48d09c27",
+                "score": 200
+              },
+              {
+                "title": "Rock the Boat",
+                "artists": [
+                  "The Hues Corporation"
+                ],
+                "canonicalArtist": "The Hues Corporation",
+                "mbid": "5cdf7b0c-04dc-4ec5-b285-073e0a019f26",
+                "score": 200
+              },
+              {
+                "title": "Rock the Boat",
+                "artists": [
+                  "The Hues Corporation"
+                ],
+                "canonicalArtist": "The Hues Corporation",
+                "mbid": "58d7d1c7-48c9-4657-8490-bd5bc0fd1d1c",
+                "score": 200
+              }
+            ],
+            "split_parts": [],
+            "error": null
+          }
+        }
+      ],
+      "albums": []
+    },
+    {
+      "id": "520",
+      "event_artist": "Phil Spector",
+      "songs": [
+        {
+          "input": {
+            "title": "To Know Him Is To Love Him",
+            "performer": [
+              "Teddy Bears"
+            ],
+            "original_artist": null
+          },
+          "validation": {
+            "type": "recording",
+            "status": "CONFIRMED",
+            "search_level": "exact",
+            "query": "recording:\"To Know Him Is To Love Him\" AND artist:\"Teddy Bears\"",
+            "original_title": null,
+            "normalized_title": "To Know Him Is to Love Him",
+            "performers": [
+              "The Teddy Bears"
+            ],
+            "match": {
+              "title": "To Know Him Is to Love Him",
+              "artists": [
+                "The Teddy Bears"
+              ],
+              "canonicalArtist": "The Teddy Bears",
+              "mbid": "dc500fda-b691-4c09-8ee5-ee487809f4bc",
+              "score": 200
+            },
+            "candidates": [
+              {
+                "title": "To Know Him Is to Love Him",
+                "artists": [
+                  "The Teddy Bears"
+                ],
+                "canonicalArtist": "The Teddy Bears",
+                "mbid": "dc500fda-b691-4c09-8ee5-ee487809f4bc",
+                "score": 200
+              },
+              {
+                "title": "To Know Him, Is To Love Him",
+                "artists": [
+                  "The Teddy Bears"
+                ],
+                "canonicalArtist": "The Teddy Bears",
+                "mbid": "569cc5a7-6efa-4082-b0e1-2058b788105c",
+                "score": 200
+              },
+              {
+                "title": "To Know Him Is to Love Him",
+                "artists": [
+                  "The Teddy Bears"
+                ],
+                "canonicalArtist": "The Teddy Bears",
+                "mbid": "7a5968c5-e6a1-48e5-a6d3-52f346b849e3",
+                "score": 200
+              },
+              {
+                "title": "To Know Him Is to Love Him",
+                "artists": [
+                  "The Teddy Bears"
+                ],
+                "canonicalArtist": "The Teddy Bears",
+                "mbid": "27106042-e533-4f0d-8bb7-1d2e7a653ec3",
+                "score": 200
+              },
+              {
+                "title": "To Know Him is To Love Him",
+                "artists": [
+                  "The Teddy Bears"
+                ],
+                "canonicalArtist": "The Teddy Bears",
+                "mbid": "45265a29-af47-4c19-a4e9-2b5a19cd5cf7",
+                "score": 200
+              },
+              {
+                "title": "To Know Him Is to Love Him",
+                "artists": [
+                  "The Teddy Bears"
+                ],
+                "canonicalArtist": "The Teddy Bears",
+                "mbid": "3a742d01-bd71-4c9f-8973-597b07f05287",
+                "score": 200
+              },
+              {
+                "title": "To Know Him Is to Love Him",
+                "artists": [
+                  "The Teddy Bears"
+                ],
+                "canonicalArtist": "The Teddy Bears",
+                "mbid": "dc37bb34-29bb-45ce-9d49-0a824a44b65d",
+                "score": 200
+              },
+              {
+                "title": "To Know Him Is to Love Him",
+                "artists": [
+                  "The Teddy Bears"
+                ],
+                "canonicalArtist": "The Teddy Bears",
+                "mbid": "060cb576-f1ad-4f27-8fe8-4f1fa6e8bcd0",
+                "score": 200
+              },
+              {
+                "title": "To Know Him Is to Love Him",
+                "artists": [
+                  "The Teddy Bears"
+                ],
+                "canonicalArtist": "The Teddy Bears",
+                "mbid": "bfb008f0-9ae0-415a-a2bb-647c7af1e0d9",
+                "score": 200
+              },
+              {
+                "title": "To Know Him Is to Love Him",
+                "artists": [
+                  "The Teddy Bears"
+                ],
+                "canonicalArtist": "The Teddy Bears",
+                "mbid": "a02e2a5c-c258-4c50-8803-1aa56e07dd20",
+                "score": 200
+              }
+            ],
+            "split_parts": [],
+            "error": null
+          }
+        },
+        {
+          "input": {
+            "title": "Spanish Harlem",
+            "performer": [
+              "Ben E King"
+            ],
+            "original_artist": null
+          },
+          "validation": {
+            "type": "recording",
+            "status": "CONFIRMED",
+            "search_level": "exact",
+            "query": "recording:\"Spanish Harlem\" AND artist:\"Ben E King\"",
+            "original_title": null,
+            "normalized_title": "Spanish Harlem",
+            "performers": [
+              "Ben E. King"
+            ],
+            "match": {
+              "title": "Spanish Harlem",
+              "artists": [
+                "Ben E. King"
+              ],
+              "canonicalArtist": "Ben E. King",
+              "mbid": "cf141f0a-4bcf-4775-93d2-c10271b8b37f",
+              "score": 200
+            },
+            "candidates": [
+              {
+                "title": "Spanish Harlem",
+                "artists": [
+                  "Ben E. King"
+                ],
+                "canonicalArtist": "Ben E. King",
+                "mbid": "cf141f0a-4bcf-4775-93d2-c10271b8b37f",
+                "score": 200
+              },
+              {
+                "title": "Spanish Harlem",
+                "artists": [
+                  "Ben E. King"
+                ],
+                "canonicalArtist": "Ben E. King",
+                "mbid": "dea181ef-99fd-4a5c-b9c9-d83c6d0c59eb",
+                "score": 200
+              },
+              {
+                "title": "Spanish Harlem",
+                "artists": [
+                  "Ben E. King"
+                ],
+                "canonicalArtist": "Ben E. King",
+                "mbid": "3bc9bd2c-0f6d-4ad4-9b81-19de7fe0b8b4",
+                "score": 200
+              },
+              {
+                "title": "Spanish Harlem",
+                "artists": [
+                  "Ben E. King"
+                ],
+                "canonicalArtist": "Ben E. King",
+                "mbid": "96645996-9458-4c44-b15a-a1efb0cee163",
+                "score": 200
+              },
+              {
+                "title": "Spanish Harlem",
+                "artists": [
+                  "Ben E. King"
+                ],
+                "canonicalArtist": "Ben E. King",
+                "mbid": "1bee47ef-be07-4150-80e9-b14256626e5e",
+                "score": 200
+              },
+              {
+                "title": "Spanish Harlem",
+                "artists": [
+                  "Ben E. King"
+                ],
+                "canonicalArtist": "Ben E. King",
+                "mbid": "e90de9b1-5d35-4c35-aee2-14236aa4253e",
+                "score": 200
+              },
+              {
+                "title": "Spanish Harlem",
+                "artists": [
+                  "Ben E. King"
+                ],
+                "canonicalArtist": "Ben E. King",
+                "mbid": "a19cd238-d24a-4b14-be6f-6b4a0915c590",
+                "score": 200
+              },
+              {
+                "title": "Spanish Harlem",
+                "artists": [
+                  "Ben E. King"
+                ],
+                "canonicalArtist": "Ben E. King",
+                "mbid": "f5a85c6d-c284-4302-8d96-c579aea2f384",
+                "score": 200
+              },
+              {
+                "title": "Spanish Harlem",
+                "artists": [
+                  "Ben E. King"
+                ],
+                "canonicalArtist": "Ben E. King",
+                "mbid": "4fb20416-4e21-49a1-b103-b11452a054da",
+                "score": 200
+              },
+              {
+                "title": "Spanish Harlem",
+                "artists": [
+                  "Ben E. King"
+                ],
+                "canonicalArtist": "Ben E. King",
+                "mbid": "eb606f85-1923-4d09-80fe-f932b0cf4ec4",
+                "score": 200
+              }
+            ],
+            "split_parts": [],
+            "error": null
+          }
+        },
+        {
+          "input": {
+            "title": "Da Doo Ron Ron",
+            "performer": [
+              "The Crystals"
+            ],
+            "original_artist": null
+          },
+          "validation": {
+            "type": "recording",
+            "status": "CONFIRMED",
+            "search_level": "exact",
+            "query": "recording:\"Da Doo Ron Ron\" AND artist:\"The Crystals\"",
+            "original_title": null,
+            "normalized_title": "Da Doo Ron Ron",
+            "performers": [
+              "The Crystals"
+            ],
+            "match": {
+              "title": "Da Doo Ron Ron",
+              "artists": [
+                "The Crystals"
+              ],
+              "canonicalArtist": "The Crystals",
+              "mbid": "c6a3f11c-1931-41bd-ae47-a297e149d195",
+              "score": 200
+            },
+            "candidates": [
+              {
+                "title": "Da Doo Ron Ron",
+                "artists": [
+                  "The Crystals"
+                ],
+                "canonicalArtist": "The Crystals",
+                "mbid": "c6a3f11c-1931-41bd-ae47-a297e149d195",
+                "score": 200
+              },
+              {
+                "title": "Da Doo Ron Ron",
+                "artists": [
+                  "The Crystals"
+                ],
+                "canonicalArtist": "The Crystals",
+                "mbid": "c4406c36-52ed-4bcc-8cd9-bbbab221c53b",
+                "score": 200
+              },
+              {
+                "title": "Da Doo Ron Ron",
+                "artists": [
+                  "The Crystals"
+                ],
+                "canonicalArtist": "The Crystals",
+                "mbid": "f9742a0e-0511-4e36-9a15-5cefc62c54e5",
+                "score": 200
+              },
+              {
+                "title": "Da Doo Ron Ron",
+                "artists": [
+                  "The Crystals"
+                ],
+                "canonicalArtist": "The Crystals",
+                "mbid": "e783f91e-7071-40ab-848d-b9e502cb1f86",
+                "score": 200
+              },
+              {
+                "title": "Da Doo Ron Ron",
+                "artists": [
+                  "The Crystals"
+                ],
+                "canonicalArtist": "The Crystals",
+                "mbid": "b9c23534-a655-4df8-a261-9b50881ddfc2",
+                "score": 200
+              },
+              {
+                "title": "Da Doo Ron Ron",
+                "artists": [
+                  "The Crystals"
+                ],
+                "canonicalArtist": "The Crystals",
+                "mbid": "8738ed0a-db51-4898-a237-3eaf2e11c1bd",
+                "score": 200
+              },
+              {
+                "title": "Da Doo Ron Ron",
+                "artists": [
+                  "The Crystals"
+                ],
+                "canonicalArtist": "The Crystals",
+                "mbid": "2d530cd2-b682-4c4b-8fad-769aa1c59068",
+                "score": 200
+              },
+              {
+                "title": "Da Doo Ron Ron",
+                "artists": [
+                  "The Crystals"
+                ],
+                "canonicalArtist": "The Crystals",
+                "mbid": "ef38c561-c334-493d-a1c6-b85c92ec5a01",
+                "score": 200
+              },
+              {
+                "title": "Da Doo Ron Ron",
+                "artists": [
+                  "The Crystals"
+                ],
+                "canonicalArtist": "The Crystals",
+                "mbid": "d5907901-875f-4bbe-bb2c-3bfedf6bf8ce",
+                "score": 200
+              },
+              {
+                "title": "Da Doo Ron Ron",
+                "artists": [
+                  "The Crystals"
+                ],
+                "canonicalArtist": "The Crystals",
+                "mbid": "b9408a0f-0a46-4e04-866d-4324304cbec3",
+                "score": 200
+              }
+            ],
+            "split_parts": [],
+            "error": null
+          }
+        },
+        {
+          "input": {
+            "title": "Baby I Love You",
+            "performer": [
+              "The Ronettes"
+            ],
+            "original_artist": null
+          },
+          "validation": {
+            "type": "recording",
+            "status": "CONFIRMED",
+            "search_level": "exact",
+            "query": "recording:\"Baby I Love You\" AND artist:\"The Ronettes\"",
+            "original_title": null,
+            "normalized_title": "Baby I Love You",
+            "performers": [
+              "The Ronettes"
+            ],
+            "match": {
+              "title": "Baby I Love You",
+              "artists": [
+                "The Ronettes"
+              ],
+              "canonicalArtist": "The Ronettes",
+              "mbid": "784a3c3b-cc69-4e01-996a-b850631558f8",
+              "score": 200
+            },
+            "candidates": [
+              {
+                "title": "Baby I Love You",
+                "artists": [
+                  "The Ronettes"
+                ],
+                "canonicalArtist": "The Ronettes",
+                "mbid": "784a3c3b-cc69-4e01-996a-b850631558f8",
+                "score": 200
+              },
+              {
+                "title": "Baby, I Love You",
+                "artists": [
+                  "The Ronettes"
+                ],
+                "canonicalArtist": "The Ronettes",
+                "mbid": "5df2c3c5-e053-4b46-8893-991776c769f5",
+                "score": 200
+              },
+              {
+                "title": "Baby I Love You",
+                "artists": [
+                  "The Ronettes"
+                ],
+                "canonicalArtist": "The Ronettes",
+                "mbid": "dd3e5876-9949-4b42-9cca-01fef6f06f66",
+                "score": 200
+              },
+              {
+                "title": "Baby, I Love You",
+                "artists": [
+                  "The Ronettes"
+                ],
+                "canonicalArtist": "The Ronettes",
+                "mbid": "f6d8b7fb-5952-4ded-b318-32b38c8a3177",
+                "score": 200
+              },
+              {
+                "title": "Baby I Love You",
+                "artists": [
+                  "The Ronettes"
+                ],
+                "canonicalArtist": "The Ronettes",
+                "mbid": "c974757a-0ba1-4383-9255-823323e2eb78",
+                "score": 200
+              },
+              {
+                "title": "Baby I Love You",
+                "artists": [
+                  "The Ronettes"
+                ],
+                "canonicalArtist": "The Ronettes",
+                "mbid": "ceb8d555-638f-45c5-b232-4abf340a5f3a",
+                "score": 200
+              },
+              {
+                "title": "Baby, I Love You",
+                "artists": [
+                  "The Ronettes"
+                ],
+                "canonicalArtist": "The Ronettes",
+                "mbid": "606c48bc-afa9-4a97-bb15-d202e0d93a9e",
+                "score": 200
+              },
+              {
+                "title": "Baby, I Love You",
+                "artists": [
+                  "The Ronettes"
+                ],
+                "canonicalArtist": "The Ronettes",
+                "mbid": "33963063-9a08-4d1c-a83b-faf08ee29fd2",
+                "score": 200
+              },
+              {
+                "title": "Baby, I Love You",
+                "artists": [
+                  "The Ronettes"
+                ],
+                "canonicalArtist": "The Ronettes",
+                "mbid": "bfcffdbc-2ef9-4e4a-8ed2-8116d6bf19a4",
+                "score": 200
+              },
+              {
+                "title": "Baby, I Love You",
+                "artists": [
+                  "The Ronettes"
+                ],
+                "canonicalArtist": "The Ronettes",
+                "mbid": "eedd018d-1479-499b-ae03-cc292f0c59ff",
+                "score": 200
+              }
+            ],
+            "split_parts": [],
+            "error": null
+          }
+        },
+        {
+          "input": {
+            "title": "You've Lost That Lovin' Feeling",
+            "performer": [
+              "Righteous Brothers"
+            ],
+            "original_artist": null
+          },
+          "validation": {
+            "type": "recording",
+            "status": "CONFIRMED",
+            "search_level": "exact",
+            "query": "recording:\"You've Lost That Lovin' Feeling\" AND artist:\"Righteous Brothers\"",
+            "original_title": null,
+            "normalized_title": "You've Lost That Lovin' Feeling",
+            "performers": [
+              "The Righteous Brothers"
+            ],
+            "match": {
+              "title": "You've Lost That Lovin' Feeling",
+              "artists": [
+                "The Righteous Brothers"
+              ],
+              "canonicalArtist": "The Righteous Brothers",
+              "mbid": "0d904da5-56e2-4c9f-9bae-f662e5478fd1",
+              "score": 200
+            },
+            "candidates": [
+              {
+                "title": "You've Lost That Lovin' Feeling",
+                "artists": [
+                  "The Righteous Brothers"
+                ],
+                "canonicalArtist": "The Righteous Brothers",
+                "mbid": "0d904da5-56e2-4c9f-9bae-f662e5478fd1",
+                "score": 200
+              },
+              {
+                "title": "You’ve Lost That Lovin’ Feeling",
+                "artists": [
+                  "The Righteous Brothers"
+                ],
+                "canonicalArtist": "The Righteous Brothers",
+                "mbid": "6fa8feec-a953-4155-a681-77d82b52b844",
+                "score": 200
+              },
+              {
+                "title": "You've Lost That Lovin' Feeling",
+                "artists": [
+                  "The Righteous Brothers"
+                ],
+                "canonicalArtist": "The Righteous Brothers",
+                "mbid": "58e9d299-cbf6-4a6b-900f-6c76d7bf2e5a",
+                "score": 200
+              },
+              {
+                "title": "You’ve Lost That Lovin’ Feeling",
+                "artists": [
+                  "The Righteous Brothers"
+                ],
+                "canonicalArtist": "The Righteous Brothers",
+                "mbid": "5d5d41d1-db49-47d4-8430-353053bd88be",
+                "score": 200
+              },
+              {
+                "title": "You’ve Lost That Lovin’ Feeling",
+                "artists": [
+                  "The Righteous Brothers"
+                ],
+                "canonicalArtist": "The Righteous Brothers",
+                "mbid": "33e990c6-e81c-4df6-ba53-e97dc36d4b93",
+                "score": 200
+              },
+              {
+                "title": "You’ve Lost That Lovin’ Feeling",
+                "artists": [
+                  "The Righteous Brothers"
+                ],
+                "canonicalArtist": "The Righteous Brothers",
+                "mbid": "a3ffa297-84f7-47c5-82d2-d0eea34383e4",
+                "score": 200
+              },
+              {
+                "title": "You’ve Lost That Lovin’ Feeling",
+                "artists": [
+                  "The Righteous Brothers"
+                ],
+                "canonicalArtist": "The Righteous Brothers",
+                "mbid": "14f822fc-fb54-4d1c-8215-bf402337b8f8",
+                "score": 200
+              },
+              {
+                "title": "You’ve Lost That Lovin’ Feeling",
+                "artists": [
+                  "The Righteous Brothers"
+                ],
+                "canonicalArtist": "The Righteous Brothers",
+                "mbid": "49d217e6-ef55-48d7-af36-6e5f449af49a",
+                "score": 200
+              },
+              {
+                "title": "You’ve Lost That Lovin’ Feeling",
+                "artists": [
+                  "The Righteous Brothers"
+                ],
+                "canonicalArtist": "The Righteous Brothers",
+                "mbid": "607b30a8-1aef-4c5f-a258-b0ad41443de0",
+                "score": 200
+              },
+              {
+                "title": "You’ve Lost That Lovin’ Feeling",
+                "artists": [
+                  "The Righteous Brothers"
+                ],
+                "canonicalArtist": "The Righteous Brothers",
+                "mbid": "ec504ab7-13a5-4707-bc31-63912e49d23a",
+                "score": 200
+              }
+            ],
+            "split_parts": [],
+            "error": null
+          }
+        },
+        {
+          "input": {
+            "title": "River Deep, Mountain High",
+            "performer": [
+              "Ike and Tina Turner"
+            ],
+            "original_artist": null
+          },
+          "validation": {
+            "type": "recording",
+            "status": "ACCEPT_UNVERIFIED",
+            "search_level": "title_only",
+            "query": "recording:\"River Deep, Mountain High\"",
+            "original_title": null,
+            "normalized_title": "River Deep, Mountain High",
+            "performers": [
+              "Ike and Tina Turner"
+            ],
+            "match": {
+              "title": "River Deep, Mountain High",
+              "artists": [
+                "The Animals"
+              ],
+              "canonicalArtist": "The Animals",
+              "mbid": "cd10d5dd-7ce7-484a-bb22-d267452885f8",
+              "score": 100
+            },
+            "candidates": [
+              {
+                "title": "River Deep, Mountain High",
+                "artists": [
+                  "The Animals"
+                ],
+                "canonicalArtist": "The Animals",
+                "mbid": "cd10d5dd-7ce7-484a-bb22-d267452885f8",
+                "score": 100
+              },
+              {
+                "title": "River Deep Mountain High",
+                "artists": [
+                  "Eric Burdon & The Animals"
+                ],
+                "canonicalArtist": "Eric Burdon & The Animals",
+                "mbid": "88fecc1f-8e6a-4b6b-98ad-b70075e2c58d",
+                "score": 100
+              },
+              {
+                "title": "River Deep, Mountain High",
+                "artists": [
+                  "Those Peabodys"
+                ],
+                "canonicalArtist": "Those Peabodys",
+                "mbid": "d42495fa-204c-4086-a261-a3071b46c1b6",
+                "score": 100
+              },
+              {
+                "title": "River Deep Mountain High",
+                "artists": [
+                  "Eric Burdon",
+                  "Brian Auger"
+                ],
+                "canonicalArtist": "Eric Burdon Brian Auger Band",
+                "mbid": "236e8c5c-5ca0-4ad1-a9f5-e7592d5f6da9",
+                "score": 100
+              },
+              {
+                "title": "River Deep, Mountain High",
+                "artists": [
+                  "Eric Burdon & The Animals"
+                ],
+                "canonicalArtist": "Eric Burdon & The Animals",
+                "mbid": "24618ef1-4d2e-48fe-9496-600220ba1a2e",
+                "score": 100
+              },
+              {
+                "title": "River Deep, Mountain High",
+                "artists": [
+                  "Eric Burdon & The Animals"
+                ],
+                "canonicalArtist": "Eric Burdon & The Animals",
+                "mbid": "21ec9431-5eb8-4a90-a7b3-3b3fb4972eba",
+                "score": 100
+              },
+              {
+                "title": "River Deep Mountain High",
+                "artists": [
+                  "Annie Lennox"
+                ],
+                "canonicalArtist": "Annie Lennox",
+                "mbid": "57f73241-7fa1-4795-8255-02022648fd33",
+                "score": 100
+              },
+              {
+                "title": "River Deep, Mountain High",
+                "artists": [
+                  "Harry Nilsson"
+                ],
+                "canonicalArtist": "Harry Nilsson",
+                "mbid": "c1a5b7f8-fcb0-41bf-96c4-867ca3d76000",
+                "score": 100
+              },
+              {
+                "title": "River Deep Mountain High",
+                "artists": [
+                  "La Verge d'Or",
+                  "Lassie"
+                ],
+                "canonicalArtist": "La Verge d'Or feat. Lassie",
+                "mbid": "7dfb0457-870d-44c2-8e98-de668024fcf9",
+                "score": 100
+              },
+              {
+                "title": "River Deep Mountain High",
+                "artists": [
+                  "Carol Jiani"
+                ],
+                "canonicalArtist": "Carol Jiani",
+                "mbid": "f65d1dc1-c582-481a-81f0-e712ee211311",
+                "score": 100
+              }
+            ],
+            "split_parts": [],
+            "error": null
+          }
+        }
+      ],
+      "albums": []
+    },
+    {
+      "id": "22632",
+      "event_artist": "Ken Howard",
+      "songs": [
+        {
+          "input": {
+            "title": "Have I the Right?",
+            "performer": [
+              "The Honeycombs"
+            ],
+            "original_artist": null
+          },
+          "validation": {
+            "type": "recording",
+            "status": "CONFIRMED",
+            "search_level": "exact",
+            "query": "recording:\"Have I the Right\\?\" AND artist:\"The Honeycombs\"",
+            "original_title": null,
+            "normalized_title": "Have I the Right",
+            "performers": [
+              "The Honeycombs"
+            ],
+            "match": {
+              "title": "Have I the Right",
+              "artists": [
+                "The Honeycombs"
+              ],
+              "canonicalArtist": "The Honeycombs",
+              "mbid": "9a9a72d6-dfb8-4c5c-b650-c0174fc435b4",
+              "score": 200
+            },
+            "candidates": [
+              {
+                "title": "Have I the Right",
+                "artists": [
+                  "The Honeycombs"
+                ],
+                "canonicalArtist": "The Honeycombs",
+                "mbid": "9a9a72d6-dfb8-4c5c-b650-c0174fc435b4",
+                "score": 200
+              },
+              {
+                "title": "Have I the Right",
+                "artists": [
+                  "The Honeycombs"
+                ],
+                "canonicalArtist": "The Honeycombs",
+                "mbid": "589666cc-7113-4b2c-a7d5-6c7d71fee391",
+                "score": 200
+              },
+              {
+                "title": "Have I the Right?",
+                "artists": [
+                  "The Honeycombs"
+                ],
+                "canonicalArtist": "The Honeycombs",
+                "mbid": "9ca793a4-fa6d-4515-bcc3-13e1bdd3bb3b",
+                "score": 200
+              },
+              {
+                "title": "Have I the Right",
+                "artists": [
+                  "The Honeycombs"
+                ],
+                "canonicalArtist": "The Honeycombs",
+                "mbid": "4690d370-d640-459b-9872-b2212211d933",
+                "score": 200
+              },
+              {
+                "title": "Have I The Right",
+                "artists": [
+                  "The Honeycombs"
+                ],
+                "canonicalArtist": "The Honeycombs",
+                "mbid": "a4e4ba54-4c01-4df8-8a21-067b22533d86",
+                "score": 200
+              },
+              {
+                "title": "Have I the Right",
+                "artists": [
+                  "The Honeycombs"
+                ],
+                "canonicalArtist": "The Honeycombs",
+                "mbid": "5ea30733-7058-4219-a127-8aa5f8b940b8",
+                "score": 200
+              },
+              {
+                "title": "Have I the Right",
+                "artists": [
+                  "The Honeycombs"
+                ],
+                "canonicalArtist": "The Honeycombs",
+                "mbid": "1c4fc5d5-af22-49c2-a12d-bf0679facf80",
+                "score": 200
+              },
+              {
+                "title": "Have I the Right",
+                "artists": [
+                  "The Honeycombs"
+                ],
+                "canonicalArtist": "The Honeycombs",
+                "mbid": "c72f4839-eb02-4887-a754-df1aee0d2313",
+                "score": 200
+              },
+              {
+                "title": "Have I the Right",
+                "artists": [
+                  "The Honeycombs"
+                ],
+                "canonicalArtist": "The Honeycombs",
+                "mbid": "c16bd890-d2ae-4a26-a3e1-efb401df46ae",
+                "score": 200
+              },
+              {
+                "title": "Have I the Right",
+                "artists": [
+                  "The Honeycombs"
+                ],
+                "canonicalArtist": "The Honeycombs",
+                "mbid": "7332b366-7ac0-4b78-adcd-d059d421df18",
+                "score": 200
+              }
+            ],
+            "split_parts": [],
+            "error": null
+          }
+        },
+        {
+          "input": {
+            "title": "The Legend of Xanadu",
+            "performer": [
+              "Dave Dee, Dozy, Beaky, Mick & Tich"
+            ],
+            "original_artist": null
+          },
+          "validation": {
+            "type": "recording",
+            "status": "CONFIRMED",
+            "search_level": "exact",
+            "query": "recording:\"The Legend of Xanadu\" AND artist:\"Dave Dee, Dozy, Beaky, Mick & Tich\"",
+            "original_title": null,
+            "normalized_title": "The Legend of Xanadu",
+            "performers": [
+              "Dave Dee, Dozy, Beaky, Mick & Tich"
+            ],
+            "match": {
+              "title": "The Legend of Xanadu",
+              "artists": [
+                "Dave Dee, Dozy, Beaky, Mick & Tich"
+              ],
+              "canonicalArtist": "Dave Dee, Dozy, Beaky, Mick & Tich",
+              "mbid": "e72427c1-8bca-46cc-ad38-de5d94d64caa",
+              "score": 200
+            },
+            "candidates": [
+              {
+                "title": "The Legend of Xanadu",
+                "artists": [
+                  "Dave Dee, Dozy, Beaky, Mick & Tich"
+                ],
+                "canonicalArtist": "Dave Dee, Dozy, Beaky, Mick & Tich",
+                "mbid": "e72427c1-8bca-46cc-ad38-de5d94d64caa",
+                "score": 200
+              },
+              {
+                "title": "The Legend of Xanadu",
+                "artists": [
+                  "Dave Dee, Dozy, Beaky, Mick & Tich"
+                ],
+                "canonicalArtist": "Dave Dee, Dozy, Beaky, Mick & Tich",
+                "mbid": "4219f34a-3005-46b8-acb8-bef98ded2e34",
+                "score": 200
+              },
+              {
+                "title": "The Legend of Xanadu",
+                "artists": [
+                  "Dave Dee, Dozy, Beaky, Mick & Tich"
+                ],
+                "canonicalArtist": "Dave Dee, Dozy, Beaky, Mick & Tich",
+                "mbid": "633245f4-c946-4f29-a9c8-3b66dcf02e4d",
+                "score": 200
+              },
+              {
+                "title": "The Legend of Xanadu",
+                "artists": [
+                  "Dave Dee, Dozy, Beaky, Mick & Tich"
+                ],
+                "canonicalArtist": "Dave Dee, Dozy, Beaky, Mick & Tich",
+                "mbid": "e2757d98-ae88-423e-a01e-3ecbc8a1e081",
+                "score": 200
+              },
+              {
+                "title": "The Legend of Xanadu",
+                "artists": [
+                  "Dave Dee, Dozy, Beaky, Mick & Tich"
+                ],
+                "canonicalArtist": "Dave Dee, Dozy, Beaky, Mick & Tich",
+                "mbid": "2498d379-1064-4ffb-8589-4667d0a5d6a5",
+                "score": 200
+              },
+              {
+                "title": "The Legend of Xanadu",
+                "artists": [
+                  "Dave Dee, Dozy, Beaky, Mick & Tich"
+                ],
+                "canonicalArtist": "Dave Dee, Dozy, Beaky, Mick & Tich",
+                "mbid": "7fe1a3c1-d11f-49bc-bda8-454881007383",
+                "score": 200
+              },
+              {
+                "title": "The Legend of Xanadu",
+                "artists": [
+                  "Dave Dee, Dozy, Beaky, Mick & Tich"
+                ],
+                "canonicalArtist": "Dave Dee, Dozy, Beaky, Mick & Tich",
+                "mbid": "d334eedf-54ea-4533-934b-63578be0277e",
+                "score": 200
+              },
+              {
+                "title": "The Legend of Xanadu",
+                "artists": [
+                  "Dave Dee, Dozy, Beaky, Mick & Tich"
+                ],
+                "canonicalArtist": "Dave Dee, Dozy, Beaky, Mick & Tich",
+                "mbid": "d23bd05a-092c-4b88-a1dd-b8cf4d53ce24",
+                "score": 200
+              },
+              {
+                "title": "The Legend of Xanadu",
+                "artists": [
+                  "Dave Dee, Dozy, Beaky, Mick & Tich"
+                ],
+                "canonicalArtist": "Dave Dee, Dozy, Beaky, Mick & Tich",
+                "mbid": "5118ecd2-4876-4519-a4d4-77ed5d18b26d",
+                "score": 200
+              },
+              {
+                "title": "The Legend of Xanadu",
+                "artists": [
+                  "Dave Dee, Dozy, Beaky, Mick & Tich"
+                ],
+                "canonicalArtist": "Dave Dee, Dozy, Beaky, Mick & Tich",
+                "mbid": "5dd5f989-5785-4f28-8a98-81a86f08e141",
+                "score": 200
+              }
+            ],
+            "split_parts": [],
+            "error": null
+          }
+        },
+        {
+          "input": {
+            "title": "I've Lost You",
+            "performer": [
+              "Elvis Presley"
+            ],
+            "original_artist": null
+          },
+          "validation": {
+            "type": "recording",
+            "status": "CONFIRMED",
+            "search_level": "exact",
+            "query": "recording:\"I've Lost You\" AND artist:\"Elvis Presley\"",
+            "original_title": null,
+            "normalized_title": "I’ve Lost You",
+            "performers": [
+              "Elvis Presley"
+            ],
+            "match": {
+              "title": "I’ve Lost You",
+              "artists": [
+                "Elvis Presley"
+              ],
+              "canonicalArtist": "Elvis Presley",
+              "mbid": "3c60c7a4-8844-45a0-8de5-9339e6caffbf",
+              "score": 200
+            },
+            "candidates": [
+              {
+                "title": "I’ve Lost You",
+                "artists": [
+                  "Elvis Presley"
+                ],
+                "canonicalArtist": "Elvis Presley",
+                "mbid": "3c60c7a4-8844-45a0-8de5-9339e6caffbf",
+                "score": 200
+              },
+              {
+                "title": "I’ve Lost You",
+                "artists": [
+                  "Elvis Presley"
+                ],
+                "canonicalArtist": "Elvis Presley",
+                "mbid": "87647a1f-f15a-4cba-8d05-cc819ae2f400",
+                "score": 200
+              },
+              {
+                "title": "I’ve Lost You",
+                "artists": [
+                  "Elvis Presley"
+                ],
+                "canonicalArtist": "Elvis Presley",
+                "mbid": "3f4750ba-8281-45fd-baa9-6365350633ef",
+                "score": 200
+              },
+              {
+                "title": "I’ve Lost You",
+                "artists": [
+                  "Elvis Presley"
+                ],
+                "canonicalArtist": "Elvis Presley",
+                "mbid": "1f14af43-e49d-4a39-822f-abe69acfa4f9",
+                "score": 200
+              },
+              {
+                "title": "I’ve Lost You",
+                "artists": [
+                  "Elvis Presley"
+                ],
+                "canonicalArtist": "Elvis Presley",
+                "mbid": "7c9f13cf-77f5-4aa0-be5e-d1a105863736",
+                "score": 200
+              },
+              {
+                "title": "I’ve Lost You",
+                "artists": [
+                  "Elvis Presley"
+                ],
+                "canonicalArtist": "Elvis Presley",
+                "mbid": "5100c8ed-094b-4e48-a1b9-a4620e27f770",
+                "score": 200
+              },
+              {
+                "title": "I’ve Lost You",
+                "artists": [
+                  "Elvis Presley"
+                ],
+                "canonicalArtist": "Elvis Presley",
+                "mbid": "d3340463-cd50-46d7-a741-1e7f7f418fde",
+                "score": 200
+              },
+              {
+                "title": "I’ve Lost You",
+                "artists": [
+                  "Elvis Presley"
+                ],
+                "canonicalArtist": "Elvis Presley",
+                "mbid": "bcceef74-9a0e-428c-a310-e552a576557f",
+                "score": 200
+              },
+              {
+                "title": "I’ve Lost You",
+                "artists": [
+                  "Elvis Presley"
+                ],
+                "canonicalArtist": "Elvis Presley",
+                "mbid": "daa7af43-7d7b-4580-9154-964d94c2332c",
+                "score": 200
+              },
+              {
+                "title": "I’ve Lost You",
+                "artists": [
+                  "Elvis Presley"
+                ],
+                "canonicalArtist": "Elvis Presley",
+                "mbid": "dbc5fcad-5890-4dd3-8602-cb208556b6de",
+                "score": 200
+              }
+            ],
+            "split_parts": [],
+            "error": null
+          }
+        }
+      ],
+      "albums": []
+    },
+    {
+      "id": "283",
+      "event_artist": "Abdul Fakir",
+      "songs": [
+        {
+          "input": {
+            "title": "I Can't Help Myself (Sugar Pie Honey Bunch)",
+            "performer": [
+              "The Four Tops"
+            ],
+            "original_artist": null
+          },
+          "validation": {
+            "type": "recording",
+            "status": "CONFIRMED",
+            "search_level": "exact",
+            "query": "recording:\"I Can't Help Myself \\(Sugar Pie Honey Bunch\\)\" AND artist:\"The Four Tops\"",
+            "original_title": null,
+            "normalized_title": "I Can’t Help Myself (Sugar Pie, Honey Bunch)",
+            "performers": [
+              "Four Tops"
+            ],
+            "match": {
+              "title": "I Can’t Help Myself (Sugar Pie, Honey Bunch)",
+              "artists": [
+                "Four Tops"
+              ],
+              "canonicalArtist": "Four Tops",
+              "mbid": "a7d5c8b4-ef29-4c89-a4ba-a2d3d714d11b",
+              "score": 200
+            },
+            "candidates": [
+              {
+                "title": "I Can’t Help Myself (Sugar Pie, Honey Bunch)",
+                "artists": [
+                  "Four Tops"
+                ],
+                "canonicalArtist": "Four Tops",
+                "mbid": "a7d5c8b4-ef29-4c89-a4ba-a2d3d714d11b",
+                "score": 200
+              },
+              {
+                "title": "I Can’t Help Myself (Sugar Pie, Honey Bunch)",
+                "artists": [
+                  "Four Tops"
+                ],
+                "canonicalArtist": "Four Tops",
+                "mbid": "748e8103-482e-4324-b2ed-5c1113aa8c90",
+                "score": 200
+              },
+              {
+                "title": "I Can't Help Myself (Sugar Pie, Honey Bunch)",
+                "artists": [
+                  "Four Tops"
+                ],
+                "canonicalArtist": "Four Tops",
+                "mbid": "a1944255-f039-4ff5-92b7-f1f2de386f1d",
+                "score": 200
+              },
+              {
+                "title": "I Can’t Help Myself (Sugar Pie Honey Bunch)",
+                "artists": [
+                  "Four Tops"
+                ],
+                "canonicalArtist": "Four Tops",
+                "mbid": "aac9c2e3-1ce7-42db-a8d6-9fd2b75ee7fb",
+                "score": 200
+              },
+              {
+                "title": "I Can't Help Myself (Sugar Pie, Honey Bunch)",
+                "artists": [
+                  "Four Tops"
+                ],
+                "canonicalArtist": "Four Tops",
+                "mbid": "3aa77a93-eb96-4a83-9fe1-bab3575e938b",
+                "score": 200
+              },
+              {
+                "title": "I Can't Help Myself (Sugar Pie Honey Bunch)",
+                "artists": [
+                  "The Motorcity Allstars",
+                  "Four Tops"
+                ],
+                "canonicalArtist": "The Motorcity Allstars feat. Four Tops",
+                "mbid": "b30c8df1-ef4a-413e-a658-b2d18613d95f",
+                "score": 200
+              }
+            ],
+            "split_parts": [],
+            "error": null
+          }
+        },
+        {
+          "input": {
+            "title": "Reach Out I'll Be There",
+            "performer": [
+              "The Four Tops"
+            ],
+            "original_artist": null
+          },
+          "validation": {
+            "type": "recording",
+            "status": "CONFIRMED",
+            "search_level": "exact",
+            "query": "recording:\"Reach Out I'll Be There\" AND artist:\"The Four Tops\"",
+            "original_title": null,
+            "normalized_title": "Reach Out I’ll Be There",
+            "performers": [
+              "Four Tops"
+            ],
+            "match": {
+              "title": "Reach Out I’ll Be There",
+              "artists": [
+                "Four Tops"
+              ],
+              "canonicalArtist": "Four Tops",
+              "mbid": "5855569f-e424-4785-ba58-2c6195c219e1",
+              "score": 200
+            },
+            "candidates": [
+              {
+                "title": "Reach Out I’ll Be There",
+                "artists": [
+                  "Four Tops"
+                ],
+                "canonicalArtist": "Four Tops",
+                "mbid": "5855569f-e424-4785-ba58-2c6195c219e1",
+                "score": 200
+              },
+              {
+                "title": "Reach Out, I'll Be There",
+                "artists": [
+                  "Four Tops"
+                ],
+                "canonicalArtist": "Four Tops",
+                "mbid": "472b0dd8-0ecc-4b7a-a917-3419af442060",
+                "score": 200
+              },
+              {
+                "title": "Reach Out I’ll Be There",
+                "artists": [
+                  "Four Tops"
+                ],
+                "canonicalArtist": "Four Tops",
+                "mbid": "cf659519-5e3d-4d0c-9647-9aee13352a1d",
+                "score": 200
+              },
+              {
+                "title": "Reach Out, I’ll Be There",
+                "artists": [
+                  "Four Tops"
+                ],
+                "canonicalArtist": "Four Tops",
+                "mbid": "b4cb92f8-3b44-47bb-b2be-daf7f50368d8",
+                "score": 200
+              },
+              {
+                "title": "Reach Out, I’ll Be There",
+                "artists": [
+                  "Four Tops"
+                ],
+                "canonicalArtist": "Four Tops",
+                "mbid": "3316faeb-e381-48cf-977a-b91ff0c082af",
+                "score": 200
+              },
+              {
+                "title": "Reach Out I'll Be There",
+                "artists": [
+                  "Four Tops"
+                ],
+                "canonicalArtist": "Four Tops",
+                "mbid": "a1c5c506-e6c2-44dd-ad6c-439f0719cb92",
+                "score": 200
+              },
+              {
+                "title": "Reach Out I’ll Be There",
+                "artists": [
+                  "Four Tops"
+                ],
+                "canonicalArtist": "Four Tops",
+                "mbid": "b2578ce5-b99d-4864-9d52-5b302753407f",
+                "score": 200
+              },
+              {
+                "title": "Reach Out, I'll Be There",
+                "artists": [
+                  "Four Tops"
+                ],
+                "canonicalArtist": "Four Tops",
+                "mbid": "f11409ef-cf55-4911-8918-639f15aee4ea",
+                "score": 200
+              },
+              {
+                "title": "Reach Out, I’ll Be There",
+                "artists": [
+                  "Four Tops"
+                ],
+                "canonicalArtist": "Four Tops",
+                "mbid": "30600193-3c82-4a77-b59c-4122a382b5f6",
+                "score": 200
+              },
+              {
+                "title": "Reach Out I’ll Be There",
+                "artists": [
+                  "Four Tops"
+                ],
+                "canonicalArtist": "Four Tops",
+                "mbid": "61b74b37-e2cc-4a61-9eff-f59402642b00",
+                "score": 200
+              }
+            ],
+            "split_parts": [],
+            "error": null
+          }
+        }
+      ],
+      "albums": []
+    }
+  ],
+  "conflicts": []
+}

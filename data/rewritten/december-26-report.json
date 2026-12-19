@@ -1,0 +1,165 @@
+{
+  "date": "december-26",
+  "status": "partial",
+  "totalRecords": 37,
+  "selectedRecords": 37,
+  "completedCount": 32,
+  "skippedCount": 5,
+  "completed": [
+    {
+      "id": "23269",
+      "artist": "Taylor Swift "
+    },
+    {
+      "id": "20720",
+      "artist": "Sleepy LaBeef"
+    },
+    {
+      "id": "19991",
+      "artist": "Jim Burns"
+    },
+    {
+      "id": "17597",
+      "artist": "Fontella Bass"
+    },
+    {
+      "id": "14675",
+      "artist": " Amy Winehouse"
+    },
+    {
+      "id": "15416",
+      "artist": "Michael Jackson"
+    },
+    {
+      "id": "4790",
+      "artist": "Curtis Mayfield"
+    },
+    {
+      "id": "22529",
+      "artist": "Beastie Boys"
+    },
+    {
+      "id": "8572",
+      "artist": "AC/DC"
+    },
+    {
+      "id": "15911",
+      "artist": "The Kampuchea Concerts"
+    },
+    {
+      "id": "17043",
+      "artist": "Pink Floyd"
+    },
+    {
+      "id": "7644",
+      "artist": "Sex Pistols"
+    },
+    {
+      "id": "6732",
+      "artist": "George Harrison"
+    },
+    {
+      "id": "6405",
+      "artist": "Led Zeppelin"
+    },
+    {
+      "id": "6084",
+      "artist": "John Lennon"
+    },
+    {
+      "id": "5927",
+      "artist": "Paul McCartney"
+    },
+    {
+      "id": "5778",
+      "artist": "The Rolling Stones"
+    },
+    {
+      "id": "5777",
+      "artist": "The Beatles"
+    },
+    {
+      "id": "17044",
+      "artist": "The Beatles"
+    },
+    {
+      "id": "5655",
+      "artist": "Stevie Wonder"
+    },
+    {
+      "id": "23012",
+      "artist": "Jade Thirlwall"
+    },
+    {
+      "id": "19277",
+      "artist": "Andy Biersack"
+    },
+    {
+      "id": "14084",
+      "artist": "Daughtry"
+    },
+    {
+      "id": "14666",
+      "artist": "Jared Joseph Leto"
+    },
+    {
+      "id": "22659",
+      "artist": "Caleb Southern"
+    },
+    {
+      "id": "22504",
+      "artist": "James Kottak"
+    },
+    {
+      "id": "15418",
+      "artist": "Henning Schmitz"
+    },
+    {
+      "id": "22949",
+      "artist": "Steve Witherington"
+    },
+    {
+      "id": "20234",
+      "artist": "Fleming Williams"
+    },
+    {
+      "id": "520",
+      "artist": "Phil Spector"
+    },
+    {
+      "id": "22632",
+      "artist": "Ken Howard"
+    },
+    {
+      "id": "283",
+      "artist": "Abdul Fakir"
+    }
+  ],
+  "skipped": [
+    {
+      "id": "11059",
+      "artist": "Spice Girls",
+      "reason": "Не пройдена проверка фактов: The rewritten description changed the original claim that 'Goodbye' was 'the first single without Geri Halliwell' to 'their first release without Geri Halliwell'."
+    },
+    {
+      "id": "6238",
+      "artist": "The Beatles",
+      "reason": "Не пройдена проверка фактов: The original description states that BBC Television broadcast the movie, whereas the rewritten description claims that The Beatles presented their movie on BBC Television."
+    },
+    {
+      "id": "6085",
+      "artist": "Jimi Hendrix",
+      "reason": "Не пройдена проверка фактов: The rewritten description changes the meaning of who wrote the lyrics. The original states that 'Hendrix also wrote the lyrics', whereas the rewrite states that the 'Jimi Hendrix Experience... had Hendrix compose the words', incorrectly framing it as something the group had him do rather than an action performed by Hendrix himself."
+    },
+    {
+      "id": "19276",
+      "artist": "Jay Farrar",
+      "reason": "Не пройдена проверка фактов: The rewritten description changes the meaning regarding Jeff Tweedy's relationship with Wilco. The original states that Jeff Tweedy is 'of Wilco', while the rewrite states that he 'later joined Wilco', which introduces a new factual claim not present in the original text."
+    },
+    {
+      "id": "2450",
+      "artist": "Lars Ulrich",
+      "reason": "Не удалось восстановить маркер [[LINK_0]]"
+    }
+  ]
+}

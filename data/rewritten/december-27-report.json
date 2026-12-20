@@ -1,0 +1,193 @@
+{
+  "date": "december-27",
+  "status": "partial",
+  "totalRecords": 45,
+  "selectedRecords": 45,
+  "completedCount": 44,
+  "skippedCount": 1,
+  "completed": [
+    {
+      "id": "21689",
+      "artist": "Jo Mersa Marley"
+    },
+    {
+      "id": "21693",
+      "artist": "Brian Cassar"
+    },
+    {
+      "id": "21682",
+      "artist": "Adele"
+    },
+    {
+      "id": "18840",
+      "artist": "Stevie Wright"
+    },
+    {
+      "id": "16749",
+      "artist": "Taylor Swift"
+    },
+    {
+      "id": "15514",
+      "artist": "Delaney Bramlett"
+    },
+    {
+      "id": "15428",
+      "artist": "The Allman Brothers Band"
+    },
+    {
+      "id": "13329",
+      "artist": "Axel F"
+    },
+    {
+      "id": "11199",
+      "artist": "Jennifer Lopez"
+    },
+    {
+      "id": "10889",
+      "artist": "Spice Girls"
+    },
+    {
+      "id": "9683",
+      "artist": "Chuck Berry"
+    },
+    {
+      "id": "9215",
+      "artist": "Jackie Wilson"
+    },
+    {
+      "id": "15478",
+      "artist": "Bob Kuban & The In-Men"
+    },
+    {
+      "id": "4498",
+      "artist": "Hoagy Carmichael"
+    },
+    {
+      "id": "8386",
+      "artist": "John Lennon"
+    },
+    {
+      "id": "4458",
+      "artist": "Chris Bell"
+    },
+    {
+      "id": "7493",
+      "artist": "Staple Singers"
+    },
+    {
+      "id": "7492",
+      "artist": "Rod Stewart"
+    },
+    {
+      "id": "7491",
+      "artist": "Queen"
+    },
+    {
+      "id": "21672",
+      "artist": "George Harrison"
+    },
+    {
+      "id": "6556",
+      "artist": "Led Zeppelin"
+    },
+    {
+      "id": "12247",
+      "artist": "Diana Ross"
+    },
+    {
+      "id": "16433",
+      "artist": "The Doors"
+    },
+    {
+      "id": "22530",
+      "artist": "Supremes"
+    },
+    {
+      "id": "17045",
+      "artist": "Lennon and McCartney"
+    },
+    {
+      "id": "14676",
+      "artist": "The Beatles"
+    },
+    {
+      "id": "16733",
+      "artist": "Hayley Williams"
+    },
+    {
+      "id": "14080",
+      "artist": "Spectacular Blue Smith"
+    },
+    {
+      "id": "22163",
+      "artist": "Walker Hayes"
+    },
+    {
+      "id": "3957",
+      "artist": "Matt Slocum"
+    },
+    {
+      "id": "23270",
+      "artist": "Guthrie Govan"
+    },
+    {
+      "id": "3013",
+      "artist": "Youth"
+    },
+    {
+      "id": "2201",
+      "artist": "David Knopfler"
+    },
+    {
+      "id": "23271",
+      "artist": "Karla Bonoff "
+    },
+    {
+      "id": "21616",
+      "artist": "Terry Bozzio"
+    },
+    {
+      "id": "1672",
+      "artist": "Larry Byrom"
+    },
+    {
+      "id": "21019",
+      "artist": "Martin Birch"
+    },
+    {
+      "id": "4281",
+      "artist": "Mick Jones"
+    },
+    {
+      "id": "22641",
+      "artist": "Pete Sinfield"
+    },
+    {
+      "id": "727",
+      "artist": "Mike Heron"
+    },
+    {
+      "id": "606",
+      "artist": "Mike Pinder"
+    },
+    {
+      "id": "22650",
+      "artist": "Don Nix"
+    },
+    {
+      "id": "605",
+      "artist": "Les Maguire"
+    },
+    {
+      "id": "199",
+      "artist": "Scotty Moore"
+    }
+  ],
+  "skipped": [
+    {
+      "id": "16318",
+      "artist": "Morrissey",
+      "reason": "Не пройдена проверка фактов: The original description states that Morrissey complained about the 'lack of media coverage' for the New York Dolls, whereas the rewritten description claims he expressed dissatisfaction regarding the 'media attention given' to them, which changes the meaning from complaining about too little coverage to dissatisfaction with the attention provided."
+    }
+  ]
+}

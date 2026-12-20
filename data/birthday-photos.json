@@ -4797,5 +4797,71 @@
     "wikipediaTitle": "Scotty Moore",
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Scotty_Moore",
     "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/73/Scotty_Moore_Elvis_2000.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "Frank Turner": {
+    "name": "Frank Turner",
+    "wikipediaTitle": "Frank Turner",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Frank_Turner",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/95/Highfield_-_Frank_Turner_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "John Legend": {
+    "name": "John Legend",
+    "wikipediaTitle": "John Legend",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/John_Legend",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/55/JohnLegend-byPhilipRomano.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "Anita Doth": {
+    "name": "Anita Doth",
+    "wikipediaTitle": "Anita Doth",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Anita_Doth",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Anita_Doth_1995.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "Joe Diffie": {
+    "name": "Joe Diffie",
+    "wikipediaTitle": "Joe Diffie",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Joe_Diffie",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Joe_Diffie_10-14-17_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "Richard Clayderman": {
+    "name": "Richard Clayderman",
+    "wikipediaTitle": "Richard Clayderman",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Richard_Clayderman",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Richard_Clayderman.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "Alex Chilton": {
+    "name": "Alex Chilton",
+    "wikipediaTitle": "Alex Chilton",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Alex_Chilton",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Alex_Chilton.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "Mary Weiss": {
+    "name": "Mary Weiss",
+    "wikipediaTitle": "Mary Weiss",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Mary_Weiss",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Mary_Weiss_of_the_Shangri-Las_1964_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "Dick Diamonde": {
+    "name": "Dick Diamonde",
+    "wikipediaTitle": "Dick Diamonde",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Dick_Diamonde",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/45/Dick_Diamonde_1968_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "Edgar Winter": {
+    "name": "Edgar Winter",
+    "wikipediaTitle": "Edgar Winter",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Edgar_Winter",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/57/Edgar_Winter_2009_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "Chas Hodges": {
+    "name": "Chas Hodges",
+    "wikipediaTitle": "Chas Hodges",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Chas_Hodges",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/18/Chas_Hodges_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "Charles Neville": {
+    "name": "Charles Neville",
+    "wikipediaTitle": "Charles Neville (musician)",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Charles_Neville_(musician)",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/60/Charles_Neville_on_Sax_JazzFest_2011.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
   }
 }

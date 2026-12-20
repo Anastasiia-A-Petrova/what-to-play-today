@@ -1,0 +1,170 @@
+{
+  "date": "december-28",
+  "status": "partial",
+  "totalRecords": 38,
+  "selectedRecords": 38,
+  "completedCount": 32,
+  "skippedCount": 6,
+  "completed": [
+    {
+      "id": "21681",
+      "artist": "Dr. Dre"
+    },
+    {
+      "id": "18861",
+      "artist": "John Bradbury"
+    },
+    {
+      "id": "18841",
+      "artist": "Lemmy"
+    },
+    {
+      "id": "18782",
+      "artist": "Sinead O\\'Connor"
+    },
+    {
+      "id": "11060",
+      "artist": "Massive Attack"
+    },
+    {
+      "id": "5093",
+      "artist": "Shania Twain"
+    },
+    {
+      "id": "13612",
+      "artist": "The Rolling Stones"
+    },
+    {
+      "id": "20639",
+      "artist": "Freddie King"
+    },
+    {
+      "id": "7315",
+      "artist": "Helen Reddy"
+    },
+    {
+      "id": "16644",
+      "artist": "David Bowie"
+    },
+    {
+      "id": "17047",
+      "artist": "Pink Floyd"
+    },
+    {
+      "id": "6407",
+      "artist": "Joni Mitchell"
+    },
+    {
+      "id": "6406",
+      "artist": "The Beatles"
+    },
+    {
+      "id": "5485",
+      "artist": "Danny Williams"
+    },
+    {
+      "id": "23272",
+      "artist": "Frank Turner"
+    },
+    {
+      "id": "13582",
+      "artist": "John Legend"
+    },
+    {
+      "id": "20687",
+      "artist": " LaShawn Daniels"
+    },
+    {
+      "id": "3313",
+      "artist": "Paul Wagstaff"
+    },
+    {
+      "id": "20976",
+      "artist": "Joe Diffie"
+    },
+    {
+      "id": "2369",
+      "artist": "Rosie Vela"
+    },
+    {
+      "id": "13611",
+      "artist": "Richard Clayderman"
+    },
+    {
+      "id": "1964",
+      "artist": "Alex Chilton"
+    },
+    {
+      "id": "22092",
+      "artist": "Mary Weiss"
+    },
+    {
+      "id": "1493",
+      "artist": "Dick Diamonde"
+    },
+    {
+      "id": "1313",
+      "artist": "Edgar Winter"
+    },
+    {
+      "id": "867",
+      "artist": "Chas Hodges"
+    },
+    {
+      "id": "20152",
+      "artist": "Allan Schwartzberg"
+    },
+    {
+      "id": "401",
+      "artist": "Charles Neville"
+    },
+    {
+      "id": "19208",
+      "artist": "Young Jessie"
+    },
+    {
+      "id": "21098",
+      "artist": "Dorsey Burnette"
+    },
+    {
+      "id": "92",
+      "artist": "Johnny Otis"
+    },
+    {
+      "id": "58",
+      "artist": "Roebuck Staples"
+    }
+  ],
+  "skipped": [
+    {
+      "id": "22019",
+      "artist": "Vinyl Sales",
+      "reason": "Ошибка проверки Gemini 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+    },
+    {
+      "id": "14245",
+      "artist": "Pink Floyd",
+      "reason": "Не пройдена проверка фактов: The rewritten description adds the claim that the 1960s took 'second place' as the golden age of rock, whereas the original text only states that the 1970s were named the golden age followed by the 1960's without ranking them as first and second."
+    },
+    {
+      "id": "12089",
+      "artist": "50 Cent",
+      "reason": "Не пройдена проверка фактов: The original description does not state that 50 Cent released 'Get Rich Or Die Tryin'' in 2003, only that it was named the biggest selling album in the US in 2003."
+    },
+    {
+      "id": "16626",
+      "artist": "Red Hot Chili Peppers, Nirvana  and Pearl Jam",
+      "reason": "Не пройдена проверка фактов: The original description states that the bands appeared at the venue, while the rewritten description specifies that they performed, which changes the meaning of the original fact."
+    },
+    {
+      "id": "4532",
+      "artist": "Dennis Wilson",
+      "reason": "Не пройдена проверка фактов: The rewritten description changes the meaning of an original fact by stating that Dennis 'served as the sole authentic surfer', whereas the original stated that he 'was the only genuine surfer', altering the nuance from a personal attribute to a role or service."
+    },
+    {
+      "id": "3888",
+      "artist": "Anita Doth",
+      "reason": "Не пройдена проверка фактов: The rewritten description changes the meaning of the original text by implying that Anita Doth sang on the 1993 UK No.1 single 'No Limit' jointly with Ray Slijngaard ('with whom she had'), whereas the original description stated the duo 2 Unlimited had the single, along with rapper Ray Slijngaard."
+    }
+  ]
+}

@@ -1,0 +1,171 @@
+{
+  "date": "december-29",
+  "status": "partial",
+  "totalRecords": 39,
+  "selectedRecords": 39,
+  "completedCount": 36,
+  "skippedCount": 3,
+  "completed": [
+    {
+      "id": "20705",
+      "artist": "Neil Innes"
+    },
+    {
+      "id": "19922",
+      "artist": "Benjamin Curtis"
+    },
+    {
+      "id": "18187",
+      "artist": "Morrissey"
+    },
+    {
+      "id": "17596",
+      "artist": "Adele"
+    },
+    {
+      "id": "17558",
+      "artist": "Bobby Purify"
+    },
+    {
+      "id": "17559",
+      "artist": "Bon Jovi"
+    },
+    {
+      "id": "23274",
+      "artist": "Scott Stapp"
+    },
+    {
+      "id": "14216",
+      "artist": "Aretha Franklin"
+    },
+    {
+      "id": "11201",
+      "artist": "Spice Girls"
+    },
+    {
+      "id": "23277",
+      "artist": "Beautiful South"
+    },
+    {
+      "id": "8388",
+      "artist": "Tim Hardin"
+    },
+    {
+      "id": "23276",
+      "artist": "Rod Stewart"
+    },
+    {
+      "id": "7151",
+      "artist": "Jim Croce"
+    },
+    {
+      "id": "17048",
+      "artist": "Led Zeppelin"
+    },
+    {
+      "id": "6239",
+      "artist": "Dave Mason"
+    },
+    {
+      "id": "6086",
+      "artist": "Jimi Hendrix"
+    },
+    {
+      "id": "15419",
+      "artist": "Paul McCartney"
+    },
+    {
+      "id": "16677",
+      "artist": "The Beatles"
+    },
+    {
+      "id": "13560",
+      "artist": "Bob Dylan"
+    },
+    {
+      "id": "12241",
+      "artist": "Elvis Presley"
+    },
+    {
+      "id": "22679",
+      "artist": "Sana "
+    },
+    {
+      "id": "20377",
+      "artist": "Cody Wise"
+    },
+    {
+      "id": "3492",
+      "artist": "Bryan Holland"
+    },
+    {
+      "id": "3230",
+      "artist": "Alex Gifford"
+    },
+    {
+      "id": "3015",
+      "artist": "Mark Day"
+    },
+    {
+      "id": "3014",
+      "artist": "Jim Reid"
+    },
+    {
+      "id": "2451",
+      "artist": "Neil Giraldo"
+    },
+    {
+      "id": "2097",
+      "artist": "Yvonne Elliman"
+    },
+    {
+      "id": "21521",
+      "artist": "Robert Popwell "
+    },
+    {
+      "id": "1673",
+      "artist": "Charlie Spinosa"
+    },
+    {
+      "id": "1494",
+      "artist": "Cozy Powell"
+    },
+    {
+      "id": "1314",
+      "artist": "Marianne Faithfull"
+    },
+    {
+      "id": "872",
+      "artist": "Rick Danko"
+    },
+    {
+      "id": "731",
+      "artist": "Ray Thomas"
+    },
+    {
+      "id": "21870",
+      "artist": "Bobby Comstock"
+    },
+    {
+      "id": "21995",
+      "artist": "Bernard Cribbins"
+    }
+  ],
+  "skipped": [
+    {
+      "id": "23275",
+      "artist": "Taylor Swift",
+      "reason": "Не пройдена проверка фактов: The rewritten description introduces the year '2023', which is not present in the original description."
+    },
+    {
+      "id": "13613",
+      "artist": "Band Aid ",
+      "reason": "Не удалось восстановить маркер [[LINK_0]]"
+    },
+    {
+      "id": "20117",
+      "artist": "John Robinson",
+      "reason": "Не пройдена проверка фактов: The original description states that John Robinson worked on Michael Jackson's 'multiplatinum Off the Wall album' (singular), whereas the rewritten description changes this to 'multi-platinum Michael Jackson releases like Off the Wall' (plural/multiple releases), thereby introducing new or altered factual claims not supported by the original text."
+    }
+  ]
+}

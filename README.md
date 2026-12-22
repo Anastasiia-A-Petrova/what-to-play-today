@@ -1,5 +1,13 @@
 # 🎵 What to Play Today?
 
+[![Astro](https://img.shields.io/badge/Astro-5.x-BC52EE?logo=astro&logoColor=white)](https://astro.build/)
+![JavaScript](https://img.shields.io/badge/JavaScript-ES_Modules-F7DF1E?logo=javascript&logoColor=black)
+[![Gemini](https://img.shields.io/badge/AI-Google_Gemini-4285F4?logo=google&logoColor=white)](https://ai.google.dev/)
+[![MusicBrainz](https://img.shields.io/badge/Music-MusicBrainz-BA478F?logo=musicbrainz&logoColor=white)](https://musicbrainz.org/)
+[![Cloudflare Pages](https://img.shields.io/badge/Hosted_on-Cloudflare_Pages-F38020?logo=cloudflare&logoColor=white)](https://pages.cloudflare.com/)
+[![GitHub Actions](https://img.shields.io/badge/Automation-GitHub_Actions-2088FF?logo=githubactions&logoColor=white)](https://github.com/features/actions)
+[![Website](https://img.shields.io/badge/Website-Live-brightgreen?logo=googlechrome&logoColor=white)](https://what-to-play-today.pages.dev/)
+
 **Discover the music history behind every day of the year.**
 
 What to Play Today? is a music discovery website that explores what happened in music history on any given day.

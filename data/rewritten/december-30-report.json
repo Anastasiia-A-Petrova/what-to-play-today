@@ -1,0 +1,214 @@
+{
+  "date": "december-30",
+  "status": "partial",
+  "totalRecords": 49,
+  "selectedRecords": 49,
+  "completedCount": 43,
+  "skippedCount": 6,
+  "completed": [
+    {
+      "id": "22697",
+      "artist": "Liam Payne"
+    },
+    {
+      "id": "20995",
+      "artist": "Alto Reed"
+    },
+    {
+      "id": "19732",
+      "artist": "Run-DMC"
+    },
+    {
+      "id": "19363",
+      "artist": "Allan Williams"
+    },
+    {
+      "id": "18484",
+      "artist": "Pulp"
+    },
+    {
+      "id": "19923",
+      "artist": "Rowland S. Howard"
+    },
+    {
+      "id": "18185",
+      "artist": "Neil Young"
+    },
+    {
+      "id": "13961",
+      "artist": "Brandy"
+    },
+    {
+      "id": "12632",
+      "artist": "Cris Kirkwood"
+    },
+    {
+      "id": "13939",
+      "artist": "Joe Strummer"
+    },
+    {
+      "id": "11906",
+      "artist": "Diana Ross"
+    },
+    {
+      "id": "11204",
+      "artist": "Noddy Holder"
+    },
+    {
+      "id": "11203",
+      "artist": "George Harrison"
+    },
+    {
+      "id": "18184",
+      "artist": "Johnny Moore"
+    },
+    {
+      "id": "6558",
+      "artist": "Peter Tork"
+    },
+    {
+      "id": "17050",
+      "artist": "Led Zeppelin"
+    },
+    {
+      "id": "6241",
+      "artist": "Gladys Knight"
+    },
+    {
+      "id": "17051",
+      "artist": "UFO presents Night Tripper"
+    },
+    {
+      "id": "5928",
+      "artist": "The Who"
+    },
+    {
+      "id": "20971",
+      "artist": "V"
+    },
+    {
+      "id": "20970",
+      "artist": "Jimin"
+    },
+    {
+      "id": "14680",
+      "artist": "Leon Jackson"
+    },
+    {
+      "id": "17935",
+      "artist": "Ellie Goulding"
+    },
+    {
+      "id": "19803",
+      "artist": "Wesley Schultz"
+    },
+    {
+      "id": "4138",
+      "artist": "Tyrese"
+    },
+    {
+      "id": "18088",
+      "artist": "Jon Theodore"
+    },
+    {
+      "id": "13602",
+      "artist": "Sister Bliss"
+    },
+    {
+      "id": "3740",
+      "artist": "Jay Kay"
+    },
+    {
+      "id": "2811",
+      "artist": "Tracy Ullman"
+    },
+    {
+      "id": "22902",
+      "artist": "Chris Jaspe"
+    },
+    {
+      "id": "1495",
+      "artist": "Jeff Lynne"
+    },
+    {
+      "id": "1315",
+      "artist": "Patti Smith"
+    },
+    {
+      "id": "1300",
+      "artist": "Clive Bunker"
+    },
+    {
+      "id": "1167",
+      "artist": "Davy Jones"
+    },
+    {
+      "id": "734",
+      "artist": "Robert Quine"
+    },
+    {
+      "id": "733",
+      "artist": "Mike Nesmith"
+    },
+    {
+      "id": "21293",
+      "artist": "Dean Parrish"
+    },
+    {
+      "id": "522",
+      "artist": "Kenny Penifallo"
+    },
+    {
+      "id": "521",
+      "artist": "Perry Ford"
+    },
+    {
+      "id": "18842",
+      "artist": "Felix Pappalardi"
+    },
+    {
+      "id": "378",
+      "artist": "Paul Stookey"
+    },
+    {
+      "id": "258",
+      "artist": "Del Shannon"
+    },
+    {
+      "id": "160",
+      "artist": "Bo Diddley"
+    }
+  ],
+  "skipped": [
+    {
+      "id": "17595",
+      "artist": "The Beatles",
+      "reason": "Не пройдена проверка фактов: The rewritten description changes the meaning regarding the auction sum. The original states it was 'the sum rejected at auction' (meaning the auction rejected a bid of £12,000, or the sellers rejected it at auction), whereas the rewrite states that 'an auction in Sussex rejected that same sum', incorrectly attributing the rejection of the sum to the auction itself."
+    },
+    {
+      "id": "17578",
+      "artist": "Brian May",
+      "reason": "Не пройдена проверка фактов: The rewritten description introduces the year '2012', which is not present in the original description."
+    },
+    {
+      "id": "4688",
+      "artist": "Clarence Satchell",
+      "reason": "Не пройдена проверка фактов: The rewritten description introduces the death year '1995', which is not present in the original description."
+    },
+    {
+      "id": "18186",
+      "artist": "The Rolling Stones",
+      "reason": "Не пройдена проверка фактов: The rewritten description changed the billing name from 'Rhythm and Blues with The Rolling Stones' to 'Rhythm and Blues with The', omitting the band's name from the end of the billing."
+    },
+    {
+      "id": "21493",
+      "artist": "Martin Slattery",
+      "reason": "Ошибка проверки Gemini 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+    },
+    {
+      "id": "21578",
+      "artist": "Red Rhodes",
+      "reason": "Не пройдена проверка фактов: The original description states that Rhodes played pedal steel on albums with the artists, whereas the rewritten description changes the meaning to state he performed on albums 'featuring' those artists, which introduces a new nuance."
+    }
+  ]
+}

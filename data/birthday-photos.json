@@ -5013,5 +5013,65 @@
     "wikipediaTitle": "Bo Diddley",
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Bo_Diddley",
     "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Bo_Diddley_%281957_publicity_portrait%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "Bob Bryar": {
+    "name": "Bob Bryar",
+    "wikipediaTitle": "Bob Bryar",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Bob_Bryar",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c1/My_Chemical_Romance_BDO_Feb_4_07_5_%28Bob_Bryar_crop%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "Psy": {
+    "name": "Psy",
+    "wikipediaTitle": "Psy",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Psy",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b0/PSY_EMTV_logo_27_%288198008711%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "Danny McNamara": {
+    "name": "Danny McNamara",
+    "wikipediaTitle": "Danny McNamara (footballer)",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Danny_McNamara_(footballer)",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Danny_McNamara_16082025_%284%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "Scott Taylor": {
+    "name": "Scott Taylor",
+    "wikipediaTitle": "Scott Taylor (rugby league)",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Scott_Taylor_(rugby_league)",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Scott_Taylor.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "Paul Westerberg": {
+    "name": "Paul Westerberg",
+    "wikipediaTitle": "Paul Westerberg",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Paul_Westerberg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Paul_Westerberg.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "Tom Hamilton": {
+    "name": "Tom Hamilton",
+    "wikipediaTitle": "Tom Hamilton (musician)",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Tom_Hamilton_(musician)",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/64/Thin_Lizzie_live_at_Ramblin%27_Man_Fair_2016_%2828638631776%29_Cropped.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "Donna Summer": {
+    "name": "Donna Summer",
+    "wikipediaTitle": "Donna Summer",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Donna_Summer",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Donna_Summer_in_1982.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "John Denver": {
+    "name": "John Denver",
+    "wikipediaTitle": "John Denver",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/John_Denver",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/cb/John_Denver_1974.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "Andy Summers": {
+    "name": "Andy Summers",
+    "wikipediaTitle": "Andy Summers",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Andy_Summers",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Andy_Summers_with_guitar_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  "Odetta": {
+    "name": "Odetta",
+    "wikipediaTitle": "Odetta",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Odetta",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Odetta_%281961%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
   }
 }

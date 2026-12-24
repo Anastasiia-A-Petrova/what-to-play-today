@@ -1,0 +1,195 @@
+{
+  "date": "december-31",
+  "status": "partial",
+  "totalRecords": 45,
+  "selectedRecords": 45,
+  "completedCount": 42,
+  "skippedCount": 3,
+  "completed": [
+    {
+      "id": "22651",
+      "artist": "Johnnie Walker"
+    },
+    {
+      "id": "22067",
+      "artist": "Taylor Swift"
+    },
+    {
+      "id": "21688",
+      "artist": "Jeremiah Green"
+    },
+    {
+      "id": "21686",
+      "artist": "Anita Pointer"
+    },
+    {
+      "id": "21683",
+      "artist": "Ray Sawyer"
+    },
+    {
+      "id": "18846",
+      "artist": "Natalie Cole"
+    },
+    {
+      "id": "17594",
+      "artist": "John Lennon & Eric Clapton"
+    },
+    {
+      "id": "16815",
+      "artist": "Status Quo"
+    },
+    {
+      "id": "13977",
+      "artist": "George Michael"
+    },
+    {
+      "id": "13938",
+      "artist": "John Lennon"
+    },
+    {
+      "id": "13278",
+      "artist": "James Blunt"
+    },
+    {
+      "id": "13297",
+      "artist": "Pete Waterman"
+    },
+    {
+      "id": "12643",
+      "artist": "Kevin MacMichael"
+    },
+    {
+      "id": "11408",
+      "artist": "Janet Jackson"
+    },
+    {
+      "id": "11205",
+      "artist": "Manic Street Preachers"
+    },
+    {
+      "id": "10725",
+      "artist": "Paul McCartney"
+    },
+    {
+      "id": "4549",
+      "artist": "Ricky Nelson"
+    },
+    {
+      "id": "8961",
+      "artist": "Rick Allen"
+    },
+    {
+      "id": "8225",
+      "artist": "David Bowie"
+    },
+    {
+      "id": "6733",
+      "artist": "Paul McCartney"
+    },
+    {
+      "id": "4364",
+      "artist": "Bert Berns"
+    },
+    {
+      "id": "6087",
+      "artist": "Neil Diamond"
+    },
+    {
+      "id": "5656",
+      "artist": "The Kinks"
+    },
+    {
+      "id": "13561",
+      "artist": "Bob Dylan"
+    },
+    {
+      "id": "5486",
+      "artist": "The Beach Boys"
+    },
+    {
+      "id": "21868",
+      "artist": "Bryce Avary"
+    },
+    {
+      "id": "13542",
+      "artist": "Bob Bryar"
+    },
+    {
+      "id": "18072",
+      "artist": "Psy"
+    },
+    {
+      "id": "3958",
+      "artist": "Joey McIntrye"
+    },
+    {
+      "id": "13487",
+      "artist": "Danny McNamara"
+    },
+    {
+      "id": "3231",
+      "artist": "Anthrax"
+    },
+    {
+      "id": "3016",
+      "artist": "Scott Taylor"
+    },
+    {
+      "id": "2918",
+      "artist": "Paul Westerberg"
+    },
+    {
+      "id": "2095",
+      "artist": "Tom Hamilton"
+    },
+    {
+      "id": "2098",
+      "artist": "Fermin Goytisolo"
+    },
+    {
+      "id": "1674",
+      "artist": "Donna Summer"
+    },
+    {
+      "id": "1496",
+      "artist": "Burton Cummings"
+    },
+    {
+      "id": "22964",
+      "artist": "Roy B. Robinson"
+    },
+    {
+      "id": "869",
+      "artist": "Pete Quaife"
+    },
+    {
+      "id": "868",
+      "artist": "John Denver"
+    },
+    {
+      "id": "735",
+      "artist": "Andy Summers"
+    },
+    {
+      "id": "19870",
+      "artist": "Odetta"
+    }
+  ],
+  "skipped": [
+    {
+      "id": "10029",
+      "artist": "Nirvana",
+      "reason": "Не удалось восстановить маркер [[LINK_0]]"
+    },
+    {
+      "id": "8702",
+      "artist": "Bruce Springsteen",
+      "reason": "Не пройдена проверка фактов: The rewritten description introduces the specific closing year '1982', which was not present in the original description."
+    },
+    {
+      "id": "7152",
+      "artist": "AC/DC",
+      "reason": "Ошибка проверки Gemini 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+    }
+  ]
+}
